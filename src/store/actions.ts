@@ -1,6 +1,6 @@
 import type { Activity, AppState, DayPlan, Min, Version } from '../model/types';
 import { addStop, editStop, fromVersion, moveStop, newUid, removeStop, type StopEdit } from '../model/plan';
-import { suggestStart } from '../model/time';
+import { clampDay, suggestStart } from '../model/time';
 import { makeOwnActivity, type OwnForm } from '../model/activities';
 import { lookup, state, update } from './store';
 
@@ -27,7 +27,7 @@ export function removeStopUid(n: number, uid: string): void {
 }
 
 export function addToDay(n: number, actId: string): Min {
-  const t = suggestStart(state.value.plans[n].stops);
+  const t = clampDay(suggestStart(state.value.plans[n].stops));
   const dur = lookup(actId)?.dur ?? 60;
   update((s) => setPlan(s, n, addStop(s.plans[n], actId, t, dur)));
   return t;

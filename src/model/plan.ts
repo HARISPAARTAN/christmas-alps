@@ -75,7 +75,8 @@ export function versionsFor(n: number, versions: Version[], plans: Record<number
   const list = versions.filter((v) => v.day === n);
   if (n !== 5) return list;
   const after = plans[4]?.tpl ?? 'v1';
-  return list.filter((v) => v.after === after);
+  const match = list.filter((v) => v.after === after);
+  return match.length ? match : list.filter((v) => v.after === 'v1');
 }
 
 export const findVersion = (versions: Version[], n: number, id: string | null): Version | undefined =>

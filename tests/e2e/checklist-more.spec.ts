@@ -70,6 +70,24 @@ test('back up, restore, and refuse a bad file', async ({ page }, info) => {
   const [chooser2] = await Promise.all([page.waitForEvent('filechooser'), page.getByRole('button', { name: 'Restore' }).click()]);
   await chooser2.setFiles(bad);
   await expect(page.getByRole('status')).toContainText('Nothing changed. This file isn’t a Christmas Alps backup.');
+  await expect(page.getByText('€1 = CHF 0.94')).toBeVisible();
+});
+
+test('Undo puts back the plan from before a restore', async ({ page }, info) => {
+  await page.goto('./');
+  await tapTab(page, 'More');
+  const [dl] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Back up' }).click()]);
+  const saved = info.outputPath('undo-backup.json');
+  await dl.saveAs(saved);
+  await page.getByRole('button', { name: 'Higher rate' }).click();
+  await expect(page.getByText('€1 = CHF 0.95')).toBeVisible();
+  const [chooser] = await Promise.all([page.waitForEvent('filechooser'), page.getByRole('button', { name: 'Restore' }).click()]);
+  await chooser.setFiles(saved);
+  await expect(page.getByRole('status')).toContainText('Backup restored');
+  await expect(page.getByText('€1 = CHF 0.94')).toBeVisible();
+  await page.getByRole('status').getByRole('button', { name: 'Undo' }).click();
+  await expect(page.getByText('€1 = CHF 0.95')).toBeVisible();
+  await expect(page.getByRole('status')).toContainText('Your plan is back as it was');
 });
 
 test('exports the trip for My Maps', async ({ page }, info) => {

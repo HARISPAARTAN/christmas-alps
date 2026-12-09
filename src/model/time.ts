@@ -28,5 +28,5 @@ export const endOf = (s: { t: Min; dur: number }): Min => s.t + s.dur;
 
 export function suggestStart(stops: { t: Min; dur: number }[]): Min {
   if (!stops.length) return 600;
-  return roundUp(Math.max(...stops.map(endOf)) + 15, 15);
+  return clampDay(roundUp(Math.max(...stops.map(endOf)) + 15, 15));
 }

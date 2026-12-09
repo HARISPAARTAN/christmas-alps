@@ -61,3 +61,9 @@ describe('suggestStart', () => {
     expect(suggestStart([{ t: 600, dur: 60 }, { t: 540, dur: 30 }])).toBe(675);
   });
 });
+
+describe('suggestStart late in the day', () => {
+  it('never goes past the last allowed start', () => {
+    expect(suggestStart([{ t: 1380, dur: 60 }])).toBe(1425);
+  });
+});

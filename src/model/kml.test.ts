@@ -57,3 +57,11 @@ describe('kmlDays', () => {
     }]);
   });
 });
+
+describe('buildKml control characters', () => {
+  it('drops characters XML does not allow but keeps tab, LF and CR', () => {
+    const kml = buildKml('Doc', [{ n: 1, date: 'd', title: 't', pins: [{ name: 'A\u0000B\u0008C\u000BD\u000CE\u001FF\tG\nH\rI', time: '09:00', lat: 1, lon: 2, address: 'x' }] }]);
+    expect(kml).toContain('09:00 ABCDEF\tG\nH\rI');
+    expect(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/.test(kml)).toBe(false);
+  });
+});

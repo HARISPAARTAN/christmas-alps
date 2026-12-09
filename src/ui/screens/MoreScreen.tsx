@@ -21,8 +21,12 @@ export function MoreScreen() {
       showToast(`Nothing changed. ${r.error}`, undefined, 7000);
       return;
     }
+    const prev = state.value;
     replaceAll(r.state);
-    showToast('Backup restored');
+    showToast('Backup restored', undefined, 8000, () => {
+      replaceAll(prev);
+      showToast('Your plan is back as it was');
+    });
   };
   return (
     <>

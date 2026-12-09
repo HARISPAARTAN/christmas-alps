@@ -98,6 +98,9 @@ describe('versions for a day', () => {
   it('falls back to Day 4 Version 1', () => {
     expect(versionsFor(5, all, { 4: emptyPlan() }).map((x) => x.id)).toEqual(['a1']);
   });
+  it('never returns an empty list for Day 5', () => {
+    expect(versionsFor(5, all, { 4: { ...emptyPlan(), tpl: 'zzz' } }).map((x) => x.id)).toEqual(['a1']);
+  });
   it('finds a version by day and id', () => {
     expect(findVersion(all, 5, 'b2')?.id).toBe('b2');
     expect(findVersion(all, 5, null)).toBeUndefined();
