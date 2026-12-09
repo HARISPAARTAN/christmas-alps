@@ -5,3 +5,4 @@ data-src/private/
 test-results/
 playwright-report/
 *.log
+data-src/cache/previews/
