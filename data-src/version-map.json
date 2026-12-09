@@ -1,0 +1,457 @@
+{
+ "d1-p-v1": {
+  "day": 2,
+  "id": "v1",
+  "label": "Version 1",
+  "title": "Pilatus, then Lucerne at Christmas",
+  "desc": "Mountain in the morning, Lucerne’s lights in the evening.",
+  "stops": [
+   [
+    "pilatus-by-gondola-and-dragon-ride",
+    0
+   ],
+   [
+    "lion-monument",
+    0
+   ],
+   [
+    "1-hour-lake-cruise-burgenstock-catamaran",
+    1
+   ],
+   [
+    "old-town-squares-weinmarkt-kornmarkt-hirschenplatz",
+    1
+   ],
+   [
+    "chapel-bridge-and-the-reuss-riverfront",
+    1
+   ],
+   [
+    "eiszauber-ice-rink-europaplatz",
+    1
+   ],
+   [
+    "lucerne-christmas-train",
+    1
+   ]
+  ]
+ },
+ "d1-p-v2": {
+  "day": 2,
+  "id": "v2",
+  "label": "Version 2",
+  "title": "Lucerne old town, then Rigi at sunset",
+  "desc": "Old town and cruise first, then sunset on top of Rigi.",
+  "stops": [
+   [
+    "chapel-bridge-and-the-reuss-riverfront",
+    0
+   ],
+   [
+    "lion-monument",
+    1
+   ],
+   [
+    "1-hour-lake-cruise-burgenstock-catamaran",
+    1
+   ],
+   [
+    "rigi-by-cog-railway-from-vitznau",
+    0
+   ],
+   [
+    "rudolfs-christmas-market-inseli-park",
+    0
+   ]
+  ]
+ },
+ "d1-p-v3": {
+  "day": 2,
+  "id": "v3",
+  "label": "Version 3",
+  "title": "Rhine Falls, then Zürich at Christmas",
+  "desc": "No mountain: a waterfall and Zürich’s last market evening.",
+  "stops": [
+   [
+    "rhine-falls-paths-and-viewpoints",
+    0
+   ],
+   [
+    "munsterhof-christmas-market-zurich",
+    0
+   ],
+   [
+    "grossmunster-karlsturm-tower",
+    1
+   ],
+   [
+    "dorfli-christmas-market-niederdorf",
+    1
+   ],
+   [
+    "polybahn-funicular-to-the-eth-terrace",
+    1
+   ],
+   [
+    "bellevue-noel-market-and-advent-wreath-climb",
+    1
+   ],
+   [
+    "singing-christmas-tree-werdmuhleplatz",
+    1
+   ],
+   [
+    "polarzauber-winter-village-main-station",
+    1
+   ]
+  ]
+ },
+ "d2-p-v1": {
+  "day": 3,
+  "id": "v1",
+  "label": "Version 1",
+  "title": "Aiguille du Midi, Mer de Glace, Christmas Eve in town",
+  "desc": "Both big sights in your pass, then the Christmas village and parade.",
+  "stops": [
+   [
+    "aiguille-du-midi-3-842-m",
+    0
+   ],
+   [
+    "montenvers-train-mer-de-glace-and-ice-cave",
+    1
+   ],
+   [
+    "christmas-village-place-du-mont-blanc",
+    1
+   ],
+   [
+    "christmas-eve-parade-with-pere-noel",
+    1
+   ]
+  ]
+ },
+ "d2-p-v2": {
+  "day": 3,
+  "id": "v2",
+  "label": "Version 2",
+  "title": "Brévent view, alpine coaster, Mer de Glace",
+  "desc": "Head-on Mont Blanc view, alpine coaster, ice cave.",
+  "stops": [
+   [
+    "le-brevent-2-525-m",
+    0
+   ],
+   [
+    "les-planards-alpine-coaster",
+    0
+   ],
+   [
+    "montenvers-train-mer-de-glace-and-ice-cave",
+    1
+   ],
+   [
+    "christmas-village-place-du-mont-blanc",
+    1
+   ]
+  ]
+ },
+ "d2-p-v3": {
+  "day": 3,
+  "id": "v3",
+  "label": "Version 3",
+  "title": "Aiguille du Midi, then Chillon and Montreux on the way home",
+  "desc": "Mountain in the morning, lake castle and the last market on the way home.",
+  "stops": [
+   [
+    "aiguille-du-midi-3-842-m",
+    0
+   ],
+   [
+    "main-street-saint-michel-church-and-the-arve",
+    1
+   ],
+   [
+    "chateau-de-chillon",
+    0
+   ],
+   [
+    "montreux-christmas-market-last-day",
+    0
+   ]
+  ]
+ },
+ "d3-p-v1": {
+  "day": 4,
+  "id": "v1",
+  "label": "Version 1",
+  "title": "Schilthorn, Mürren and the Lauterbrunnen valley",
+  "desc": "The biggest view, a car-free village, the waterfall valley, then Interlaken lights.",
+  "stops": [
+   [
+    "schilthorn-and-piz-gloria-2-970-m",
+    0
+   ],
+   [
+    "murren-village",
+    1
+   ],
+   [
+    "staubbach-falls-and-lauterbrunnen",
+    0
+   ],
+   [
+    "iseltwald-jetty",
+    0
+   ],
+   [
+    "interlaken-hoheweg-lights-and-jungfrau-view",
+    0
+   ]
+  ]
+ },
+ "d3-p-v2": {
+  "day": 4,
+  "id": "v2",
+  "label": "Version 2",
+  "title": "Männlichen, Grindelwald First and sledging",
+  "desc": "Royal Walk, Cliff Walk and a 5 km sledge run, all on one pass.",
+  "stops": [
+   [
+    "mannlichen-and-the-royal-walk",
+    0
+   ],
+   [
+    "grindelwald-first-and-the-cliff-walk",
+    0
+   ],
+   [
+    "iseltwald-jetty",
+    0
+   ],
+   [
+    "interlaken-hoheweg-lights-and-jungfrau-view",
+    0
+   ]
+  ]
+ },
+ "d3-p-v3": {
+  "day": 4,
+  "id": "v3",
+  "label": "Version 3",
+  "title": "Oeschinensee, Thun castle, Blausee lanterns, thermal pools",
+  "desc": "Lake walk, castle, lantern walk at dusk and thermal pools. Easiest roads.",
+  "stops": [
+   [
+    "oeschinensee",
+    0
+   ],
+   [
+    "thun-old-town-and-covered-bridges",
+    0
+   ],
+   [
+    "blausee-path-of-1000-lights",
+    0
+   ],
+   [
+    "bernaqua-thermal-pools-bern-westside",
+    0
+   ]
+  ]
+ },
+ "d4-p-a1": {
+  "day": 5,
+  "id": "a1",
+  "label": "Option 1",
+  "after": "v1",
+  "title": "Grindelwald First all day",
+  "desc": "One mountain all day: Cliff Walk, Bachalpsee and the sledge run.",
+  "stops": [
+   [
+    "grindelwald-first-and-the-cliff-walk",
+    0
+   ]
+  ]
+ },
+ "d4-p-a2": {
+  "day": 5,
+  "id": "a2",
+  "label": "Option 2",
+  "after": "v1",
+  "title": "Männlichen and Kleine Scheidegg, then Bern by night",
+  "desc": "Royal Walk above Grindelwald, then Bern’s old town and Christmas market.",
+  "stops": [
+   [
+    "mannlichen-and-the-royal-walk",
+    0
+   ],
+   [
+    "old-town-arcades-zytglogge-minster-federal-palace-terrace-bear-park",
+    0
+   ]
+  ]
+ },
+ "d4-p-a3": {
+  "day": 5,
+  "id": "a3",
+  "label": "Option 3",
+  "after": "v1",
+  "title": "Both Grindelwald mountains on one pass",
+  "desc": "Royal Walk, Cliff Walk and a sledge run, all on one pass.",
+  "stops": [
+   [
+    "mannlichen-and-the-royal-walk",
+    0
+   ],
+   [
+    "grindelwald-first-and-the-cliff-walk",
+    0
+   ]
+  ]
+ },
+ "d4-p-b1": {
+  "day": 5,
+  "id": "b1",
+  "label": "Option 1",
+  "after": "v2",
+  "title": "Schilthorn, Mürren and Lauterbrunnen",
+  "desc": "The biggest view, a car-free village and the waterfall valley.",
+  "stops": [
+   [
+    "schilthorn-and-piz-gloria-2-970-m",
+    0
+   ],
+   [
+    "murren-village",
+    1
+   ],
+   [
+    "staubbach-falls-and-lauterbrunnen",
+    0
+   ]
+  ]
+ },
+ "d4-p-b2": {
+  "day": 5,
+  "id": "b2",
+  "label": "Option 2",
+  "after": "v2",
+  "title": "Wengen, Mürren and Staubbach on the pass, then Bern by night",
+  "desc": "Wengen, Mürren and Staubbach on one pass, then Bern’s lights.",
+  "stops": [
+   [
+    "wengen-by-train",
+    0
+   ],
+   [
+    "murren-village",
+    1
+   ],
+   [
+    "staubbach-falls-and-lauterbrunnen",
+    1
+   ],
+   [
+    "old-town-arcades-zytglogge-minster-federal-palace-terrace-bear-park",
+    0
+   ]
+  ]
+ },
+ "d4-p-b3": {
+  "day": 5,
+  "id": "b3",
+  "label": "Option 3",
+  "after": "v2",
+  "title": "Mürren and Staubbach, then Thun castle",
+  "desc": "A car-free cliff village and the waterfall, then Thun’s castle and old town.",
+  "stops": [
+   [
+    "murren-village",
+    0
+   ],
+   [
+    "staubbach-falls-and-lauterbrunnen",
+    0
+   ],
+   [
+    "thun-old-town-and-covered-bridges",
+    0
+   ]
+  ]
+ },
+ "d4-p-c1": {
+  "day": 5,
+  "id": "c1",
+  "label": "Option 1",
+  "after": "v3",
+  "title": "Schilthorn and Lauterbrunnen, then Iseltwald and Interlaken",
+  "desc": "Big view and waterfall valley, then a lake jetty and Interlaken’s lights.",
+  "stops": [
+   [
+    "schilthorn-and-piz-gloria-2-970-m",
+    0
+   ],
+   [
+    "murren-village",
+    1
+   ],
+   [
+    "staubbach-falls-and-lauterbrunnen",
+    0
+   ],
+   [
+    "iseltwald-jetty",
+    0
+   ],
+   [
+    "interlaken-hoheweg-lights-and-jungfrau-view",
+    0
+   ]
+  ]
+ },
+ "d4-p-c2": {
+  "day": 5,
+  "id": "c2",
+  "label": "Option 2",
+  "after": "v3",
+  "title": "Männlichen, First and sledging, then Interlaken lights",
+  "desc": "Royal Walk, Cliff Walk and sledging, then Interlaken after dark.",
+  "stops": [
+   [
+    "mannlichen-and-the-royal-walk",
+    0
+   ],
+   [
+    "grindelwald-first-and-the-cliff-walk",
+    0
+   ],
+   [
+    "interlaken-hoheweg-lights-and-jungfrau-view",
+    0
+   ]
+  ]
+ },
+ "d4-p-c3": {
+  "day": 5,
+  "id": "c3",
+  "label": "Option 3",
+  "after": "v3",
+  "title": "Staubbach, then First, then Interlaken",
+  "desc": "The waterfall first, then Grindelwald First, then Interlaken after dark.",
+  "stops": [
+   [
+    "staubbach-falls-and-lauterbrunnen",
+    0
+   ],
+   [
+    "grindelwald-first-and-the-cliff-walk",
+    0
+   ],
+   [
+    "interlaken-hoheweg-lights-and-jungfrau-view",
+    0
+   ]
+  ]
+ }
+}
