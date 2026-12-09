@@ -10,7 +10,7 @@ test('copy a version in, edit a stop, and keep it after a reload', async ({ page
   await expect(page.getByRole('status')).toContainText('Day 2 now uses Version 1');
 
   const route = page.getByRole('link', { name: /Open route in Google Maps|Route part 1 of/ }).first();
-  await expect(route).toHaveAttribute('href', /^https:\/\/www\.google\.com\/maps\/dir\/\?api=1&travelmode=driving&origin=Waltrigen/);
+  await expect(route).toHaveAttribute('href', /^https:\/\/www\.google\.com\/maps\/dir\/\?api=1&travelmode=driving&origin=47.08314%2C7.75149&destination=47.08314%2C7.75149/);
 
   const leaveBefore = toMin(await page.getByText(/^Leave \d\d:\d\d$/).textContent());
   await page.locator('.stop-card').first().click();

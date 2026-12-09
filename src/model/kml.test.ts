@@ -51,7 +51,7 @@ describe('kmlDays', () => {
     expect(kmlDays(info, { 2: plan }, (id) => byId[id])).toEqual([{
       n: 2, date: 'Wed 23 Dec', title: 'Lucerne',
       pins: [
-        { name: 'Lion Monument', time: '13:15', lat: 47.0585, lon: 8.3105, address: 'Löwendenkmal, Luzern' },
+        { name: 'Lion Monument', time: '13:15', lat: 47.0585, lon: 8.3105, address: '47.0585,8.3105' },
         { name: 'Fondue', time: '15:00', lat: 46.1, lon: 7.2, address: '46.1,7.2' },
       ],
     }]);

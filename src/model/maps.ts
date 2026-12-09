@@ -1,6 +1,10 @@
 import type { Activity, DayInfo, Lookup, Stop, TripDetails } from './types';
 
 export const FARM_Q = 'Waltrigen, 3463 Häusernmoos im Emmental, Switzerland';
+export const PLACE_LL: Record<string, string> = {
+  [FARM_Q]: '47.08314,7.75149',
+  'EuroAirport Basel-Mulhouse-Freiburg': '47.60324,7.52435',
+};
 const enc = encodeURIComponent;
 
 export interface RouteLink {
@@ -30,7 +34,7 @@ export function parseMapsLink(link: string): string | null {
 
 export function waypoint(a: Activity): string {
   if (a.own) return (a.link && parseMapsLink(a.link)) || a.name;
-  if (a.useCoords && a.lat != null && a.lon != null) return `${a.lat},${a.lon}`;
+  if (a.lat != null && a.lon != null) return `${a.lat},${a.lon}`;
   return a.q;
 }
 
@@ -40,8 +44,8 @@ export const actMapsUrl = (a: Activity): string =>
 export function endpoints(day: DayInfo, details: TripDetails): { from: string; to: string } {
   const farm = details.farmAddress.trim();
   return {
-    from: day.startsAtFarm && farm ? farm : day.fromQ,
-    to: day.endsAtFarm && farm ? farm : day.toQ,
+    from: day.startsAtFarm && farm ? farm : (PLACE_LL[day.fromQ] ?? day.fromQ),
+    to: day.endsAtFarm && farm ? farm : (PLACE_LL[day.toQ] ?? day.toQ),
   };
 }
 

@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import type { Activity, DayInfo, Stop, TripDetails } from './types';
-import { actMapsUrl, dayPoints, FARM_Q, parseMapsLink, placeUrl, routeLinks, waypoint } from './maps';
+import { actMapsUrl, dayPoints, FARM_Q, parseMapsLink, PLACE_LL, placeUrl, routeLinks, waypoint } from './maps';
+import { fromVersion } from './plan';
+import trip from '../data/trip.json';
 
 const base: Activity = {
   id: 'a', area: 'x', type: 'town', name: 'A', desc: '', price: '', amt: 0, cur: 'CHF',
@@ -11,6 +13,7 @@ const acts: Record<string, Activity> = {
   b: { ...base, id: 'b', q: 'Grossmünster, Zürich' },
   c: { ...base, id: 'c', q: 'C, Town' },
   coords: { ...base, id: 'coords', useCoords: true, lat: 46.62, lon: 8.03, q: 'Somewhere' },
+  builtin: { ...base, id: 'builtin', lat: 47.05, lon: 8.31, q: 'Löwendenkmal, Luzern' },
 };
 const lookup = (id: string): Activity | undefined => acts[id];
 const day: DayInfo = {
@@ -44,9 +47,10 @@ describe('parseMapsLink', () => {
 });
 
 describe('waypoint and actMapsUrl', () => {
-  it('uses the search name by default and coordinates when asked to', () => {
+  it('uses coordinates whenever a built-in activity has them, else its search name', () => {
     expect(waypoint(acts.a)).toBe('A, Town');
     expect(waypoint(acts.coords)).toBe('46.62,8.03');
+    expect(waypoint(acts.builtin)).toBe('47.05,8.31');
   });
   it("uses what it can read from an own activity's link, else its name", () => {
     const own: Activity = { ...base, own: true, name: 'Fondue', link: 'https://maps.app.goo.gl/AbC123' };
@@ -68,19 +72,23 @@ describe('waypoint and actMapsUrl', () => {
 });
 
 describe('dayPoints', () => {
+  const FARM_LL = '47.08314,7.75149';
+  it('uses coordinates for the farm ends and a stop that has them', () => {
+    expect(dayPoints(day, [st('builtin')], lookup, noDetails)).toEqual([FARM_LL, '47.05,8.31', FARM_LL]);
+  });
   it('runs from the day start through driven stops to the day end', () => {
     expect(dayPoints(day, [st('a'), st('b'), st('c', true)], lookup, noDetails))
-      .toEqual([FARM_Q, 'A, Town', 'Grossmünster, Zürich', FARM_Q]);
+      .toEqual([PLACE_LL[FARM_Q], 'A, Town', 'Grossmünster, Zürich', PLACE_LL[FARM_Q]]);
   });
   it('keeps the first stop even when it is marked as walking', () => {
-    expect(dayPoints(day, [st('a', true)], lookup, noDetails)).toEqual([FARM_Q, 'A, Town', FARM_Q]);
+    expect(dayPoints(day, [st('a', true)], lookup, noDetails)).toEqual([PLACE_LL[FARM_Q], 'A, Town', PLACE_LL[FARM_Q]]);
   });
   it('uses the farm address from Trip details once it is set', () => {
     const d = { ...noDetails, farmAddress: 'Farm road 1, 3463 Häusernmoos' };
     expect(dayPoints(day, [st('a')], lookup, d)).toEqual(['Farm road 1, 3463 Häusernmoos', 'A, Town', 'Farm road 1, 3463 Häusernmoos']);
   });
   it('drops a place repeated straight after itself, and unknown places', () => {
-    expect(dayPoints(day, [st('a'), st('a'), st('gone')], lookup, noDetails)).toEqual([FARM_Q, 'A, Town', FARM_Q]);
+    expect(dayPoints(day, [st('a'), st('a'), st('gone')], lookup, noDetails)).toEqual([PLACE_LL[FARM_Q], 'A, Town', PLACE_LL[FARM_Q]]);
   });
 });
 
@@ -106,5 +114,24 @@ describe('routeLinks', () => {
   });
   it('makes no link from a single point', () => {
     expect(routeLinks(['A'])).toEqual([]);
+  });
+});
+
+describe('trip data routes', () => {
+  const LL = /^-?\d+(\.\d+)?,-?\d+(\.\d+)?$/;
+  const t = trip as unknown as { days: DayInfo[]; acts: Record<string, Activity>; versions: import('./types').Version[] };
+  it('has coordinates for every day endpoint', () => {
+    for (const d of t.days) {
+      expect(PLACE_LL[d.fromQ], d.fromQ).toBeTruthy();
+      expect(PLACE_LL[d.toQ], d.toQ).toBeTruthy();
+    }
+  });
+  it('builds every version route from coordinates only', () => {
+    const look = (id: string): Activity | undefined => t.acts[id];
+    for (const v of t.versions) {
+      const d = t.days.find((x) => x.n === v.day)!;
+      const plan = fromVersion(v);
+      for (const p of dayPoints(d, plan.stops, look, noDetails)) expect(p, `${v.id}: ${p}`).toMatch(LL);
+    }
   });
 });
