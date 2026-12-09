@@ -1,0 +1,3 @@
+#!/bin/sh
+# Refuse to push if a tracked file or the build output contains a private word.
+npm run --silent check:private

@@ -53,7 +53,11 @@
       "status": "unconfirmed", "q": "Coop Huttwil"
     }
   ],
-  "text": {},
+  "text": {
+    "murten-old-town": { "desc": "Walled medieval town on a lake, 36 min from the farm." },
+    "bernaqua-thermal-pools-bern-westside": { "desc": "Indoor and outdoor pools and slides, 15 min from the farm." },
+    "gruyeres-castle-and-town": { "desc": "Car-free hilltop town and castle, 51 min from the farm." }
+  },
   "days": [
     {
       "n": 1, "wd": "Tue", "dd": "22", "date": "Tue 22 Dec", "title": "Basel → the farm",
@@ -138,7 +142,11 @@
       ]
     }
   ],
-  "known": {},
+  "known": {
+    "2/v1": ["Closes at 19:15, you’d stay until 19:30"],
+    "3/v3": ["Closes at 17:00, you’d stay until 17:15"],
+    "4/v2": ["Ends after sunset (16:45)"]
+  },
   "checks": [
     { "id": "c01", "text": "Get the farm’s exact address from the host", "when": "Before 22 Dec" },
     { "id": "c02", "text": "Pack a portable CO alarm: the farm flat has none", "when": "Before 22 Dec" },
