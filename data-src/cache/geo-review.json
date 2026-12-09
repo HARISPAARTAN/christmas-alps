@@ -141,16 +141,16 @@
    "id": "eiszauber-ice-rink-europaplatz",
    "name": "Eiszauber ice rink, Europaplatz",
    "area": "Lucerne",
-   "q": "Europaplatz, Luzern",
-   "label": "Europaplatz, Altstadt, Luzern, 6002, Schweiz / Suisse / Svizzera / Svizra",
+   "q": "Eiszauber, Europaplatz, Luzern",
+   "label": "checked by hand",
    "km": 0
   },
   {
    "id": "christmas-on-ice-skating-show",
    "name": "Christmas on Ice skating show",
    "area": "Lucerne",
-   "q": "Europaplatz, Luzern",
-   "label": "Europaplatz, Altstadt, Luzern, 6002, Schweiz / Suisse / Svizzera / Svizra",
+   "q": "Eiszauber, Europaplatz, Luzern",
+   "label": "checked by hand",
    "km": 0
   },
   {
@@ -261,8 +261,8 @@
    "id": "pilatus-parking-kriens",
    "name": "Pilatus parking, Kriens",
    "area": "Lucerne mountains",
-   "q": "Pilatus-Bahnen, Kriens",
-   "label": "Pilatus-Bahnen, Schlossweg, Wichlere, Obernau, Kriens, Luzern, 6010, Schweiz / Suisse / Svizzera / Svizra",
+   "q": "Pilatus Talstation Parkplatz, Kriens",
+   "label": "checked by hand",
    "km": 11
   },
   {
@@ -365,8 +365,8 @@
    "id": "rhine-falls-parking-schloss-laufen-side",
    "name": "Rhine Falls parking, Schloss Laufen side",
    "area": "Rhine Falls & Zürich",
-   "q": "Schloss Laufen, Uhwiesen",
-   "label": "Schloss Laufen, Untere Aussichtsplattform, Nohl, Uhwiesen, Laufen-Uhwiesen, Bezirk Andelfingen, Zürich, 8248, Schweiz / Suisse / Svizzera / Svizra",
+   "q": "Parkplatz Schloss Laufen am Rheinfall",
+   "label": "checked by hand",
    "km": 34
   },
   {
@@ -773,8 +773,8 @@
    "id": "montreux-lakeside-promenade",
    "name": "Montreux lakeside promenade",
    "area": "Lake Geneva",
-   "q": "Quai de la Rouvenaz, Montreux",
-   "label": "Quai de la Rouvenaz, Vernex, Pallens, Chernex, Montreux, District de la Riviera-Pays-d'Enhaut, Vaud, 1822, Schweiz / Suisse / Svizzera / Svizra",
+   "q": "Freddie Mercury Statue, Montreux",
+   "label": "checked by hand",
    "km": 1
   },
   {
@@ -861,8 +861,8 @@
    "id": "big-pintenfritz-sledge-run-from-the-faulhorn",
    "name": "Big Pintenfritz sledge run from the Faulhorn",
    "area": "Grindelwald",
-   "q": "Faulhorn",
-   "label": "Faulhorn, Iseltwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3807, Schweiz / Suisse / Svizzera / Svizra",
+   "q": "Faulhorn sledge run, Grindelwald",
+   "label": "checked by hand",
    "km": 6
   },
   {
@@ -877,8 +877,8 @@
    "id": "eiger-run-by-night",
    "name": "Eiger Run by Night",
    "area": "Grindelwald",
-   "q": "Eiger Express, Grindelwald",
-   "label": "Eiger Express, Eigertrail, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra",
+   "q": "Eiger Run, Grindelwald",
+   "label": "checked by hand",
    "km": 3
   },
   {
@@ -1021,24 +1021,24 @@
    "id": "wengen-ice-rink",
    "name": "Wengen ice rink",
    "area": "Lauterbrunnen & Mürren",
-   "q": "Wengen",
-   "label": "Wengen, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3823, Schweiz / Suisse / Svizzera / Svizra",
+   "q": "Ice rink, Wengen",
+   "label": "checked by hand",
    "km": 5
   },
   {
    "id": "fox-run-sledge-run-wengernalp-to-wengen",
    "name": "Fox Run sledge run, Wengernalp to Wengen",
    "area": "Lauterbrunnen & Mürren",
-   "q": "Wengernalp",
-   "label": "Wengernalp, Mendelssohnweg, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3824, Schweiz / Suisse / Svizzera / Svizra",
+   "q": "Fox Run sledge run, Wengen",
+   "label": "checked by hand",
    "km": 3
   },
   {
    "id": "iseltwald-jetty",
    "name": "Iseltwald jetty",
    "area": "Interlaken & Lake Brienz",
-   "q": "Iseltwald",
-   "label": "Iseltwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3807, Schweiz / Suisse / Svizzera / Svizra",
+   "q": "Iseltwald Steg, Iseltwald",
+   "label": "checked by hand",
    "km": 8
   },
   {
@@ -1053,16 +1053,16 @@
    "id": "magic-park-ice-rink-interlaken",
    "name": "Magic Park ice rink, Interlaken",
    "area": "Interlaken & Lake Brienz",
-   "q": "Höheweg, Interlaken",
-   "label": "Höheweg, Interlaken, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3800, Schweiz / Suisse / Svizzera / Svizra",
+   "q": "Magic Park ice rink, Interlaken",
+   "label": "checked by hand",
    "km": 0
   },
   {
    "id": "jetboat-on-lake-brienz",
    "name": "Jetboat on Lake Brienz",
    "area": "Interlaken & Lake Brienz",
-   "q": "Interlaken Ost",
-   "label": "Interlaken Ost, 5, Untere Bönigstrasse, Interlaken, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3800, Schweiz / Suisse / Svizzera / Svizra",
+   "q": "Jetboat Lake Brienz, Interlaken",
+   "label": "checked by hand",
    "km": 1
   },
   {
@@ -1173,8 +1173,8 @@
    "id": "kandersteg-ice-rink",
    "name": "Kandersteg ice rink",
    "area": "Thun & Kandersteg",
-   "q": "Kandersteg",
-   "label": "Kandersteg, Verwaltungskreis Frutigen-Niedersimmental, Verwaltungsregion Oberland, Bern/Berne, 3718, Schweiz / Suisse / Svizzera / Svizra",
+   "q": "Ice rink, Kandersteg",
+   "label": "checked by hand",
    "km": 12
   },
   {

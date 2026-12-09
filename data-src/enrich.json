@@ -132,9 +132,11 @@
   "amt": 55,
   "cur": "CHF",
   "dur": 360,
-  "q": "Faulhorn",
+  "q": "Faulhorn sledge run, Grindelwald",
   "est": true,
-  "daylight": true
+  "daylight": true,
+  "lat": 46.67493,
+  "lon": 7.99932
  },
  "birg-thrill-walk": {
   "type": "mountain",
@@ -222,9 +224,11 @@
   "amt": 0,
   "cur": "CHF",
   "dur": 30,
-  "q": "Europaplatz, Luzern",
+  "q": "Eiszauber, Europaplatz, Luzern",
   "open": "17:00",
-  "close": "17:30"
+  "close": "17:30",
+  "lat": 47.05071,
+  "lon": 8.31278
  },
  "christmas-village-place-du-mont-blanc": {
   "type": "market",
@@ -268,7 +272,9 @@
   "amt": 0,
   "cur": "CHF",
   "dur": 60,
-  "q": "Eiger Express, Grindelwald"
+  "q": "Eiger Run, Grindelwald",
+  "lat": 46.5999,
+  "lon": 7.99754
  },
  "einstein-museum-and-bern-historical-museum": {
   "type": "museum",
@@ -285,9 +291,11 @@
   "amt": 0,
   "cur": "CHF",
   "dur": 60,
-  "q": "Europaplatz, Luzern",
+  "q": "Eiszauber, Europaplatz, Luzern",
   "open": "11:30",
-  "close": "22:00"
+  "close": "22:00",
+  "lat": 47.05071,
+  "lon": 8.31278
  },
  "fifa-museum-zurich": {
   "type": "museum",
@@ -322,9 +330,11 @@
   "amt": 64,
   "cur": "CHF",
   "dur": 60,
-  "q": "Wengernalp",
+  "q": "Fox Run sledge run, Wengen",
   "pass": "jp",
-  "daylight": true
+  "daylight": true,
+  "lat": 46.57568,
+  "lon": 7.93903
  },
  "funky-chocolate-club-workshop": {
   "type": "fun",
@@ -509,8 +519,10 @@
   "amt": 5,
   "cur": "CHF",
   "dur": 40,
-  "q": "Iseltwald",
-  "daylight": true
+  "q": "Iseltwald Steg, Iseltwald",
+  "daylight": true,
+  "lat": 46.71046,
+  "lon": 7.96346
  },
  "jesuit-church": {
   "type": "castle",
@@ -526,8 +538,10 @@
   "amt": 79,
   "cur": "CHF",
   "dur": 60,
-  "q": "Interlaken Ost",
-  "est": true
+  "q": "Jetboat Lake Brienz, Interlaken",
+  "est": true,
+  "lat": 46.69045,
+  "lon": 7.869
  },
  "jungfraujoch-top-of-europe": {
   "type": "mountain",
@@ -542,8 +556,10 @@
   "amt": 11,
   "cur": "CHF",
   "dur": 60,
-  "q": "Kandersteg",
-  "est": true
+  "q": "Ice rink, Kandersteg",
+  "est": true,
+  "lat": 46.49759,
+  "lon": 7.67566
  },
  "kunsthaus-zurich": {
   "type": "museum",
@@ -744,10 +760,12 @@
   "amt": 11,
   "cur": "CHF",
   "dur": 90,
-  "q": "Höheweg, Interlaken",
+  "q": "Magic Park ice rink, Interlaken",
   "open": "11:00",
   "close": "18:00",
-  "est": true
+  "est": true,
+  "lat": 46.68773,
+  "lon": 7.86085
  },
  "main-street-saint-michel-church-and-the-arve": {
   "type": "town",
@@ -805,7 +823,9 @@
   "amt": 0,
   "cur": "CHF",
   "dur": 30,
-  "q": "Quai de la Rouvenaz, Montreux"
+  "q": "Freddie Mercury Statue, Montreux",
+  "lat": 46.43264,
+  "lon": 6.90939
  },
  "munot-fortress-schaffhausen": {
   "type": "castle",
@@ -961,7 +981,9 @@
   "amt": 5,
   "cur": "CHF",
   "dur": 60,
-  "q": "Pilatus-Bahnen, Kriens"
+  "q": "Pilatus Talstation Parkplatz, Kriens",
+  "lat": 47.03055,
+  "lon": 8.27732
  },
  "planetarium-and-filmtheater": {
   "type": "museum",
@@ -1022,7 +1044,9 @@
   "amt": 11,
   "cur": "CHF",
   "dur": 60,
-  "q": "Schloss Laufen, Uhwiesen"
+  "q": "Parkplatz Schloss Laufen am Rheinfall",
+  "lat": 47.6768,
+  "lon": 8.61485
  },
  "rhine-falls-paths-and-viewpoints": {
   "type": "water",
@@ -1404,9 +1428,11 @@
   "amt": 12,
   "cur": "CHF",
   "dur": 60,
-  "q": "Wengen",
+  "q": "Ice rink, Wengen",
   "open": "10:00",
-  "close": "18:00"
+  "close": "18:00",
+  "lat": 46.60544,
+  "lon": 7.92172
  },
  "winter-hiking-and-sledging-pass-1-day": {
   "type": "fun",
