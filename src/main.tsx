@@ -1,3 +1,6 @@
 import { render } from 'preact';
+import './ui/styles.css';
+import { App } from './ui/App';
+import { boot } from './store/store';
 
-render(<p>Christmas in the Alps</p>, document.getElementById('app')!);
+void boot().then(() => render(<App />, document.getElementById('app')!));
