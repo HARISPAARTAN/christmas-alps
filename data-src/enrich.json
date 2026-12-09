@@ -1,0 +1,1438 @@
+{
+ "1-hour-lake-cruise-burgenstock-catamaran": {
+  "type": "water",
+  "amt": 22,
+  "cur": "CHF",
+  "dur": 55,
+  "q": "Schiffstation Luzern, Luzern",
+  "open": "09:07",
+  "close": "20:02",
+  "est": true,
+  "last": "19:07",
+  "lastLabel": "Last boat"
+ },
+ "aiguille-du-midi-3-842-m": {
+  "type": "mountain",
+  "amt": 60,
+  "cur": "EUR",
+  "inPass": true,
+  "est": true,
+  "dur": 150,
+  "q": "Aiguille du Midi, Chamonix",
+  "open": "08:30",
+  "last": "14:20",
+  "lastLabel": "Last slot",
+  "close": "16:30"
+ },
+ "allmendhubel-funicular-murren": {
+  "type": "mountain",
+  "amt": 64,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Allmendhubel funicular, Mürren",
+  "pass": "jp"
+ },
+ "annecy-old-town-and-noel-des-alpes": {
+  "type": "town",
+  "amt": 0,
+  "cur": "EUR",
+  "dur": 150,
+  "q": "Vieille ville, Annecy"
+ },
+ "bachalpsee-winter-trail": {
+  "type": "water",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 120,
+  "q": "Bachalpsee, Grindelwald",
+  "daylight": true
+ },
+ "bains-de-lavey-thermal-baths": {
+  "type": "water",
+  "amt": 32,
+  "cur": "CHF",
+  "dur": 180,
+  "q": "Bains de Lavey, Lavey-les-Bains",
+  "est": true,
+  "open": "09:00",
+  "last": "20:00",
+  "lastLabel": "Last entry",
+  "close": "21:00"
+ },
+ "balme-le-tour-and-charamillon": {
+  "type": "mountain",
+  "amt": 15,
+  "cur": "EUR",
+  "inPass": true,
+  "est": true,
+  "dur": 150,
+  "q": "Balme, Le Tour, Chamonix",
+  "open": "09:00",
+  "close": "16:30"
+ },
+ "basel-christmas-markets-barfusserplatz-and-munsterplatz": {
+  "type": "market",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Barfüsserplatz, Basel",
+  "open": "11:00",
+  "close": "20:00"
+ },
+ "basel-minster-tower": {
+  "type": "castle",
+  "amt": 6,
+  "cur": "CHF",
+  "dur": 40,
+  "q": "Basler Münster, Basel",
+  "open": "16:00",
+  "close": "18:00"
+ },
+ "basel-old-town-and-the-rhine": {
+  "type": "town",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Basler Münster, Basel"
+ },
+ "bellevue-noel-market-and-advent-wreath-climb": {
+  "type": "market",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 45,
+  "q": "Bellevueplatz, Zürich",
+  "open": "11:00",
+  "close": "22:00"
+ },
+ "bern-minster-tower": {
+  "type": "castle",
+  "amt": 6,
+  "cur": "CHF",
+  "dur": 45,
+  "q": "Berner Münster, Bern",
+  "last": "15:30",
+  "lastLabel": "Last climb",
+  "est": true
+ },
+ "bernaqua-thermal-pools-bern-westside": {
+  "type": "water",
+  "amt": 48,
+  "cur": "CHF",
+  "dur": 150,
+  "q": "Bernaqua, Bern",
+  "open": "09:00",
+  "close": "22:00"
+ },
+ "big-pintenfritz-sledge-run-from-the-faulhorn": {
+  "type": "fun",
+  "amt": 55,
+  "cur": "CHF",
+  "dur": 360,
+  "q": "Faulhorn sledge run, Grindelwald",
+  "est": true,
+  "daylight": true
+ },
+ "birg-thrill-walk": {
+  "type": "mountain",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 20,
+  "q": "Thrill Walk Birg, Mürren",
+  "daylight": true
+ },
+ "blausee-path-of-1000-lights": {
+  "type": "water",
+  "amt": 6,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Blausee, Kandergrund",
+  "open": "16:00",
+  "close": "20:00",
+  "est": true
+ },
+ "bodmi-arena-sledging": {
+  "type": "fun",
+  "amt": 10,
+  "cur": "CHF",
+  "dur": 75,
+  "q": "Bodmi sledging arena, Grindelwald",
+  "close": "16:30",
+  "daylight": true
+ },
+ "bourbaki-panorama": {
+  "type": "museum",
+  "amt": 15,
+  "cur": "CHF",
+  "dur": 55,
+  "q": "Bourbaki Panorama, Luzern",
+  "open": "10:00",
+  "close": "17:00",
+  "student": "Students CHF 12"
+ },
+ "brunni-engelberg": {
+  "type": "mountain",
+  "amt": 48,
+  "cur": "CHF",
+  "dur": 240,
+  "q": "Brunnibahnen, Engelberg",
+  "open": "08:20",
+  "close": "17:00"
+ },
+ "cable-car-stechelberg-murren": {
+  "type": "mountain",
+  "amt": 64,
+  "cur": "CHF",
+  "dur": 90,
+  "q": "Schilthornbahn Stechelberg, Lauterbrunnen",
+  "pass": "jp"
+ },
+ "chapel-bridge-and-the-reuss-riverfront": {
+  "type": "town",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 30,
+  "q": "Kapellbrücke, Luzern"
+ },
+ "chateau-de-chillon": {
+  "type": "castle",
+  "amt": 15,
+  "cur": "CHF",
+  "dur": 90,
+  "q": "Château de Chillon, Veytaux",
+  "open": "10:00",
+  "close": "17:00",
+  "last": "16:00",
+  "lastLabel": "Last entry",
+  "student": "Students CHF 12.50"
+ },
+ "christmas-eve-parade-with-pere-noel": {
+  "type": "fun",
+  "amt": 0,
+  "cur": "EUR",
+  "dur": 60,
+  "q": "Place du Mont-Blanc, Chamonix",
+  "est": true
+ },
+ "christmas-on-ice-skating-show": {
+  "type": "fun",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 30,
+  "q": "Eiszauber, Europaplatz, Luzern",
+  "open": "17:00",
+  "close": "17:30"
+ },
+ "christmas-village-place-du-mont-blanc": {
+  "type": "market",
+  "amt": 0,
+  "cur": "EUR",
+  "dur": 45,
+  "q": "Place du Mont-Blanc, Chamonix",
+  "open": "11:30",
+  "close": "19:00"
+ },
+ "dog-sledding-evolution-2-les-houches": {
+  "type": "fun",
+  "amt": 190,
+  "cur": "EUR",
+  "dur": 60,
+  "q": "Evolution 2, Les Houches",
+  "est": true
+ },
+ "dog-sledding-huskydalen": {
+  "type": "fun",
+  "amt": 105,
+  "cur": "EUR",
+  "dur": 60,
+  "q": "Huskydalen, Chamonix"
+ },
+ "dorfli-christmas-market-niederdorf": {
+  "type": "market",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 45,
+  "q": "Niederdorf, Zürich",
+  "open": "11:00",
+  "close": "21:00"
+ },
+ "eiger-run-by-night": {
+  "type": "fun",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Eiger Run, Grindelwald"
+ },
+ "einstein-museum-and-bern-historical-museum": {
+  "type": "museum",
+  "amt": 18,
+  "cur": "CHF",
+  "dur": 105,
+  "q": "Einstein Museum, Bern",
+  "open": "10:00",
+  "close": "17:00",
+  "est": true
+ },
+ "eiszauber-ice-rink-europaplatz": {
+  "type": "fun",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Eiszauber, Europaplatz, Luzern",
+  "open": "11:30",
+  "close": "22:00"
+ },
+ "fifa-museum-zurich": {
+  "type": "museum",
+  "amt": 26,
+  "cur": "CHF",
+  "dur": 105,
+  "q": "FIFA Museum, Zürich",
+  "open": "10:00",
+  "close": "18:00",
+  "student": "Students CHF 20"
+ },
+ "first-flyer-zip-line-or-first-glider": {
+  "type": "fun",
+  "amt": 35,
+  "cur": "CHF",
+  "dur": 30,
+  "q": "First Flyer, Grindelwald",
+  "est": true,
+  "daylight": true
+ },
+ "fondation-beyeler-riehen": {
+  "type": "museum",
+  "amt": 30,
+  "cur": "CHF",
+  "dur": 120,
+  "q": "Fondation Beyeler, Riehen",
+  "open": "10:00",
+  "close": "18:00"
+ },
+ "fox-run-sledge-run-wengernalp-to-wengen": {
+  "type": "fun",
+  "amt": 64,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Fox Run sledge run, Wengen",
+  "pass": "jp",
+  "daylight": true
+ },
+ "funky-chocolate-club-workshop": {
+  "type": "fun",
+  "amt": 65,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Funky Chocolate Club, Interlaken"
+ },
+ "geneva-jet-d-eau": {
+  "type": "water",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 30,
+  "q": "Jet d'Eau, Genève",
+  "open": "10:00",
+  "close": "16:00",
+  "daylight": true
+ },
+ "glacier-3000-and-peak-walk": {
+  "type": "mountain",
+  "amt": 95,
+  "cur": "CHF",
+  "dur": 180,
+  "q": "Glacier 3000, Col du Pillon",
+  "open": "09:00",
+  "close": "16:30"
+ },
+ "glacier-garden": {
+  "type": "museum",
+  "amt": 24,
+  "cur": "CHF",
+  "dur": 75,
+  "q": "Gletschergarten, Luzern",
+  "open": "10:00",
+  "close": "17:00",
+  "student": "Students CHF 18"
+ },
+ "gornergrat-zermatt": {
+  "type": "mountain",
+  "amt": 102,
+  "cur": "CHF",
+  "dur": 180,
+  "q": "Gornergratbahn, Zermatt",
+  "est": true,
+  "open": "08:24"
+ },
+ "grands-montets-argentiere": {
+  "type": "mountain",
+  "amt": 0,
+  "cur": "EUR",
+  "inPass": false,
+  "dur": 60,
+  "q": "Grands Montets, Argentière"
+ },
+ "grindelwald-first-and-the-cliff-walk": {
+  "type": "mountain",
+  "amt": 64,
+  "cur": "CHF",
+  "dur": 150,
+  "q": "Grindelwald First, Grindelwald",
+  "pass": "jp",
+  "open": "08:00",
+  "close": "16:15",
+  "daylight": true
+ },
+ "grindelwald-glacier-canyon": {
+  "type": "water",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Gletscherschlucht, Grindelwald"
+ },
+ "grindelwald-sports-centre": {
+  "type": "fun",
+  "amt": 10,
+  "cur": "CHF",
+  "dur": 90,
+  "q": "Sportzentrum Grindelwald, Grindelwald"
+ },
+ "grindelwald-terminal-parking": {
+  "type": "travel",
+  "amt": 15,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Grindelwald Terminal parking, Grindelwald"
+ },
+ "grindelwald-village-walk": {
+  "type": "town",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 30,
+  "q": "Grindelwald village centre, Grindelwald"
+ },
+ "grossmunster-karlsturm-tower": {
+  "type": "castle",
+  "amt": 5,
+  "cur": "CHF",
+  "dur": 30,
+  "q": "Grossmünster, Zürich",
+  "open": "10:00",
+  "close": "17:00",
+  "student": "Students CHF 2"
+ },
+ "gruyeres-castle-and-town": {
+  "type": "castle",
+  "amt": 13,
+  "cur": "CHF",
+  "dur": 90,
+  "q": "Château de Gruyères, Gruyères",
+  "open": "10:00",
+  "close": "17:00",
+  "last": "16:15",
+  "lastLabel": "Last entry"
+ },
+ "guided-snowshoe-half-day": {
+  "type": "fun",
+  "amt": 53,
+  "cur": "EUR",
+  "dur": 210,
+  "q": "Compagnie des Guides, Chamonix",
+  "est": true
+ },
+ "gurten-funicular": {
+  "type": "mountain",
+  "amt": 13,
+  "cur": "CHF",
+  "dur": 90,
+  "q": "Gurtenbahn, Bern",
+  "last": "20:00",
+  "lastLabel": "Last trip up"
+ },
+ "harder-kulm-schynige-platte-brienz-rothorn-lake-boats": {
+  "type": "mountain",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Harder Kulm, Interlaken"
+ },
+ "helicopter-flight-around-mont-blanc": {
+  "type": "fun",
+  "amt": 245,
+  "cur": "EUR",
+  "dur": 60,
+  "q": "Héliport de Chamonix",
+  "est": true
+ },
+ "helicopter-flight-from-mannlichen": {
+  "type": "fun",
+  "amt": 95,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Helicopter flight Männlichen, Grindelwald",
+  "daylight": true
+ },
+ "helicopter-skydive-interlaken": {
+  "type": "fun",
+  "amt": 515,
+  "cur": "CHF",
+  "dur": 150,
+  "q": "Helicopter skydive, Interlaken",
+  "est": true,
+  "daylight": true
+ },
+ "ice-climbing-for-the-first-time": {
+  "type": "fun",
+  "amt": 170,
+  "cur": "EUR",
+  "dur": 480,
+  "q": "Compagnie des Guides, Chamonix"
+ },
+ "interlaken-hoheweg-lights-and-jungfrau-view": {
+  "type": "town",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Höheweg, Interlaken"
+ },
+ "iseltwald-jetty": {
+  "type": "water",
+  "amt": 5,
+  "cur": "CHF",
+  "dur": 40,
+  "q": "Iseltwald Steg, Iseltwald",
+  "daylight": true
+ },
+ "jesuit-church": {
+  "type": "castle",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 15,
+  "q": "Jesuitenkirche, Luzern",
+  "open": "06:30",
+  "close": "18:30"
+ },
+ "jetboat-on-lake-brienz": {
+  "type": "fun",
+  "amt": 79,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Jetboat Lake Brienz, Interlaken",
+  "est": true
+ },
+ "jungfraujoch-top-of-europe": {
+  "type": "mountain",
+  "amt": 100.6,
+  "cur": "CHF",
+  "dur": 420,
+  "q": "Jungfraujoch, Grindelwald",
+  "est": true
+ },
+ "kandersteg-ice-rink": {
+  "type": "fun",
+  "amt": 11,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Ice rink, Kandersteg",
+  "est": true
+ },
+ "kunsthaus-zurich": {
+  "type": "museum",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 105,
+  "q": "Kunsthaus Zürich",
+  "open": "10:00",
+  "close": "18:00"
+ },
+ "kunstmuseum-basel": {
+  "type": "museum",
+  "amt": 25,
+  "cur": "CHF",
+  "dur": 105,
+  "q": "Kunstmuseum Basel, Basel",
+  "open": "10:00",
+  "close": "18:00"
+ },
+ "kunstmuseum-bern": {
+  "type": "museum",
+  "amt": 24,
+  "cur": "CHF",
+  "dur": 105,
+  "q": "Kunstmuseum Bern, Bern",
+  "open": "10:00",
+  "close": "17:00",
+  "student": "Students CHF 12"
+ },
+ "kunstmuseum-luzern": {
+  "type": "museum",
+  "amt": 15,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Kunstmuseum Luzern, Luzern",
+  "open": "11:00",
+  "close": "19:00"
+ },
+ "la-flegere": {
+  "type": "mountain",
+  "amt": 25,
+  "cur": "EUR",
+  "inPass": true,
+  "dur": 90,
+  "q": "Télécabine La Flégère, Chamonix",
+  "open": "08:50",
+  "last": "16:15",
+  "lastLabel": "Last trip up",
+  "close": "16:45"
+ },
+ "la-maison-du-gruyere-show-dairy": {
+  "type": "museum",
+  "amt": 8,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "La Maison du Gruyère, Pringy",
+  "open": "09:00",
+  "close": "18:00"
+ },
+ "lake-thun-winter-boat": {
+  "type": "water",
+  "amt": 83,
+  "cur": "CHF",
+  "dur": 240,
+  "q": "Lake Thun boat, Thun",
+  "est": true
+ },
+ "lantern-trail-seebrucke-and-lake-promenade": {
+  "type": "water",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 30,
+  "q": "Seebrücke, Luzern"
+ },
+ "lauterbrunnen-grutschalp-murren": {
+  "type": "mountain",
+  "amt": 64,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Grütschalp cable car, Lauterbrunnen",
+  "pass": "jp"
+ },
+ "le-brevent-2-525-m": {
+  "type": "mountain",
+  "amt": 43,
+  "cur": "EUR",
+  "inPass": true,
+  "dur": 120,
+  "q": "Télécabine Planpraz Brévent, Chamonix",
+  "open": "08:50",
+  "last": "15:45",
+  "lastLabel": "Last trip up",
+  "close": "16:30"
+ },
+ "les-houches-prarion-and-bellevue": {
+  "type": "mountain",
+  "amt": 20,
+  "cur": "EUR",
+  "inPass": true,
+  "est": true,
+  "dur": 90,
+  "q": "Télécabine Prarion, Les Houches",
+  "open": "08:45",
+  "close": "16:30"
+ },
+ "les-planards-alpine-coaster": {
+  "type": "fun",
+  "amt": 10,
+  "cur": "EUR",
+  "dur": 45,
+  "q": "Les Planards, Chamonix",
+  "open": "11:00",
+  "close": "17:30"
+ },
+ "leukerbad-therme-and-gemmi": {
+  "type": "water",
+  "amt": 39,
+  "cur": "CHF",
+  "dur": 180,
+  "q": "Leukerbad Therme, Leukerbad",
+  "est": true,
+  "open": "08:00",
+  "close": "20:00"
+ },
+ "lichterschwimmen-zurich": {
+  "type": "water",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Rathausbrücke, Zürich"
+ },
+ "life-size-nativity-scene-kornmarkt": {
+  "type": "town",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 15,
+  "q": "Kornmarkt, Luzern"
+ },
+ "lindenhof-viewpoint-zurich": {
+  "type": "town",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 20,
+  "q": "Lindenhof, Zürich",
+  "daylight": true
+ },
+ "lindt-home-of-chocolate-kilchberg": {
+  "type": "museum",
+  "amt": 17,
+  "cur": "CHF",
+  "dur": 105,
+  "q": "Lindt Home of Chocolate, Kilchberg",
+  "open": "10:00",
+  "close": "19:00",
+  "last": "17:30",
+  "lastLabel": "Last slot",
+  "student": "Students CHF 15"
+ },
+ "lion-monument": {
+  "type": "town",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 15,
+  "q": "Löwendenkmal, Luzern"
+ },
+ "lotschberg-car-train-kandersteg": {
+  "type": "travel",
+  "amt": 31,
+  "cur": "CHF",
+  "dur": 15,
+  "q": "Autoverlad Lötschberg, Kandersteg",
+  "est": true
+ },
+ "lucerne-christmas-train": {
+  "type": "fun",
+  "amt": 20,
+  "cur": "CHF",
+  "dur": 45,
+  "q": "Christmas Train, Luzern",
+  "est": true,
+  "open": "18:30",
+  "close": "19:15"
+ },
+ "luge-4-saisons-megeve": {
+  "type": "fun",
+  "amt": 9,
+  "cur": "EUR",
+  "dur": 45,
+  "q": "Luge 4 Saisons, Megève",
+  "open": "14:00",
+  "close": "18:00",
+  "est": true
+ },
+ "magic-park-ice-rink-interlaken": {
+  "type": "fun",
+  "amt": 11,
+  "cur": "CHF",
+  "dur": 90,
+  "q": "Magic Park ice rink, Interlaken",
+  "open": "11:00",
+  "close": "18:00",
+  "est": true
+ },
+ "main-street-saint-michel-church-and-the-arve": {
+  "type": "town",
+  "amt": 0,
+  "cur": "EUR",
+  "dur": 30,
+  "q": "Église Saint-Michel, Chamonix"
+ },
+ "maison-cailler-chocolate-factory-broc": {
+  "type": "museum",
+  "amt": 17,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Maison Cailler, Broc",
+  "open": "10:00",
+  "close": "17:00",
+  "est": true
+ },
+ "mannlichen-and-the-royal-walk": {
+  "type": "mountain",
+  "amt": 64,
+  "cur": "CHF",
+  "dur": 150,
+  "q": "Männlichen, Grindelwald",
+  "pass": "jp",
+  "open": "08:00",
+  "last": "16:00",
+  "lastLabel": "Last trip up",
+  "close": "16:30",
+  "daylight": true
+ },
+ "montenvers-train-mer-de-glace-and-ice-cave": {
+  "type": "mountain",
+  "amt": 51.3,
+  "cur": "EUR",
+  "inPass": true,
+  "dur": 135,
+  "q": "Gare du Montenvers, Chamonix",
+  "open": "10:00",
+  "last": "15:00",
+  "lastLabel": "Last gondola",
+  "close": "16:30"
+ },
+ "montreux-christmas-market-last-day": {
+  "type": "market",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Montreux Noël, Montreux",
+  "open": "11:00",
+  "close": "17:00"
+ },
+ "montreux-lakeside-promenade": {
+  "type": "water",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 30,
+  "q": "Freddie Mercury Statue, Montreux"
+ },
+ "munot-fortress-schaffhausen": {
+  "type": "castle",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 45,
+  "q": "Munot, Schaffhausen",
+  "open": "09:00",
+  "close": "17:00"
+ },
+ "munsterhof-christmas-market-zurich": {
+  "type": "market",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 45,
+  "q": "Münsterhof, Zürich",
+  "open": "11:00",
+  "close": "21:30"
+ },
+ "murren-sports-centre-pool-and-ice-rink": {
+  "type": "water",
+  "amt": 11,
+  "cur": "CHF",
+  "dur": 90,
+  "q": "Sportzentrum Mürren, Mürren",
+  "open": "10:00",
+  "close": "18:00",
+  "est": true
+ },
+ "murren-village": {
+  "type": "town",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Mürren village, Mürren"
+ },
+ "murten-old-town": {
+  "type": "town",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Murten Altstadt, Murten"
+ },
+ "musee-du-mont-blanc": {
+  "type": "museum",
+  "amt": 12,
+  "cur": "EUR",
+  "dur": 75,
+  "q": "Musée du Mont-Blanc, Chamonix",
+  "open": "10:00",
+  "close": "18:00",
+  "student": "Reduced EUR 6"
+ },
+ "musegg-wall-towers": {
+  "type": "castle",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 45,
+  "q": "Museggmauer, Luzern"
+ },
+ "museum-of-communication": {
+  "type": "museum",
+  "amt": 18,
+  "cur": "CHF",
+  "dur": 105,
+  "q": "Museum für Kommunikation, Bern",
+  "open": "10:00",
+  "close": "17:00",
+  "student": "Students CHF 12"
+ },
+ "museum-tinguely": {
+  "type": "museum",
+  "amt": 18,
+  "cur": "CHF",
+  "dur": 75,
+  "q": "Museum Tinguely, Basel",
+  "open": "11:00",
+  "close": "18:00",
+  "student": "Students CHF 12"
+ },
+ "niederhorn-beatenberg": {
+  "type": "mountain",
+  "amt": 65,
+  "cur": "CHF",
+  "dur": 240,
+  "q": "Niederhorn, Beatenberg",
+  "last": "16:00",
+  "lastLabel": "Last sledge run",
+  "est": true,
+  "daylight": true
+ },
+ "oeschinensee": {
+  "type": "water",
+  "amt": 32,
+  "cur": "CHF",
+  "dur": 180,
+  "q": "Oeschinensee, Kandersteg",
+  "open": "09:00",
+  "close": "17:00",
+  "est": true,
+  "daylight": true
+ },
+ "old-town-arcades-zytglogge-minster-federal-palace-terrace-bear-park": {
+  "type": "town",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 150,
+  "q": "Old town, Bern"
+ },
+ "old-town-squares-weinmarkt-kornmarkt-hirschenplatz": {
+  "type": "town",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Kornmarkt, Luzern"
+ },
+ "outdoor-ice-rink": {
+  "type": "fun",
+  "amt": 8,
+  "cur": "EUR",
+  "dur": 60,
+  "q": "Patinoire place du Mont-Blanc, Chamonix",
+  "open": "14:00",
+  "close": "20:00"
+ },
+ "parking-urania-zurich": {
+  "type": "travel",
+  "amt": 19,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Parkhaus Urania, Zürich"
+ },
+ "pilatus-by-gondola-and-dragon-ride": {
+  "type": "mountain",
+  "amt": 60,
+  "cur": "CHF",
+  "dur": 240,
+  "q": "Pilatusbahnen Talstation, Kriens",
+  "open": "08:30",
+  "close": "16:30",
+  "last": "16:00",
+  "lastLabel": "Last trip up"
+ },
+ "pilatus-cog-railway-from-alpnachstad": {
+  "type": "mountain",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Pilatusbahn Alpnachstad, Alpnach"
+ },
+ "pilatus-parking-kriens": {
+  "type": "travel",
+  "amt": 5,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Pilatus Talstation Parkplatz, Kriens"
+ },
+ "planetarium-and-filmtheater": {
+  "type": "museum",
+  "amt": 18,
+  "cur": "CHF",
+  "dur": 45,
+  "q": "Verkehrshaus der Schweiz, Luzern",
+  "open": "10:00",
+  "close": "17:00"
+ },
+ "polarzauber-winter-village-main-station": {
+  "type": "market",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 30,
+  "q": "Hauptbahnhof Zürich",
+  "open": "11:00",
+  "close": "21:00"
+ },
+ "polybahn-funicular-to-the-eth-terrace": {
+  "type": "mountain",
+  "amt": 1.2,
+  "cur": "CHF",
+  "dur": 20,
+  "q": "Polybahn, Zürich",
+  "open": "06:30",
+  "close": "21:00",
+  "est": true
+ },
+ "qc-terme-chamonix-spa": {
+  "type": "water",
+  "amt": 52,
+  "cur": "EUR",
+  "dur": 150,
+  "q": "QC Terme Chamonix",
+  "open": "09:00",
+  "close": "22:00",
+  "est": true
+ },
+ "rhine-falls-boat-trips": {
+  "type": "water",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Rheinfall Boot, Neuhausen am Rheinfall"
+ },
+ "rhine-falls-lit-at-night": {
+  "type": "water",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 30,
+  "q": "Rheinfall, Neuhausen am Rheinfall",
+  "open": "17:30",
+  "close": "23:00"
+ },
+ "rhine-falls-parking-schloss-laufen-side": {
+  "type": "travel",
+  "amt": 11,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Parkplatz Schloss Laufen am Rheinfall"
+ },
+ "rhine-falls-paths-and-viewpoints": {
+  "type": "water",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Rheinfall, Neuhausen am Rheinfall",
+  "daylight": true
+ },
+ "richard-bozon-indoor-rink": {
+  "type": "fun",
+  "amt": 7,
+  "cur": "EUR",
+  "dur": 60,
+  "q": "Patinoire Richard Bozon, Chamonix",
+  "open": "14:00",
+  "close": "18:00",
+  "est": true
+ },
+ "rigi-by-cog-railway-from-vitznau": {
+  "type": "mountain",
+  "amt": 84,
+  "cur": "CHF",
+  "dur": 225,
+  "q": "Rigi Bahn Vitznau, Vitznau",
+  "last": "17:15",
+  "lastLabel": "Last train up",
+  "open": "08:15",
+  "close": "18:00"
+ },
+ "rigi-kaltbad-by-cable-car-from-weggis": {
+  "type": "mountain",
+  "amt": 58,
+  "cur": "CHF",
+  "dur": 150,
+  "q": "Luftseilbahn Weggis-Rigi Kaltbad, Weggis",
+  "close": "19:25"
+ },
+ "rigi-parking-vitznau-p2": {
+  "type": "travel",
+  "amt": 6,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Parkplatz P2, Vitznau"
+ },
+ "rochers-de-naye-and-santa-s-house": {
+  "type": "mountain",
+  "amt": 49,
+  "cur": "CHF",
+  "dur": 180,
+  "q": "Rochers de Naye, Montreux"
+ },
+ "rudolfs-christmas-market-inseli-park": {
+  "type": "market",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Inseli, Luzern",
+  "open": "11:00",
+  "close": "22:00"
+ },
+ "sammlung-rosengart": {
+  "type": "museum",
+  "amt": 20,
+  "cur": "CHF",
+  "dur": 75,
+  "q": "Sammlung Rosengart, Luzern",
+  "open": "11:00",
+  "close": "17:00",
+  "student": "Students up to 30 CHF 10"
+ },
+ "schilthorn-and-piz-gloria-2-970-m": {
+  "type": "mountain",
+  "amt": 115,
+  "cur": "CHF",
+  "dur": 240,
+  "q": "Schilthorn Piz Gloria, Mürren",
+  "close": "17:00",
+  "est": true
+ },
+ "schloss-laufen-path-to-the-platforms": {
+  "type": "water",
+  "amt": 5,
+  "cur": "CHF",
+  "dur": 45,
+  "q": "Schloss Laufen am Rheinfall",
+  "open": "11:00",
+  "close": "16:00"
+ },
+ "schloss-thun": {
+  "type": "castle",
+  "amt": 10,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Schloss Thun, Thun",
+  "open": "13:00",
+  "close": "16:00",
+  "student": "Students CHF 8"
+ },
+ "short-lake-cruise-to-beckenried-and-back": {
+  "type": "water",
+  "amt": 33.5,
+  "cur": "CHF",
+  "dur": 150,
+  "q": "Schiffstation Luzern, Luzern",
+  "est": true,
+  "open": "09:12",
+  "last": "16:12",
+  "lastLabel": "Last boat",
+  "close": "18:45"
+ },
+ "singing-christmas-tree-werdmuhleplatz": {
+  "type": "fun",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 30,
+  "q": "Werdmühleplatz, Zürich",
+  "open": "17:30",
+  "close": "19:00"
+ },
+ "ski-or-snowboard-rental": {
+  "type": "fun",
+  "amt": 9,
+  "cur": "EUR",
+  "dur": 480,
+  "q": "Location de ski, Chamonix",
+  "open": "08:00"
+ },
+ "ski-or-snowboard-taster-lesson": {
+  "type": "fun",
+  "amt": 168,
+  "cur": "EUR",
+  "dur": 150,
+  "q": "Ecole de ski, Chamonix"
+ },
+ "skyway-monte-bianco-courmayeur": {
+  "type": "mountain",
+  "amt": 60,
+  "cur": "EUR",
+  "inPass": true,
+  "est": true,
+  "dur": 210,
+  "q": "Skyway Monte Bianco, Courmayeur",
+  "open": "08:30",
+  "last": "14:30",
+  "lastLabel": "Last trip up",
+  "close": "15:30"
+ },
+ "sledge-run-first-to-bort-5-3-km": {
+  "type": "fun",
+  "amt": 19,
+  "cur": "CHF",
+  "dur": 90,
+  "q": "First sledge run, Grindelwald",
+  "est": true,
+  "daylight": true
+ },
+ "snow-tubing-les-chosalets": {
+  "type": "fun",
+  "amt": 6,
+  "cur": "EUR",
+  "dur": 45,
+  "q": "Les Chosalets, Chamonix"
+ },
+ "spielzeug-welten-museum": {
+  "type": "museum",
+  "amt": 7,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Spielzeug Welten Museum, Basel",
+  "open": "10:00",
+  "close": "18:00"
+ },
+ "st-beatus-caves-lake-thun": {
+  "type": "water",
+  "amt": 22,
+  "cur": "CHF",
+  "dur": 90,
+  "q": "St. Beatus Caves, Sundlauenen",
+  "open": "10:00",
+  "close": "17:00",
+  "est": true
+ },
+ "stanserhorn": {
+  "type": "mountain",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Stanserhorn-Bahn, Stans"
+ },
+ "staubbach-falls-and-lauterbrunnen": {
+  "type": "water",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 45,
+  "q": "Staubbachfall, Lauterbrunnen",
+  "daylight": true
+ },
+ "stechelberg-parking": {
+  "type": "travel",
+  "amt": 8,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Parking Stechelberg, Lauterbrunnen"
+ },
+ "stein-am-rhein": {
+  "type": "town",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Stein am Rhein old town"
+ },
+ "step-into-the-void": {
+  "type": "mountain",
+  "amt": 0,
+  "cur": "EUR",
+  "inPass": false,
+  "dur": 30,
+  "q": "Step into the Void, Aiguille du Midi, Chamonix"
+ },
+ "sternenmarkt-kleine-schanze": {
+  "type": "market",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Sternenmarkt Kleine Schanze, Bern",
+  "open": "11:00",
+  "close": "22:00"
+ },
+ "stoos-funicular-and-fronalpstock": {
+  "type": "mountain",
+  "amt": 11.6,
+  "cur": "CHF",
+  "dur": 210,
+  "q": "Stoosbahn, Schwyz",
+  "est": true,
+  "open": "08:30",
+  "close": "16:30"
+ },
+ "sunnbuel-cable-car-kandersteg": {
+  "type": "mountain",
+  "amt": 42,
+  "cur": "CHF",
+  "dur": 180,
+  "q": "Sunnbüel cable car, Kandersteg",
+  "open": "09:10",
+  "close": "17:10"
+ },
+ "swiss-alpine-museum": {
+  "type": "museum",
+  "amt": 18,
+  "cur": "CHF",
+  "dur": 75,
+  "q": "Schweizerisches Alpines Museum, Bern"
+ },
+ "swiss-chocolate-adventure": {
+  "type": "museum",
+  "amt": 18,
+  "cur": "CHF",
+  "dur": 30,
+  "q": "Verkehrshaus der Schweiz, Luzern",
+  "open": "11:00",
+  "close": "16:20"
+ },
+ "swiss-museum-of-transport": {
+  "type": "museum",
+  "amt": 37,
+  "cur": "CHF",
+  "dur": 150,
+  "q": "Verkehrshaus der Schweiz, Luzern",
+  "open": "10:00",
+  "close": "17:00"
+ },
+ "swiss-national-museum-zurich": {
+  "type": "museum",
+  "amt": 13,
+  "cur": "CHF",
+  "dur": 105,
+  "q": "Swiss National Museum, Zürich",
+  "open": "10:00",
+  "close": "17:00",
+  "student": "Students CHF 10"
+ },
+ "tandem-paragliding-from-planpraz": {
+  "type": "fun",
+  "amt": 150,
+  "cur": "EUR",
+  "dur": 60,
+  "q": "Planpraz, Chamonix",
+  "est": true
+ },
+ "tandem-paragliding-interlaken": {
+  "type": "fun",
+  "amt": 190,
+  "cur": "CHF",
+  "dur": 90,
+  "q": "Tandem paragliding, Interlaken",
+  "daylight": true
+ },
+ "thun-old-town-and-covered-bridges": {
+  "type": "town",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 45,
+  "q": "Thun old town, Thun"
+ },
+ "titlis-engelberg": {
+  "type": "mountain",
+  "amt": 102,
+  "cur": "CHF",
+  "dur": 240,
+  "q": "Titlis Talstation, Engelberg",
+  "open": "08:30",
+  "close": "17:00",
+  "last": "15:30",
+  "lastLabel": "Last up"
+ },
+ "tramway-du-mont-blanc-saint-gervais": {
+  "type": "mountain",
+  "amt": 35.4,
+  "cur": "EUR",
+  "dur": 150,
+  "q": "Tramway du Mont-Blanc, Le Fayet, Saint-Gervais",
+  "open": "09:00",
+  "close": "16:00"
+ },
+ "trubsee-engelberg": {
+  "type": "water",
+  "amt": 38,
+  "cur": "CHF",
+  "dur": 120,
+  "q": "Trübsee, Engelberg",
+  "est": true
+ },
+ "trummelbach-falls": {
+  "type": "water",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Trümmelbachfälle, Lauterbrunnen"
+ },
+ "uetliberg": {
+  "type": "mountain",
+  "amt": 5,
+  "cur": "CHF",
+  "dur": 150,
+  "q": "Uetliberg, Zürich",
+  "daylight": true
+ },
+ "waisenhausplatz-and-minster-christmas-markets": {
+  "type": "market",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Waisenhausplatz, Bern",
+  "open": "11:00",
+  "close": "18:30"
+ },
+ "walk-mannlichen-to-kleine-scheidegg": {
+  "type": "mountain",
+  "amt": 0,
+  "cur": "CHF",
+  "dur": 90,
+  "q": "Männlichen to Kleine Scheidegg walk, Grindelwald",
+  "daylight": true
+ },
+ "wengen-by-train": {
+  "type": "town",
+  "amt": 64,
+  "cur": "CHF",
+  "dur": 90,
+  "q": "Wengen railway station, Wengen",
+  "pass": "jp"
+ },
+ "wengen-ice-rink": {
+  "type": "fun",
+  "amt": 12,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Ice rink, Wengen",
+  "open": "10:00",
+  "close": "18:00"
+ },
+ "winter-hiking-and-sledging-pass-1-day": {
+  "type": "fun",
+  "amt": 64,
+  "cur": "CHF",
+  "dur": 480,
+  "q": "Winter Hiking & Sledging Pass, Grindelwald"
+ },
+ "zentrum-paul-klee": {
+  "type": "museum",
+  "amt": 20,
+  "cur": "CHF",
+  "dur": 120,
+  "q": "Zentrum Paul Klee, Bern",
+  "open": "10:00",
+  "close": "17:00"
+ },
+ "zoo-basel": {
+  "type": "fun",
+  "amt": 22,
+  "cur": "CHF",
+  "dur": 150,
+  "q": "Zoo Basel, Basel"
+ },
+ "zoo-zurich-and-masoala-rainforest": {
+  "type": "fun",
+  "amt": 30,
+  "cur": "CHF",
+  "dur": 210,
+  "q": "Zoo Zürich",
+  "open": "09:00",
+  "close": "17:00",
+  "est": true,
+  "student": "Students 18–29 get 10% off at the gate"
+ },
+ "zytglogge-clock-tower-tour": {
+  "type": "castle",
+  "amt": 10,
+  "cur": "CHF",
+  "dur": 60,
+  "q": "Zytglogge, Bern"
+ }
+}
