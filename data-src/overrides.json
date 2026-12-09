@@ -1,0 +1,162 @@
+{
+  "farmQ": "Waltrigen, 3463 Häusernmoos im Emmental, Switzerland",
+  "airportQ": "EuroAirport Basel-Mulhouse-Freiburg",
+  "franceAreas": ["chp", "cht"],
+  "areas": [
+    { "id": "basel", "name": "Basel", "when": "Tue 22 Dec · Day 1", "on": "Tue 22 Dec" },
+    { "id": "emme", "name": "Near the farm", "when": "Emmental · Day 1 or any evening", "on": "22–25 Dec" },
+    { "id": "luz", "name": "Lucerne", "when": "Wed 23 Dec · Day 2", "on": "Wed 23 Dec" },
+    { "id": "luzm", "name": "Lucerne mountains", "when": "Wed 23 Dec · Day 2", "on": "Wed 23 Dec" },
+    { "id": "zrh", "name": "Rhine Falls & Zürich", "when": "Wed 23 Dec · Day 2", "on": "Wed 23 Dec" },
+    { "id": "chp", "name": "Chamonix: your pass", "when": "Thu 24 Dec · Day 3", "on": "Thu 24 Dec" },
+    { "id": "cht", "name": "Chamonix town", "when": "Thu 24 Dec · Day 3", "on": "Thu 24 Dec" },
+    { "id": "gva", "name": "Lake Geneva", "when": "Thu 24 Dec · Day 3", "on": "Thu 24 Dec" },
+    { "id": "grw", "name": "Grindelwald", "when": "Fri 25 – Sat 26 Dec · Days 4–5", "on": "25–26 Dec" },
+    { "id": "lbr", "name": "Lauterbrunnen & Mürren", "when": "Fri 25 – Sat 26 Dec · Days 4–5", "on": "25–26 Dec" },
+    { "id": "itl", "name": "Interlaken & Lake Brienz", "when": "Fri 25 – Sat 26 Dec · Days 4–5", "on": "25–26 Dec" },
+    { "id": "thun", "name": "Thun & Kandersteg", "when": "Fri 25 – Sat 26 Dec · Days 4–5", "on": "25–26 Dec" },
+    { "id": "bern", "name": "Bern", "when": "Wed 23, Fri 25 or Sat 26 Dec", "on": "your dates" },
+    { "id": "far", "name": "Further out", "when": "Not in any plan · possible swaps", "on": "your dates" }
+  ],
+  "groupArea": ["basel", "luz", "luzm", "zrh", "basel", "chp", "cht", "gva", "grw", "lbr", "itl", "thun", "bern", "far", "basel"],
+  "areaFix": { "murten-old-town": "far" },
+  "remove": [
+    "europa-park-winter-season-rust", "rulantica-water-park-rust", "caracalla-spa-baden-baden", "friedrichsbad-baden-baden",
+    "merkur-funicular-baden-baden", "baden-baden-christmas-market", "karlsruhe-christmas-market",
+    "schloss-bruchsal-and-music-automaton-museum", "triberg-waterfalls", "colmar-old-town-and-christmas-markets",
+    "eguisheim", "strasbourg-old-town-and-christkindelsmarik", "gengenbach", "freiburg-old-town"
+  ],
+  "add": [
+    {
+      "id": "friend-pickup-basel-bad", "area": "basel", "type": "travel", "fixed": true,
+      "name": "Pick up your friend at Basel Bad",
+      "desc": "Basel Badischer Bahnhof, the German railway station on the Swiss side of the Rhine. The train is due at 13:00.",
+      "price": "Fixed time", "amt": 0, "cur": "CHF", "dur": 15, "durText": "15 min", "hours": "Train due 13:00",
+      "last": "13:00", "lastLabel": "Your friend arrives", "status": "open", "q": "Basel Badischer Bahnhof"
+    },
+    {
+      "id": "emmental-show-dairy-affoltern", "area": "emme", "type": "museum",
+      "name": "Emmental Show Dairy, Affoltern",
+      "desc": "Watch Emmentaler being made the old way over a wood fire, with a self-guided walk, a cheese shop and a restaurant. A few minutes from the farm.",
+      "price": "Free to look round · tours extra", "est": true, "amt": 0, "cur": "CHF", "dur": 90, "durText": "1–2 h",
+      "hours": "09:00–17:00 daily, last self-guided walk 16:15", "open": "09:00", "last": "16:15",
+      "lastLabel": "Last self-guided walk", "close": "17:00", "status": "open",
+      "book": "https://www.emmentaler-schaukaeserei.ch", "q": "Emmentaler Schaukäserei, Affoltern im Emmental",
+      "note": "Hours for 24–26 Dec not checked yet."
+    },
+    {
+      "id": "grocery-shop-huttwil", "area": "emme", "type": "shop", "noCost": true,
+      "name": "Big grocery shop for the stay",
+      "desc": "Stock up for every breakfast and dinner: shops close early on 24 Dec and stay shut on 25 and 26 Dec. Huttwil, about 10 minutes from the farm, has supermarkets.",
+      "price": "Shared food money", "amt": 0, "cur": "CHF", "dur": 40, "durText": "30–45 min",
+      "hours": "Usually until 18:30 or 19:00 on weekdays · check", "open": "08:00", "close": "19:00",
+      "status": "unconfirmed", "q": "Coop Huttwil"
+    }
+  ],
+  "text": {},
+  "days": [
+    {
+      "n": 1, "wd": "Tue", "dd": "22", "date": "Tue 22 Dec", "title": "Basel → the farm",
+      "from": "Europcar, Basel EuroAirport", "fromQ": "EuroAirport Basel-Mulhouse-Freiburg",
+      "to": "the farm flat", "toQ": "Waltrigen, 3463 Häusernmoos im Emmental, Switzerland",
+      "startsAtFarm": false, "endsAtFarm": true, "sunset": "16:38", "area": "basel",
+      "checks": [
+        { "label": "Your friend’s train to Basel Bad", "url": "https://www.bahn.com/en" },
+        { "label": "Basel Christmas market", "url": "https://www.bs.ch/weihnachtsmarkt" }
+      ]
+    },
+    {
+      "n": 2, "wd": "Wed", "dd": "23", "date": "Wed 23 Dec", "title": "Farm ⇄ Lucerne or Zürich",
+      "from": "the farm flat", "fromQ": "Waltrigen, 3463 Häusernmoos im Emmental, Switzerland",
+      "to": "the farm flat", "toQ": "Waltrigen, 3463 Häusernmoos im Emmental, Switzerland",
+      "startsAtFarm": true, "endsAtFarm": true, "sunset": "16:41", "area": "luz",
+      "checks": [
+        { "label": "Pilatus: lifts and webcam", "url": "https://www.pilatus.ch" },
+        { "label": "Rigi: trains and webcam", "url": "https://www.rigi.ch" }
+      ]
+    },
+    {
+      "n": 3, "wd": "Thu", "dd": "24", "date": "Thu 24 Dec", "title": "Farm ⇄ Chamonix",
+      "from": "the farm flat", "fromQ": "Waltrigen, 3463 Häusernmoos im Emmental, Switzerland",
+      "to": "the farm flat", "toQ": "Waltrigen, 3463 Häusernmoos im Emmental, Switzerland",
+      "startsAtFarm": true, "endsAtFarm": true, "sunset": "16:52", "area": "chp",
+      "checks": [
+        { "label": "Mont Blanc lifts: live status", "url": "https://www.montblancnaturalresort.com" },
+        { "label": "Chamonix road conditions", "url": "https://www.chamonix.com" }
+      ]
+    },
+    {
+      "n": 4, "wd": "Fri", "dd": "25", "date": "Fri 25 Dec", "title": "Farm ⇄ Bernese Oberland",
+      "from": "the farm flat", "fromQ": "Waltrigen, 3463 Häusernmoos im Emmental, Switzerland",
+      "to": "the farm flat", "toQ": "Waltrigen, 3463 Häusernmoos im Emmental, Switzerland",
+      "startsAtFarm": true, "endsAtFarm": true, "sunset": "16:45", "area": "grw",
+      "checks": [
+        { "label": "Jungfrau lifts and webcams", "url": "https://www.jungfrau.ch" },
+        { "label": "Schilthorn webcam", "url": "https://schilthorn.ch" }
+      ]
+    },
+    {
+      "n": 5, "wd": "Sat", "dd": "26", "date": "Sat 26 Dec", "title": "Farm → the Alps → Basel",
+      "from": "the farm flat", "fromQ": "Waltrigen, 3463 Häusernmoos im Emmental, Switzerland",
+      "to": "Basel EuroAirport area", "toQ": "EuroAirport Basel-Mulhouse-Freiburg",
+      "startsAtFarm": true, "endsAtFarm": false, "sunset": "16:45", "area": "grw",
+      "checks": [
+        { "label": "Jungfrau lifts and webcams", "url": "https://www.jungfrau.ch" },
+        { "label": "Schilthorn webcam", "url": "https://schilthorn.ch" }
+      ]
+    }
+  ],
+  "day1Versions": [
+    {
+      "id": "v1", "label": "Version 1", "title": "Beyeler + Basel by dusk",
+      "desc": "Art museum, your friend at 13:00, the Christmas market and the lit Minster climb, then groceries.",
+      "stops": [
+        ["fondation-beyeler-riehen", "11:30", 75, 0],
+        ["friend-pickup-basel-bad", "13:00", 15, 0],
+        ["basel-christmas-markets-barfusserplatz-and-munsterplatz", "13:30", 135, 0],
+        ["basel-minster-tower", "16:00", 40, 1],
+        ["grocery-shop-huttwil", "18:10", 40, 0]
+      ]
+    },
+    {
+      "id": "v2", "label": "Version 2", "title": "Basel market + cheese dairy",
+      "desc": "Christmas market in the morning, your friend at 13:00, then the show dairy near the farm.",
+      "stops": [
+        ["basel-christmas-markets-barfusserplatz-and-munsterplatz", "11:30", 70, 0],
+        ["friend-pickup-basel-bad", "13:00", 15, 0],
+        ["emmental-show-dairy-affoltern", "14:40", 90, 0],
+        ["grocery-shop-huttwil", "16:30", 40, 0]
+      ]
+    },
+    {
+      "id": "v3", "label": "Version 3", "title": "Tinguely, then an early night",
+      "desc": "One museum by the Rhine, your friend at 13:00, groceries and a quiet first evening.",
+      "stops": [
+        ["museum-tinguely", "11:20", 80, 0],
+        ["friend-pickup-basel-bad", "13:00", 15, 0],
+        ["grocery-shop-huttwil", "14:30", 40, 0]
+      ]
+    }
+  ],
+  "known": {},
+  "checks": [
+    { "id": "c01", "text": "Get the farm’s exact address from the host", "when": "Before 22 Dec" },
+    { "id": "c02", "text": "Pack a portable CO alarm: the farm flat has none", "when": "Before 22 Dec" },
+    { "id": "c03", "text": "Pick up the car: Europcar, Basel EuroAirport, booked 10:00", "when": "Day 1 · Tue 22 Dec" },
+    { "id": "c04", "text": "Ask Europcar: vignette on the car, France allowed, snow chains", "when": "Day 1 · Tue 22 Dec" },
+    { "id": "c05", "text": "Meet your friend at Basel Bad, 13:00", "when": "Day 1 · Tue 22 Dec" },
+    { "id": "c06", "text": "Big grocery shop: shops close early on the 24th and stay shut 25–26 Dec", "when": "Day 1 · Tue 22 Dec" },
+    { "id": "c07", "text": "Reach the farm by 21:30, or tell the host you’ll be later", "when": "Day 1 · Tue 22 Dec" },
+    { "id": "c08", "text": "Book the lake cruise for 7", "when": "Day 2 · Wed 23 Dec" },
+    { "id": "c09", "text": "Book the Lucerne Christmas Train (Wed 18:30, German only)", "when": "Day 2 · Wed 23 Dec" },
+    { "id": "c10", "text": "Book the Aiguille du Midi time slot (free with the pass)", "when": "Day 3 · Thu 24 Dec" },
+    { "id": "c11", "text": "Passports or ID cards for France", "when": "Day 3 · Thu 24 Dec" },
+    { "id": "c12", "text": "Fill the tank on the 24th, shops shut 25–26 Dec", "when": "Day 3 · Thu 24 Dec" },
+    { "id": "c13", "text": "Book the Oeschinensee slot, only if Day 4 is Version 3", "when": "Day 4 · Fri 25 Dec" },
+    { "id": "c14", "text": "Check out by 10:00: strip the beds, start the washing machine, sweep", "when": "Day 5 · Sat 26 Dec" },
+    { "id": "c15", "text": "Book a bed near Basel EuroAirport for the 26th", "when": "Day 5 · Sat 26 Dec" },
+    { "id": "c16", "text": "Bring the ISIC student cards", "when": "Every day" },
+    { "id": "c17", "text": "Car back full at Europcar, 10:00", "when": "Sun 27 Dec" }
+  ],
+  "checkedOn": "29 Nov – 1 Dec 2026"
+}
