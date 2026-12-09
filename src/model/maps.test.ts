@@ -37,6 +37,10 @@ describe('parseMapsLink', () => {
   it('gives up on short links', () => {
     expect(parseMapsLink('https://maps.app.goo.gl/AbC123')).toBeNull();
   });
+  it('returns null for a malformed escape instead of throwing', () => {
+    expect(parseMapsLink('https://www.google.com/maps/search/?api=1&query=100%')).toBeNull();
+    expect(parseMapsLink('https://www.google.com/maps/place/Bad%ZZ/data=x')).toBeNull();
+  });
 });
 
 describe('waypoint and actMapsUrl', () => {
@@ -48,6 +52,17 @@ describe('waypoint and actMapsUrl', () => {
     const own: Activity = { ...base, own: true, name: 'Fondue', link: 'https://maps.app.goo.gl/AbC123' };
     expect(waypoint(own)).toBe('Fondue');
     expect(waypoint({ ...own, link: 'https://www.google.com/maps/place/X/@46.1,7.2,15z' })).toBe('46.1,7.2');
+    expect(actMapsUrl(own)).toBe('https://maps.app.goo.gl/AbC123');
+  });
+  it('falls back to a search link for an own activity with a non-http link', () => {
+    const own: Activity = { ...base, own: true, name: 'Fondue', link: 'javascript:alert(1)' };
+    const url = actMapsUrl(own);
+    expect(url).not.toBe('javascript:alert(1)');
+    expect(url).toMatch(/^https:\/\/www\.google\.com\/maps\/search\/\?api=1&query=/);
+    expect(url).toBe(placeUrl('Fondue'));
+  });
+  it('keeps an https short link of an own activity', () => {
+    const own: Activity = { ...base, own: true, name: 'Fondue', link: 'https://maps.app.goo.gl/AbC123' };
     expect(actMapsUrl(own)).toBe('https://maps.app.goo.gl/AbC123');
   });
 });

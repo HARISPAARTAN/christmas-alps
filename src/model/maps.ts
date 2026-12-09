@@ -10,13 +10,21 @@ export interface RouteLink {
 
 export const placeUrl = (q: string): string => `https://www.google.com/maps/search/?api=1&query=${enc(q)}`;
 
+function decodeOrNull(s: string): string | null {
+  try {
+    return decodeURIComponent(s.replace(/\+/g, ' '));
+  } catch {
+    return null;
+  }
+}
+
 export function parseMapsLink(link: string): string | null {
   const at = /@(-?\d{1,2}\.\d+),(-?\d{1,3}\.\d+)/.exec(link);
   if (at) return `${at[1]},${at[2]}`;
   const q = /[?&](?:q|query)=([^&#]+)/.exec(link);
-  if (q) return decodeURIComponent(q[1].replace(/\+/g, ' '));
+  if (q) return decodeOrNull(q[1]);
   const place = /\/place\/([^/@?#]+)/.exec(link);
-  if (place) return decodeURIComponent(place[1].replace(/\+/g, ' '));
+  if (place) return decodeOrNull(place[1]);
   return null;
 }
 
@@ -26,7 +34,8 @@ export function waypoint(a: Activity): string {
   return a.q;
 }
 
-export const actMapsUrl = (a: Activity): string => (a.own && a.link ? a.link : placeUrl(waypoint(a)));
+export const actMapsUrl = (a: Activity): string =>
+  a.own && a.link && /^https?:\/\//i.test(a.link) ? a.link : placeUrl(waypoint(a));
 
 export function endpoints(day: DayInfo, details: TripDetails): { from: string; to: string } {
   const farm = details.farmAddress.trim();
