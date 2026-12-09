@@ -32,6 +32,7 @@ export function pickTextFile(accept: string): Promise<string | null> {
       if (!f) return resolve(null);
       f.text().then(resolve, () => resolve(null));
     };
+    input.addEventListener('cancel', () => { input.remove(); resolve(null); });
     document.body.append(input);
     input.click();
   });
