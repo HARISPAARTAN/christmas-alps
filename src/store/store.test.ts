@@ -1,24 +1,54 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
-const mem = vi.hoisted(() => ({ stored: undefined as unknown, saved: [] as unknown[], fail: false }));
+const mem = vi.hoisted(() => ({
+  stored: undefined as unknown,
+  saved: [] as unknown[],
+  aside: [] as unknown[],
+  fail: false,
+  delays: [] as number[],
+  loadThrows: 0,
+  loadCalls: 0,
+  saveAsideFails: false,
+}));
 vi.mock('./db', () => ({
-  loadRaw: async () => mem.stored,
+  loadRaw: async () => {
+    mem.loadCalls++;
+    if (mem.loadThrows > 0) {
+      mem.loadThrows--;
+      throw new Error('locked');
+    }
+    return mem.stored;
+  },
   saveRaw: async (v: unknown) => {
+    const d = mem.delays.shift();
+    if (d) await new Promise((r) => setTimeout(r, d));
     if (mem.fail) throw new Error('full');
     mem.saved.push(v);
+    mem.stored = v;
+  },
+  saveAside: async (v: unknown) => {
+    if (mem.saveAsideFails) throw new Error('full');
+    mem.aside.push(v);
   },
   askPersist: async () => true,
 }));
 
 import { boot, flushed, initialState, lookup, state, storageProblem } from './store';
-import { addCheck, addToDay, applyVersion, changeEur, changeStop, removeStopUid, saveOwn, setDetails, toggleCheck } from './actions';
+import { addCheck, addToDay, applyVersion, changeEur, changeStop, removeStopUid, replaceAll, saveOwn, setDetails, toggleCheck } from './actions';
 import { trip } from '../data';
 import { blankForm } from '../model/activities';
 
-beforeEach(() => {
-  state.value = initialState();
+beforeEach(async () => {
+  mem.stored = undefined;
   mem.saved.length = 0;
+  mem.aside.length = 0;
   mem.fail = false;
+  mem.delays.length = 0;
+  mem.loadThrows = 0;
+  mem.loadCalls = 0;
+  mem.saveAsideFails = false;
+  await boot();
+  state.value = initialState();
   storageProblem.value = null;
 });
 
@@ -76,5 +106,75 @@ describe('store', () => {
     await boot();
     expect(state.value.eur).toBe(0.94);
     expect(storageProblem.value).toMatch(/started fresh/);
+  });
+
+  it('writes saves in call order even when the first is slow', async () => {
+    mem.delays.push(30, 0);
+    changeEur(0.01);
+    const first = state.value;
+    changeEur(0.01);
+    const second = state.value;
+    await flushed();
+    expect(mem.saved).toEqual([first, second]);
+    expect(mem.stored).toBe(second);
+  });
+  it('recovers after a failed save: the next good save writes and clears the message', async () => {
+    mem.fail = true;
+    setDetails({ farmAddress: 'x' });
+    await flushed();
+    expect(storageProblem.value).toMatch(/couldn’t be saved/);
+    mem.fail = false;
+    setDetails({ farmAddress: 'y' });
+    await flushed();
+    expect(mem.saved.at(-1)).toBe(state.value);
+    expect(storageProblem.value).toBeNull();
+  });
+  it('saves a restored backup with replaceAll', async () => {
+    const restored = { ...initialState(), eur: 1.2 };
+    replaceAll(restored);
+    await flushed();
+    expect(state.value).toBe(restored);
+    expect(mem.saved.at(-1)).toBe(restored);
+  });
+  it('keeps an unreadable stored value aside, starts fresh, and keeps the warning after saving', async () => {
+    mem.stored = 'garbage';
+    await boot();
+    expect(mem.aside).toEqual(['garbage']);
+    expect(storageProblem.value).toMatch(/started fresh/);
+    setDetails({ farmAddress: 'x' });
+    await flushed();
+    expect(mem.saved).toHaveLength(1);
+    expect(storageProblem.value).toMatch(/started fresh/);
+  });
+  it('blocks saves when an unreadable value could not be kept aside', async () => {
+    mem.stored = 'garbage';
+    mem.saveAsideFails = true;
+    await boot();
+    setDetails({ farmAddress: 'x' });
+    await flushed();
+    expect(mem.saved).toHaveLength(0);
+    expect(storageProblem.value).toMatch(/started fresh/);
+  });
+  it('never overwrites the stored plan when loading fails twice', async () => {
+    mem.loadThrows = 2;
+    mem.loadCalls = 0;
+    await boot();
+    expect(mem.loadCalls).toBe(2);
+    expect(storageProblem.value).toMatch(/couldn’t be loaded/);
+    setDetails({ farmAddress: 'x' });
+    await flushed();
+    expect(state.value.details.farmAddress).toBe('x');
+    expect(mem.saved).toHaveLength(0);
+    expect(storageProblem.value).toMatch(/couldn’t be loaded/);
+  });
+  it('retries a failed load once and then loads normally', async () => {
+    mem.stored = { ...initialState(), eur: 1.1 };
+    mem.loadThrows = 1;
+    await boot();
+    expect(state.value.eur).toBe(1.1);
+    expect(storageProblem.value).toBeNull();
+    setDetails({ farmAddress: 'x' });
+    await flushed();
+    expect(mem.saved).toHaveLength(1);
   });
 });
