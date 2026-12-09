@@ -1420,8 +1420,10 @@
   "amt": 64,
   "cur": "CHF",
   "dur": 90,
-  "q": "Wengen railway station, Wengen",
-  "pass": "jp"
+  "q": "Lauterbrunnen station, Lauterbrunnen",
+  "pass": "jp",
+  "lat": 46.59898,
+  "lon": 7.90746
  },
  "wengen-ice-rink": {
   "type": "fun",

@@ -973,9 +973,9 @@
    "id": "wengen-by-train",
    "name": "Wengen by train",
    "area": "Lauterbrunnen & Mürren",
-   "q": "Wengen railway station, Wengen",
-   "label": "Wengen, 1275, Trogihaltenweg, Auf der Burg, Wengen, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3823, Schweiz / Suisse / Svizzera / Svizra",
-   "km": 5
+   "q": "Lauterbrunnen station, Lauterbrunnen",
+   "label": "checked by hand",
+   "km": 4
   },
   {
    "id": "lauterbrunnen-grutschalp-murren",
