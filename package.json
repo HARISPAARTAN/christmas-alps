@@ -1,0 +1,42 @@
+{
+  "name": "christmas-alps",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "data:extract": "tsx scripts/extract.ts",
+    "data:draft-enrich": "tsx scripts/draft-enrich.ts",
+    "data:draft-versions": "tsx scripts/draft-version-map.ts",
+    "data:geocode": "tsx scripts/geocode.ts",
+    "data:drive": "tsx scripts/drive-times.ts",
+    "data:photos": "tsx scripts/photos.ts",
+    "data:build": "tsx scripts/build-data.ts",
+    "check:private": "tsx scripts/check-private.ts",
+    "icons": "tsx scripts/make-icons.ts"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/outfit": "^5.3.1",
+    "@preact/signals": "^2.11.4",
+    "idb-keyval": "^6.3.0",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@preact/preset-vite": "^2.10.6",
+    "@types/node": "^26.6.11",
+    "node-html-parser": "^9.0.16",
+    "sharp": "^0.35.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2",
+    "workbox-window": "^7.4.1"
+  }
+}
