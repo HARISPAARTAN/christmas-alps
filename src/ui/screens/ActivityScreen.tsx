@@ -41,7 +41,7 @@ export function ActivityScreen({ id }: { id: string }) {
         </div>
         <p class="desc">{a.desc}</p>
         <div class="card facts">
-          <div class="fact"><span>Price</span><span class="b14">{a.price}{a.est ? ' (check)' : ''}</span></div>
+          <div class="fact"><span>Price per person</span><span class="b14">{a.price}{a.est ? ' (check)' : ''}</span></div>
           {a.student && <div class="fact"><span>Students</span><span>{a.student}</span></div>}
           <div class="fact"><span>Time needed</span><span>{a.durText}</span></div>
           <div class="fact"><span>Hours</span><span>{a.hours}</span></div>

@@ -19,6 +19,20 @@ test('copy a version in, edit a stop, and keep it after a reload', async ({ page
   expect(toMin(await page.getByText(/^Leave \d\d:\d\d$/).textContent())).toBe(leaveBefore - 15);
 
   await page.getByLabel('Day notes').fill('Park at the valley station');
+  await page.waitForFunction(async () => {
+    const db: IDBDatabase = await new Promise((resolve, reject) => {
+      const req = indexedDB.open('keyval-store');
+      req.onsuccess = () => resolve(req.result);
+      req.onerror = () => reject(req.error);
+    });
+    const value: unknown = await new Promise((resolve, reject) => {
+      const req = db.transaction('keyval', 'readonly').objectStore('keyval').get('christmas-alps-state');
+      req.onsuccess = () => resolve(req.result);
+      req.onerror = () => reject(req.error);
+    });
+    db.close();
+    return JSON.stringify(value)?.includes('Park at the valley station') ?? false;
+  });
   await page.reload();
   await expect(page.getByRole('button').filter({ hasText: 'Day 2 · Version 1, edited' })).toBeVisible();
   await openDay(page, 2);
