@@ -45,7 +45,16 @@ export const stripHtml = (s: string): string =>
     .replace(/\( +/g, '(')
     .trim();
 
-const FAKE_AUTHOR = /^(own work|unknown|anonymous|author unknown)\.?$/i;
+const FAKE_AUTHOR = /^(own work(\W.*)?|unknown( author)?|anonymous|author unknown)\.?$/i;
+
+export const MAX_WAIT_S = 300;
+
+// Seconds to wait after a 429/503: a numeric Retry-After, else the backoff list; never more than MAX_WAIT_S.
+export function retryWait(header: string | null, attempt: number, backoff: number[]): number {
+  const n = header != null && header.trim() !== '' ? Number(header) : NaN;
+  const wait = Number.isFinite(n) && n >= 0 ? n : (backoff[attempt - 1] ?? backoff[backoff.length - 1]!);
+  return Math.min(wait, MAX_WAIT_S);
+}
 
 export const licenceOk = (l: string): boolean => /^(cc0|public domain|cc by(-sa)? \d(\.\d)?( [a-z]{2})?)$/i.test(l.trim());
 

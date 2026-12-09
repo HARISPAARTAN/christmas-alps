@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { licenceOk, searchText, stripHtml, toCandidate } from './photos';
+import { licenceOk, retryWait, searchText, stripHtml, toCandidate } from './photos';
 
 const page = (o: Record<string, unknown> = {}, meta: Record<string, string> = {}) => ({
   title: 'File:Kapellbruecke.jpg',
@@ -33,10 +33,19 @@ describe('photo helpers', () => {
     expect(stripHtml('( x <i>y</i> )')).toBe('(x y)');
   });
   it('rejects fake authors', () => {
-    for (const a of ['Own work', 'own work.', 'Unknown', 'ANONYMOUS', 'Author unknown.', '<b> </b>', 'x'.repeat(101)]) {
+    for (const a of ['Own work', 'own work.', 'Unknown', 'ANONYMOUS', 'Author unknown.', 'Unknown author', 'unknown author.', 'Own work, by Ann', 'Own work by Ann', '<b> </b>', 'x'.repeat(101)]) {
       expect(toCandidate(page({}, { artist: a })), a).toBeNull();
     }
-    expect(toCandidate(page({}, { artist: 'Own work by Ann' }))).not.toBeNull();
+    expect(toCandidate(page({}, { artist: 'Ann, own work' }))).not.toBeNull();
+  });
+  it('computes the wait after a 429', () => {
+    const b = [30, 60, 120, 240];
+    expect(retryWait('7', 1, b)).toBe(7);
+    expect(retryWait(null, 2, b)).toBe(60);
+    expect(retryWait('', 3, b)).toBe(120);
+    expect(retryWait('abc', 4, b)).toBe(240);
+    expect(retryWait('-5', 1, b)).toBe(30);
+    expect(retryWait('9999', 1, b)).toBe(300);
   });
   it('judges licences', () => {
     expect(licenceOk('CC BY-NC-SA 4.0')).toBe(false);
