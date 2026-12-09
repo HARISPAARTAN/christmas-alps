@@ -105,7 +105,13 @@
    "src": "https://www.fondationbeyeler.ch/en/visit/tickets",
    "q": "Fondation Beyeler, Riehen",
    "lat": 47.5880473,
-   "lon": 7.6509933
+   "lon": 7.6509933,
+   "photo": {
+    "file": "photos/fondation-beyeler-riehen.jpg",
+    "author": "Phyrexian",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Riehen_-_Fondation_Beyeler_5387.jpg"
+   }
   },
   {
    "id": "kunstmuseum-basel",
@@ -126,7 +132,13 @@
    "src": "https://kunstmuseumbasel.ch/en/visit/",
    "q": "Kunstmuseum Basel, Basel",
    "lat": 47.5539294,
-   "lon": 7.5944513
+   "lon": 7.5944513,
+   "photo": {
+    "file": "photos/kunstmuseum-basel.jpg",
+    "author": "Ank Kumar",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kunstmuseum_Basel_-_2020_(Ank_Kumar)_03.jpg"
+   }
   },
   {
    "id": "basel-minster-tower",
@@ -146,7 +158,13 @@
    "src": "https://www.baslermuenster.ch/infos-kontakt/besuche-und-fuehrungen/turmbesteigung",
    "q": "Basler Münster, Basel",
    "lat": 47.5564238,
-   "lon": 7.5922413
+   "lon": 7.5922413,
+   "photo": {
+    "file": "photos/basel-minster-tower.jpg",
+    "author": "Ermell",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Basel_M%C3%BCnster-20120505-RM-152603.jpg"
+   }
   },
   {
    "id": "museum-tinguely",
@@ -168,7 +186,13 @@
    "src": "https://www.tinguely.ch/en/information/admission/tickets.html",
    "q": "Museum Tinguely, Basel",
    "lat": 47.5592236,
-   "lon": 7.6123033
+   "lon": 7.6123033,
+   "photo": {
+    "file": "photos/museum-tinguely.jpg",
+    "author": "WillYs Fotowerkstatt",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Basel_Museum_Tinguely_02.jpg"
+   }
   },
   {
    "id": "zoo-basel",
@@ -206,7 +230,13 @@
    "src": "https://www.spielzeug-welten-museum-basel.ch/en/visit/opening-hours-and-prices.html",
    "q": "Spielzeug Welten Museum, Basel",
    "lat": 47.5539932,
-   "lon": 7.5890926
+   "lon": 7.5890926,
+   "photo": {
+    "file": "photos/spielzeug-welten-museum.jpg",
+    "author": "Tintinabulum",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spielzeug_Welten_Museum.jpg"
+   }
   },
   {
    "id": "chapel-bridge-and-the-reuss-riverfront",
@@ -225,7 +255,13 @@
    "note": "Public bridge in the city centre, free, no ticket; always accessible.",
    "q": "Kapellbrücke, Luzern",
    "lat": 47.0518334,
-   "lon": 8.307713
+   "lon": 8.307713,
+   "photo": {
+    "file": "photos/chapel-bridge-and-the-reuss-riverfront.jpg",
+    "author": "Ikiwaner",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luzern_Kapellbruecke.jpg"
+   }
   },
   {
    "id": "old-town-squares-weinmarkt-kornmarkt-hirschenplatz",
@@ -244,7 +280,13 @@
    "note": "Public old-town squares, free, no ticket needed.",
    "q": "Kornmarkt, Luzern",
    "lat": 47.0521148,
-   "lon": 8.305876
+   "lon": 8.305876,
+   "photo": {
+    "file": "photos/old-town-squares-weinmarkt-kornmarkt-hirschenplatz.jpg",
+    "author": "Zairon",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luzern_Kornmarkt_2.JPG"
+   }
   },
   {
    "id": "lion-monument",
@@ -263,7 +305,13 @@
    "note": "Free entry, outdoor monument; no hours listed, open-air site.",
    "q": "Löwendenkmal, Luzern",
    "lat": 47.0584443,
-   "lon": 8.310868
+   "lon": 8.310868,
+   "photo": {
+    "file": "photos/lion-monument.jpg",
+    "author": "Leiju",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:L%C3%B6wendenkmal_Luzern.jpg"
+   }
   },
   {
    "id": "jesuit-church",
@@ -284,7 +332,13 @@
    "note": "Open daily 06:30–18:30 (Mon/Thu from 09:30); 23 Dec is a Wednesday, so full hours.",
    "q": "Jesuitenkirche, Luzern",
    "lat": 47.0504383,
-   "lon": 8.3051486
+   "lon": 8.3051486,
+   "photo": {
+    "file": "photos/jesuit-church.jpg",
+    "author": "Maksym Kozlenko",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2017-05-04_Jesuitenkirche_Luzern_2.jpg"
+   }
   },
   {
    "id": "life-size-nativity-scene-kornmarkt",
@@ -303,7 +357,13 @@
    "note": "Official 2026 Christmas map lists nativity scene at Kornmarkt 24 Nov 2026–6 Jan 2027.",
    "q": "Kornmarkt, Luzern",
    "lat": 47.0521148,
-   "lon": 8.305876
+   "lon": 8.305876,
+   "photo": {
+    "file": "photos/life-size-nativity-scene-kornmarkt.jpg",
+    "author": "Zairon",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luzern_Kornmarkt_1.JPG"
+   }
   },
   {
    "id": "rudolfs-christmas-market-inseli-park",
@@ -385,7 +445,13 @@
    "note": "Official Christmas map: lantern trail on Seebrücke and lake promenade 21 Nov 2026–3 Jan 2027.",
    "q": "Seebrücke, Luzern",
    "lat": 47.0528038,
-   "lon": 8.3088621
+   "lon": 8.3088621,
+   "photo": {
+    "file": "photos/lantern-trail-seebrucke-and-lake-promenade.jpg",
+    "author": "ANKAWÜ",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CH-Luzern_-_Stadt_bei_Nacht_1203.JPG"
+   }
   },
   {
    "id": "1-hour-lake-cruise-burgenstock-catamaran",
@@ -409,7 +475,13 @@
    "note": "Daily 19 Oct–23 Dec hourly 09:07–19:07 from pier 3 (KKL); 55 min; online tickets. · Official price now: from CHF 21.60",
    "q": "Bahnhofquai, Luzern",
    "lat": 47.0513377,
-   "lon": 8.3101182
+   "lon": 8.3101182,
+   "photo": {
+    "file": "photos/1-hour-lake-cruise-burgenstock-catamaran.jpg",
+    "author": "pj soans",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luzern_-_panoramio_(1).jpg"
+   }
   },
   {
    "id": "short-lake-cruise-to-beckenried-and-back",
@@ -433,7 +505,13 @@
    "note": "Winter timetable daily, direct boats from Lucerne 09:12, 14:12, 15:12, 16:12; round trip 2 h 30. · Official price now: from CHF 33.50",
    "q": "Bahnhofquai, Luzern",
    "lat": 47.0513377,
-   "lon": 8.3101182
+   "lon": 8.3101182,
+   "photo": {
+    "file": "photos/short-lake-cruise-to-beckenried-and-back.jpg",
+    "author": "pj soans",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luzern_-_panoramio_(1).jpg"
+   }
   },
   {
    "id": "lucerne-christmas-train",
@@ -456,7 +534,13 @@
    "note": "Runs 22 Nov–25 Dec, registration required; shop text: Wednesday German 18:30 only, no English. 23 Dec slot not opened. · Official price now: CHF 20",
    "q": "Bahnhofplatz, Luzern",
    "lat": 47.0505003,
-   "lon": 8.3093045
+   "lon": 8.3093045,
+   "photo": {
+    "file": "photos/lucerne-christmas-train.jpg",
+    "author": "Karlunun",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luzern_Bahnhofplatz_Bahnhof_175_20080706.jpg"
+   }
   },
   {
    "id": "swiss-museum-of-transport",
@@ -478,7 +562,13 @@
    "note": "Open 365 days; winter hours 10:00–17:00 (25 Oct 2026–27 Mar 2027); no 23 Dec exception listed. · Official price now: CHF 37 museum; CHF 62 day pass",
    "q": "Verkehrshaus der Schweiz, Luzern",
    "lat": 47.0527531,
-   "lon": 8.3366363
+   "lon": 8.3366363,
+   "photo": {
+    "file": "photos/swiss-museum-of-transport.jpg",
+    "author": "W. Bulach",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:00_9020_Luzern_(CH)_-_Verkehrshaus.jpg"
+   }
   },
   {
    "id": "musegg-wall-towers",
@@ -497,7 +587,13 @@
    "note": "Wall and towers open only 1 April–1 November, 08:00–19:00; closed in December.",
    "q": "Museggmauer, Luzern",
    "lat": 47.0551355,
-   "lon": 8.3071926
+   "lon": 8.3071926,
+   "photo": {
+    "file": "photos/musegg-wall-towers.jpg",
+    "author": "Aniacra",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luzern_-_Museggmauer,_M%C3%A4nnliturm_1.jpg"
+   }
   },
   {
    "id": "glacier-garden",
@@ -539,7 +635,13 @@
    "src": "https://www.bourbakipanorama.ch/en/museum/visit",
    "q": "Bourbaki Panorama, Luzern",
    "lat": 47.0569576,
-   "lon": 8.3112262
+   "lon": 8.3112262,
+   "photo": {
+    "file": "photos/bourbaki-panorama.jpg",
+    "author": "Leiju",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bourbaki_Panorama.jpg"
+   }
   },
   {
    "id": "sammlung-rosengart",
@@ -560,7 +662,13 @@
    "src": "https://www.rosengart.ch/de/Kontakt",
    "q": "Sammlung Rosengart, Luzern",
    "lat": 47.0496846,
-   "lon": 8.3073171
+   "lon": 8.3073171,
+   "photo": {
+    "file": "photos/sammlung-rosengart.jpg",
+    "author": "WES1947",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sammlung_Rosengart,_Luzern_IMG_4909.jpg"
+   }
   },
   {
    "id": "kunstmuseum-luzern",
@@ -580,7 +688,13 @@
    "src": "https://kunstmuseumluzern.ch/en/",
    "q": "Kunstmuseum Luzern, Luzern",
    "lat": 47.0504373,
-   "lon": 8.3116665
+   "lon": 8.3116665,
+   "photo": {
+    "file": "photos/kunstmuseum-luzern.jpg",
+    "author": "WES1947",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kunstmuseum_Luzern_IMG_4811.jpg"
+   }
   },
   {
    "id": "swiss-chocolate-adventure",
@@ -601,7 +715,13 @@
    "src": "https://www.verkehrshaus.ch/en/your-visit/plan-a-visit/prices-and-tickets",
    "q": "Verkehrshaus der Schweiz, Luzern",
    "lat": 47.0527531,
-   "lon": 8.3366363
+   "lon": 8.3366363,
+   "photo": {
+    "file": "photos/swiss-chocolate-adventure.jpg",
+    "author": "W. Bulach",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:00_9020_Luzern_(CH)_-_Verkehrshaus.jpg"
+   }
   },
   {
    "id": "planetarium-and-filmtheater",
@@ -622,7 +742,13 @@
    "src": "https://www.verkehrshaus.ch/en/your-visit/plan-a-visit/prices-and-tickets",
    "q": "Verkehrshaus der Schweiz, Luzern",
    "lat": 47.0527531,
-   "lon": 8.3366363
+   "lon": 8.3366363,
+   "photo": {
+    "file": "photos/planetarium-and-filmtheater.jpg",
+    "author": "W. Bulach",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:00_9020_Luzern_(CH)_-_Verkehrshaus.jpg"
+   }
   },
   {
    "id": "pilatus-by-gondola-and-dragon-ride",
@@ -688,7 +814,13 @@
    "note": "Winter timetable from 13 Dec: up hourly at :15; weekday last down 18:00. Rigi Kulm-Hotel closed 9–25 Dec.",
    "q": "Rigi Bahn Vitznau, Vitznau",
    "lat": 47.0097675,
-   "lon": 8.4832379
+   "lon": 8.4832379,
+   "photo": {
+    "file": "photos/rigi-by-cog-railway-from-vitznau.jpg",
+    "author": "JoachimKohler-HB",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bahnhof_Rigi-Kulm_im_Winter.jpg"
+   }
   },
   {
    "id": "rigi-kaltbad-by-cable-car-from-weggis",
@@ -708,7 +840,13 @@
    "note": "Runs every 30 min, no December revision; weekday last-descent time unclear in PDF, check locally.",
    "q": "Luftseilbahn Weggis-Rigi Kaltbad, Weggis",
    "lat": 47.0387216,
-   "lon": 8.4528637
+   "lon": 8.4528637,
+   "photo": {
+    "file": "photos/rigi-kaltbad-by-cable-car-from-weggis.jpg",
+    "author": "Roel Hemkes",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luftseilbahn_Weggis-Rigi_Kaltbad_(9510880182).jpg"
+   }
   },
   {
    "id": "rigi-parking-vitznau-p2",
@@ -794,7 +932,13 @@
    "note": "Winter 5 Dec 2026–29 Mar 2027: cable car 08:20–17:00, chairlift 08:40–16:15; return to Brunnihütte CHF 48.",
    "q": "Brunni, Engelberg",
    "lat": 46.841887,
-   "lon": 8.4109862
+   "lon": 8.4109862,
+   "photo": {
+    "file": "photos/brunni-engelberg.jpg",
+    "author": "Gestumblindi",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Engelberg_Brunni_cable_car.jpg"
+   }
   },
   {
    "id": "stoos-funicular-and-fronalpstock",
@@ -817,7 +961,13 @@
    "note": "Funicular revision ends 4 Dec; Fronalpstock chairlifts daily from 12 Dec, 08:30–16:30 (section 2 to 16:15).",
    "q": "Stoosbahn, Schwyz",
    "lat": 46.9782216,
-   "lon": 8.6677865
+   "lon": 8.6677865,
+   "photo": {
+    "file": "photos/stoos-funicular-and-fronalpstock.jpg",
+    "author": "Pakeha",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Betriebsaufnahme_der_neuen_Stoosbahn,_Dezember_2017_(1).jpg"
+   }
   },
   {
    "id": "pilatus-cog-railway-from-alpnachstad",
@@ -837,7 +987,13 @@
    "note": "Cog railway season 11 May–29 Nov 2026; not running in December.",
    "q": "Alpnachstad, Alpnach",
    "lat": 46.9550597,
-   "lon": 8.277767
+   "lon": 8.277767,
+   "photo": {
+    "file": "photos/pilatus-cog-railway-from-alpnachstad.jpg",
+    "author": "Christian Horcel from Miami, FL, USA",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pilatusbahn.jpg"
+   }
   },
   {
    "id": "stanserhorn",
@@ -855,7 +1011,13 @@
    "src": "https://www.stanserhorn.ch/en/informations/prices",
    "q": "Stanserhorn-Bahn, Stans",
    "lat": 46.9586136,
-   "lon": 8.3633985
+   "lon": 8.3633985,
+   "photo": {
+    "file": "photos/stanserhorn.jpg",
+    "author": "Fly01",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Stanserhorn.jpg"
+   }
   },
   {
    "id": "rhine-falls-paths-and-viewpoints",
@@ -875,7 +1037,13 @@
    "note": "Falls area open 24 hours, 365 days; free paths on both banks.",
    "q": "Rheinfall, Neuhausen am Rheinfall",
    "lat": 47.6783615,
-   "lon": 8.6148706
+   "lon": 8.6148706,
+   "photo": {
+    "file": "photos/rhine-falls-paths-and-viewpoints.jpg",
+    "author": "Any1s",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rheinfall_Panorama_revised.jpg"
+   }
   },
   {
    "id": "schloss-laufen-path-to-the-platforms",
@@ -897,7 +1065,13 @@
    "note": "Official shop linked by Schloss Laufen; undated ticket, valid a year; online ticket only valid until 16:00. Desk 11–16.",
    "q": "Schloss Laufen am Rheinfall",
    "lat": 47.6764894,
-   "lon": 8.6140358
+   "lon": 8.6140358,
+   "photo": {
+    "file": "photos/schloss-laufen-path-to-the-platforms.jpg",
+    "author": "Armineaghayan",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schloss_Laufen_am_Rheinfall_by_ArmAg_(3).jpg"
+   }
   },
   {
    "id": "rhine-falls-lit-at-night",
@@ -919,7 +1093,13 @@
    "note": "2026 lighting plan for 23 Dec lists 17:13/17:30 and 23:00; lights roughly 17:15–23:00.",
    "q": "Rheinfall, Neuhausen am Rheinfall",
    "lat": 47.6783615,
-   "lon": 8.6148706
+   "lon": 8.6148706,
+   "photo": {
+    "file": "photos/rhine-falls-lit-at-night.jpg",
+    "author": "Jörg Braukmann",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Neuhausen_am_Rheinfall.jpg"
+   }
   },
   {
    "id": "rhine-falls-parking-schloss-laufen-side",
@@ -957,7 +1137,13 @@
    "note": "Operator says boat tours run seasonally March to October; nothing for December.",
    "q": "Rheinfall, Neuhausen am Rheinfall",
    "lat": 47.6783615,
-   "lon": 8.6148706
+   "lon": 8.6148706,
+   "photo": {
+    "file": "photos/rhine-falls-boat-trips.jpg",
+    "author": "Any1s",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rheinfall_Panorama_revised.jpg"
+   }
   },
   {
    "id": "munot-fortress-schaffhausen",
@@ -978,7 +1164,13 @@
    "note": "Official site: October to April open 09:00–17:00; free entry.",
    "q": "Munot, Schaffhausen",
    "lat": 47.6968942,
-   "lon": 8.6398926
+   "lon": 8.6398926,
+   "photo": {
+    "file": "photos/munot-fortress-schaffhausen.jpg",
+    "author": "Roland zh",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schaffhausen_-_Munot_-_Feuerthalen_IMG_9843.JPG"
+   }
   },
   {
    "id": "stein-am-rhein",
@@ -997,7 +1189,13 @@
    "note": "Town always open; Märlistadt Christmas market 2 Dec–3 Jan, Wednesdays 14:00–20:00.",
    "q": "Stein am Rhein",
    "lat": 47.6597323,
-   "lon": 8.8596823
+   "lon": 8.8596823,
+   "photo": {
+    "file": "photos/stein-am-rhein.jpg",
+    "author": "JoachimKohler-HB",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stein_am_Rhein_mit_Kloster_St._Georgen_und_Burg_Hohenklingen-20111009.jpg"
+   }
   },
   {
    "id": "lindenhof-viewpoint-zurich",
@@ -1017,7 +1215,13 @@
    "note": "Public park terrace; no closures listed by Zürich Tourism.",
    "q": "Lindenhof, Zürich",
    "lat": 47.3729161,
-   "lon": 8.5401756
+   "lon": 8.5401756,
+   "photo": {
+    "file": "photos/lindenhof-viewpoint-zurich.jpg",
+    "author": "Roland zh",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_-_Lindenhof_2011-08-01.jpg"
+   }
   },
   {
    "id": "munsterhof-christmas-market-zurich",
@@ -1038,7 +1242,13 @@
    "note": "2026 market 19 Nov–24 Dec; Mon–Sat 11:00–21:30, so 23 Dec open.",
    "q": "Münsterhof, Zürich",
    "lat": 47.3701212,
-   "lon": 8.5408844
+   "lon": 8.5408844,
+   "photo": {
+    "file": "photos/munsterhof-christmas-market-zurich.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_Switzerland-M%C3%BCnsterhof-01.jpg"
+   }
   },
   {
    "id": "grossmunster-karlsturm-tower",
@@ -1060,7 +1270,13 @@
    "note": "Nov–Feb Mon–Sat 10:00–17:00, pay at tower; church site lists no Christmas exception.",
    "q": "Grossmünster, Zürich",
    "lat": 47.3701214,
-   "lon": 8.5439115
+   "lon": 8.5439115,
+   "photo": {
+    "file": "photos/grossmunster-karlsturm-tower.jpg",
+    "author": "Ximeg",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grossm%C3%BCnster_-_view_from_M%C3%BCnsterbr%C3%BCcke.jpg"
+   }
   },
   {
    "id": "dorfli-christmas-market-niederdorf",
@@ -1081,7 +1297,13 @@
    "note": "Open 19 Nov–23 Dec 2026; 23 Dec is last day, 11:00–21:00.",
    "q": "Niederdorf, Zürich",
    "lat": 47.3732977,
-   "lon": 8.5438091
+   "lon": 8.5438091,
+   "photo": {
+    "file": "photos/dorfli-christmas-market-niederdorf.jpg",
+    "author": "Photo: Andreas Praefcke",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_Niederdorf_Predigerkirche.jpg"
+   }
   },
   {
    "id": "polybahn-funicular-to-the-eth-terrace",
@@ -1103,7 +1325,13 @@
    "note": "Runs Mon–Fri 06:30–21:00 every 5 min; only outage 17 Dec. Ticket machines or ZVV ticket. · Official price now: CHF 1.20 Polybahn single (ZVV zone 110 tickets also valid)",
    "q": "Polybahn, Zürich",
    "lat": 47.3767482,
-   "lon": 8.5460479
+   "lon": 8.5460479,
+   "photo": {
+    "file": "photos/polybahn-funicular-to-the-eth-terrace.jpg",
+    "author": "MPorciusCato at fi.wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Polybahn.JPG"
+   }
   },
   {
    "id": "bellevue-noel-market-and-advent-wreath-climb",
@@ -1124,7 +1352,13 @@
    "note": "Last day 23 Dec, 11:00–22:00. Wreath free but needs a ticket: book via Kranz buchen or on site.",
    "q": "Bellevueplatz, Zürich",
    "lat": 47.3669084,
-   "lon": 8.5452016
+   "lon": 8.5452016,
+   "photo": {
+    "file": "photos/bellevue-noel-market-and-advent-wreath-climb.jpg",
+    "author": "Sadarama",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bellevueplatz_Z%C3%BCrich_unter_Strom.jpg"
+   }
   },
   {
    "id": "singing-christmas-tree-werdmuhleplatz",
@@ -1145,7 +1379,13 @@
    "note": "23 Dec is last day; choir 17:30 and 18:30 (30 min); market 16:00–21:00; free.",
    "q": "Werdmühleplatz, Zürich",
    "lat": 47.3748206,
-   "lon": 8.53974
+   "lon": 8.53974,
+   "photo": {
+    "file": "photos/singing-christmas-tree-werdmuhleplatz.jpg",
+    "author": "Roland zh",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_-_Werdm%C3%BChleplatz_(Singing_Christmas_Tree)_IMG_4343_ShiftN.jpg"
+   }
   },
   {
    "id": "polarzauber-winter-village-main-station",
@@ -1166,7 +1406,13 @@
    "note": "Inside main station hall, 19 Nov–24 Dec; Wed stalls 11–21, food to 22; light show 18:00, 20:00.",
    "q": "Hauptbahnhof Zürich",
    "lat": 47.3781008,
-   "lon": 8.5393635
+   "lon": 8.5393635,
+   "photo": {
+    "file": "photos/polarzauber-winter-village-main-station.jpg",
+    "author": "Dietmar Rabich",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_(Schweiz),_Bahnhof_--_2011_--_1386.jpg"
+   }
   },
   {
    "id": "parking-urania-zurich",
@@ -1204,7 +1450,13 @@
    "note": "Not held in 2026 or 2027 because of Rathausbrücke construction.",
    "q": "Rathausbrücke, Zürich",
    "lat": 47.3717005,
-   "lon": 8.5422725
+   "lon": 8.5422725,
+   "photo": {
+    "file": "photos/lichterschwimmen-zurich.jpg",
+    "author": "Andrew Bossi",
+    "licence": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:7340_-_Z%C3%BCrich_-_Limmat_at_Rathausbr%C3%BCcke.JPG"
+   }
   },
   {
    "id": "lindt-home-of-chocolate-kilchberg",
@@ -1249,7 +1501,13 @@
    "src": "https://www.landesmuseum.ch/en/your-visit/tickets",
    "q": "Landesmuseum Zürich",
    "lat": 47.3792397,
-   "lon": 8.5407019
+   "lon": 8.5407019,
+   "photo": {
+    "file": "photos/swiss-national-museum-zurich.jpg",
+    "author": "Burkhard Mücke",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Landesmuseum_Z%C3%BCrich,_2017.jpg"
+   }
   },
   {
    "id": "fifa-museum-zurich",
@@ -1271,7 +1529,13 @@
    "src": "https://fifamuseum.com/en/zurich/plan-your-visit/opening-hours-and-directions",
    "q": "FIFA Museum, Zürich",
    "lat": 47.3635785,
-   "lon": 8.5315195
+   "lon": 8.5315195,
+   "photo": {
+    "file": "photos/fifa-museum-zurich.jpg",
+    "author": "Ank Kumar",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:FIFA_museum,_Zurich_04.jpg"
+   }
   },
   {
    "id": "kunsthaus-zurich",
@@ -1311,7 +1575,13 @@
    "src": "https://www.myswitzerland.com/en/experiences/uetliberg/",
    "q": "Uetliberg, Zürich",
    "lat": 47.3518692,
-   "lon": 8.4874187
+   "lon": 8.4874187,
+   "photo": {
+    "file": "photos/uetliberg.jpg",
+    "author": "Murdockcrc",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Uetliberg_LCD.jpg"
+   }
   },
   {
    "id": "zoo-zurich-and-masoala-rainforest",
@@ -1355,7 +1625,13 @@
    "note": "26 Nov–23 Dec 2026; last day Barfüsserplatz to 20:00, Münsterplatz to 18:00; opens 11:00.",
    "q": "Barfüsserplatz, Basel",
    "lat": 47.5545636,
-   "lon": 7.5888633
+   "lon": 7.5888633,
+   "photo": {
+    "file": "photos/basel-christmas-markets-barfusserplatz-and-munsterplatz.jpg",
+    "author": "Gargolla",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Barf%C3%BCsserplatz_2.JPG"
+   }
   },
   {
    "id": "murten-old-town",
@@ -1374,7 +1650,13 @@
    "note": "Town always open; tourism board lists winter events incl. Murten on Ice on 23 Dec.",
    "q": "Murten",
    "lat": 46.9288643,
-   "lon": 7.1163909
+   "lon": 7.1163909,
+   "photo": {
+    "file": "photos/murten-old-town.jpg",
+    "author": "Hauptausgang",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Murten-Morat.jpg"
+   }
   },
   {
    "id": "aiguille-du-midi-3-842-m",
@@ -1399,7 +1681,13 @@
    "note": "Free pass slots for 24 Dec open now: 08:30 to 14:20, 5 to 48 seats each.",
    "q": "Aiguille du Midi, Chamonix",
    "lat": 45.8786426,
-   "lon": 6.8873514
+   "lon": 6.8873514,
+   "photo": {
+    "file": "photos/aiguille-du-midi-3-842-m.jpg",
+    "author": "Nicolas Sanchez",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AiguilleDuMidiTM.jpg"
+   }
   },
   {
    "id": "step-into-the-void",
@@ -1420,7 +1708,13 @@
    "note": "Part of the Aiguille du Midi summit visit; same free time-slot booking.",
    "q": "Aiguille du Midi, Chamonix",
    "lat": 45.8786426,
-   "lon": 6.8873514
+   "lon": 6.8873514,
+   "photo": {
+    "file": "photos/step-into-the-void.jpg",
+    "author": "Nicolas Sanchez",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AiguilleDuMidiTM.jpg"
+   }
   },
   {
    "id": "montenvers-train-mer-de-glace-and-ice-cave",
@@ -1445,7 +1739,13 @@
    "note": "Train, gondola and ice cave open from 19 Dec; daily times not yet published.",
    "q": "Montenvers, Chamonix",
    "lat": 45.9321814,
-   "lon": 6.9167218
+   "lon": 6.9167218,
+   "photo": {
+    "file": "photos/montenvers-train-mer-de-glace-and-ice-cave.jpg",
+    "author": "BKP",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chamonix-Montenvers_Train_in_Chamonix.JPG"
+   }
   },
   {
    "id": "le-brevent-2-525-m",
@@ -1469,7 +1769,13 @@
    "note": "Opens 12 Dec. 08:50; last return ascent 16:15, last descent 16:45.",
    "q": "Le Brévent, Chamonix",
    "lat": 45.9339121,
-   "lon": 6.8378343
+   "lon": 6.8378343,
+   "photo": {
+    "file": "photos/le-brevent-2-525-m.jpg",
+    "author": "Franck Langlois",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Br%C3%A9vent_Depuis_Chamonix_19082008.jpg"
+   }
   },
   {
    "id": "la-flegere",
@@ -1493,7 +1799,13 @@
    "note": "Already open. Gondola 08:50, last return ascent 16:15, last descent 16:45.",
    "q": "La Flégère, Chamonix",
    "lat": 45.9599953,
-   "lon": 6.8872948
+   "lon": 6.8872948,
+   "photo": {
+    "file": "photos/la-flegere.jpg",
+    "author": "T. Thielemans",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:T%C3%A9l%C3%A9ph%C3%A9rique_de_la_Fl%C3%A9g%C3%A8re_-_panoramio.jpg"
+   }
   },
   {
    "id": "les-houches-prarion-and-bellevue",
@@ -1517,7 +1829,13 @@
    "note": "Operator now gives 19 Dec opening, not 12 Dec; lifts about 08:45 to 16:30.",
    "q": "Prarion, Les Houches",
    "lat": 45.8904154,
-   "lon": 6.7673747
+   "lon": 6.7673747,
+   "photo": {
+    "file": "photos/les-houches-prarion-and-bellevue.jpg",
+    "author": "Guilhem Vellut from Annecy, France",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_Prarion_@_Montvauthier_@_Les_Houches_(51251743379).jpg"
+   }
   },
   {
    "id": "skyway-monte-bianco-courmayeur",
@@ -1542,7 +1860,13 @@
    "src": "https://www.montebianco.com/en/opening-hours-and-prices/cableway-access-schedules",
    "q": "Skyway Monte Bianco, Courmayeur",
    "lat": 45.8375,
-   "lon": 6.9409
+   "lon": 6.9409,
+   "photo": {
+    "file": "photos/skyway-monte-bianco-courmayeur.jpg",
+    "author": "Rufus46",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Punta_Helbronner_Funivie_Monte_Bianco_Courmayeur-1.jpg"
+   }
   },
   {
    "id": "balme-le-tour-and-charamillon",
@@ -1564,7 +1888,13 @@
    "book": "https://www.montblancnaturalresort.com/en/ticketing/montblanc-unlimited",
    "q": "Balme, Le Tour, Chamonix",
    "lat": 46.0038351,
-   "lon": 6.9471083
+   "lon": 6.9471083,
+   "photo": {
+    "file": "photos/balme-le-tour-and-charamillon.jpg",
+    "author": "X-Weinzar",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Montroc_Le_Tour_Arve.jpg"
+   }
   },
   {
    "id": "grands-montets-argentiere",
@@ -1583,7 +1913,13 @@
    "src": "https://en.chamonix.com/activities/practical-information-about-the-lifts/telecabine-de-lognan-les-grands-montets",
    "q": "Grands Montets, Argentière",
    "lat": 45.9686915,
-   "lon": 6.9436408
+   "lon": 6.9436408,
+   "photo": {
+    "file": "photos/grands-montets-argentiere.jpg",
+    "author": "Tiia Monto",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Les_Grands_Montets_station.jpg"
+   }
   },
   {
    "id": "christmas-village-place-du-mont-blanc",
@@ -1604,7 +1940,13 @@
    "note": "Runs 17 Dec to 4 Jan, daily 11:30 to 19:00.",
    "q": "Place du Mont-Blanc, Chamonix",
    "lat": 45.9250657,
-   "lon": 6.8719882
+   "lon": 6.8719882,
+   "photo": {
+    "file": "photos/christmas-village-place-du-mont-blanc.jpg",
+    "author": "Tiia Monto",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chamonix_-_Place_du_Mont_Blanc_bench.jpg"
+   }
   },
   {
    "id": "christmas-eve-parade-with-pere-noel",
@@ -1624,7 +1966,13 @@
    "note": "Tourist office lists no 24 Dec 2026 parade yet; 2025 parade was 17:30.",
    "q": "Place du Mont-Blanc, Chamonix",
    "lat": 45.9250657,
-   "lon": 6.8719882
+   "lon": 6.8719882,
+   "photo": {
+    "file": "photos/christmas-eve-parade-with-pere-noel.jpg",
+    "author": "Tiia Monto",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chamonix_-_Place_du_Mont_Blanc_bench.jpg"
+   }
   },
   {
    "id": "outdoor-ice-rink",
@@ -1664,7 +2012,13 @@
    "note": "Public streets and riverside; no ticket or hours.",
    "q": "Église Saint-Michel, Chamonix",
    "lat": 45.9239181,
-   "lon": 6.8680267
+   "lon": 6.8680267,
+   "photo": {
+    "file": "photos/main-street-saint-michel-church-and-the-arve.jpg",
+    "author": "Sylenius",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Michel_de_Chamonix-Mont-Blanc.jpg"
+   }
   },
   {
    "id": "les-planards-alpine-coaster",
@@ -1790,7 +2144,13 @@
    "note": "Book 48 h ahead; weather decides. Operator site quotes €150 winter, lift via pass. · Official price now: €150 (operator site, winter)",
    "q": "Planpraz, Chamonix",
    "lat": 45.9299485,
-   "lon": 6.8578946
+   "lon": 6.8578946,
+   "photo": {
+    "file": "photos/tandem-paragliding-from-planpraz.jpg",
+    "author": "Tangopaso",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mont_Blanc_and_Chamonix_from_Planpraz_station.jpg"
+   }
   },
   {
    "id": "helicopter-flight-around-mont-blanc",
@@ -1832,7 +2192,13 @@
    "note": "Runs daily 12 Dec to 29 Mar; Le Fayet 09:00 to 16:00; seats reserved at station.",
    "q": "Tramway du Mont-Blanc, Le Fayet, Saint-Gervais",
    "lat": 45.8976414,
-   "lon": 6.7113269
+   "lon": 6.7113269,
+   "photo": {
+    "file": "photos/tramway-du-mont-blanc-saint-gervais.jpg",
+    "author": "Calips",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:France_ARA_74_Saint-Gervais_Tramway_du_Mont-Blanc_01.jpg"
+   }
   },
   {
    "id": "luge-4-saisons-megeve",
@@ -1876,7 +2242,13 @@
    "note": "Usual Thursday hours 09:00 to 22:00; nothing on Christmas Eve; online tickets only via resellers.",
    "q": "QC Terme Chamonix",
    "lat": 45.9293963,
-   "lon": 6.8749651
+   "lon": 6.8749651,
+   "photo": {
+    "file": "photos/qc-terme-chamonix-spa.jpg",
+    "author": "LIUCSouad03",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Outside_pool_QC_Terme_Chamonix.jpg"
+   }
   },
   {
    "id": "annecy-old-town-and-noel-des-alpes",
@@ -1895,7 +2267,13 @@
    "note": "27 Nov to 3 Jan. On 24 Dec market 11:00 to 19:00, festive zone to 20:00.",
    "q": "Vieille ville, Annecy",
    "lat": 45.8986,
-   "lon": 6.1271
+   "lon": 6.1271,
+   "photo": {
+    "file": "photos/annecy-old-town-and-noel-des-alpes.jpg",
+    "author": "Guilhem Vellut from Annecy, France",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Canal_@_Vieille_Ville_@_Annecy_(51188581845).jpg"
+   }
   },
   {
    "id": "musee-du-mont-blanc",
@@ -2016,7 +2394,13 @@
    "note": "Winter 10:00 to 17:00, last entry 16:00; closed only 25 Dec and 1 Jan.",
    "q": "Château de Chillon, Veytaux",
    "lat": 46.4142394,
-   "lon": 6.9276018
+   "lon": 6.9276018,
+   "photo": {
+    "file": "photos/chateau-de-chillon.jpg",
+    "author": "Benjamin Gimmel BenHur",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schweiz_Schloss_Chillon_Gesamtansicht.jpg"
+   }
   },
   {
    "id": "montreux-christmas-market-last-day",
@@ -2038,7 +2422,13 @@
    "note": "Last day 24 Dec; stalls close 17:00, takeaway food about 18:00.",
    "q": "Place du Marché, Montreux",
    "lat": 46.4318202,
-   "lon": 6.9101125
+   "lon": 6.9101125,
+   "photo": {
+    "file": "photos/montreux-christmas-market-last-day.jpg",
+    "author": "Dmst",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Montreux_Panorama.jpg"
+   }
   },
   {
    "id": "montreux-lakeside-promenade",
@@ -2057,7 +2447,13 @@
    "note": "Public lakeside path; no ticket or hours.",
    "q": "Freddie Mercury Statue, Montreux",
    "lat": 46.43264,
-   "lon": 6.90939
+   "lon": 6.90939,
+   "photo": {
+    "file": "photos/montreux-lakeside-promenade.jpg",
+    "author": "Exploratorium efimeros",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Partial_Freddie_Mercury_Statue_in_Montreux.jpg"
+   }
   },
   {
    "id": "rochers-de-naye-and-santa-s-house",
@@ -2076,7 +2472,13 @@
    "note": "MOB booking search shows no availability Montreux to Rochers-de-Naye on 24 Dec (checked 1 Dec).",
    "q": "Rochers de Naye, Montreux",
    "lat": 46.4318411,
-   "lon": 6.9788166
+   "lon": 6.9788166,
+   "photo": {
+    "file": "photos/rochers-de-naye-and-santa-s-house.jpg",
+    "author": "Llez",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chemin_de_fer_Montreux%E2%80%93Glion%E2%80%93Rochers-de-Naye_01.jpg"
+   }
   },
   {
    "id": "bains-de-lavey-thermal-baths",
@@ -2123,7 +2525,13 @@
    "note": "Runs 4 to 31 Dec, 10:00 to 16:00; stops near freezing or in strong wind.",
    "q": "Jet d'Eau, Genève",
    "lat": 46.2074,
-   "lon": 6.1559
+   "lon": 6.1559,
+   "photo": {
+    "file": "photos/geneva-jet-d-eau.jpg",
+    "author": "Original uploaded by Jmcboi (Transfered by Tomer T)",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Jet_d%27eau_Aug_06.JPG"
+   }
   },
   {
    "id": "winter-hiking-and-sledging-pass-1-day",
@@ -2143,7 +2551,13 @@
    "note": "Pass valid 21 Nov 2026 to 25 Apr 2027; peak price CHF 64 on both days. Date picker not checked.",
    "q": "Bahnhof Grindelwald",
    "lat": 46.6245321,
-   "lon": 8.0325427
+   "lon": 8.0325427,
+   "photo": {
+    "file": "photos/winter-hiking-and-sledging-pass-1-day.jpg",
+    "author": "W. Bulach",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:00_003_Grindelwald_railway_station_-_Berner_Oberland-Bahn.jpg"
+   }
   },
   {
    "id": "grindelwald-first-and-the-cliff-walk",
@@ -2167,7 +2581,13 @@
    "note": "First winter season runs 19 Dec 2026 to 29 Mar 2027. Winter hours and Cliff Walk winter access not published.",
    "q": "Grindelwald First, Grindelwald",
    "lat": 46.635832,
-   "lon": 7.9888793
+   "lon": 7.9888793,
+   "photo": {
+    "file": "photos/grindelwald-first-and-the-cliff-walk.jpg",
+    "author": "W. Bulach",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:.00_0387_Bergrestaurant_Grindelwald-First_mit_Blick_auf_das_Schreckhorn_(4.078_Meter).jpg"
+   }
   },
   {
    "id": "sledge-run-first-to-bort-5-3-km",
@@ -2188,7 +2608,13 @@
    "note": "Depends on snow; operator currently lists no sledging at First. Sledges rented at First; ride covered by pass.",
    "q": "Grindelwald First",
    "lat": 46.635832,
-   "lon": 7.9888793
+   "lon": 7.9888793,
+   "photo": {
+    "file": "photos/sledge-run-first-to-bort-5-3-km.jpg",
+    "author": "W. Bulach",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:00_3403_Grindelwald-First_(Schweiz).jpg"
+   }
   },
   {
    "id": "bachalpsee-winter-trail",
@@ -2209,7 +2635,13 @@
    "note": "Operator lists First–Bachalpsee winter trail as open; reach via First gondola, running from 19 Dec. Weather dependent.",
    "q": "Bachalpsee, Grindelwald",
    "lat": 46.6695806,
-   "lon": 8.0209533
+   "lon": 8.0209533,
+   "photo": {
+    "file": "photos/bachalpsee-winter-trail.jpg",
+    "author": "Iter1",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bachalpsee_Schreckhorn.jpg"
+   }
   },
   {
    "id": "mannlichen-and-the-royal-walk",
@@ -2235,7 +2667,13 @@
    "note": "Gondola season 12 Dec 2026 to 4 Apr 2027; daily 08:00–16:00, last down 16:30. Same both days. · Official price now: CHF 72 return (CHF 36 one-way), winter 2026/27 fare list",
    "q": "Männlichen, Grindelwald",
    "lat": 46.6181397,
-   "lon": 7.9380395
+   "lon": 7.9380395,
+   "photo": {
+    "file": "photos/mannlichen-and-the-royal-walk.jpg",
+    "author": "Chin tin tin",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gondelbahn_Grindelwald-M%C3%A4nnlichen_(GGM).jpg"
+   }
   },
   {
    "id": "walk-mannlichen-to-kleine-scheidegg",
@@ -2256,7 +2694,13 @@
    "note": "Lifts run both days, but trail grooming status for those dates not published; about 2.5 to 2.75 hours.",
    "q": "Männlichen, Grindelwald",
    "lat": 46.6181397,
-   "lon": 7.9380395
+   "lon": 7.9380395,
+   "photo": {
+    "file": "photos/walk-mannlichen-to-kleine-scheidegg.jpg",
+    "author": "Marco Mayer",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gondelbahn_Grindelwald-M%C3%A4nnlichen.JPG"
+   }
   },
   {
    "id": "first-flyer-zip-line-or-first-glider",
@@ -2320,7 +2764,13 @@
    "note": "Open 365 days. CHF 63 Top Ticket add-on needs a pass of 3+ days, not a 1-day pass. · Official price now: Top Ticket CHF 63 only with 3+ day pass; standard fares from CHF 100.60",
    "q": "Jungfraujoch",
    "lat": 46.5475788,
-   "lon": 7.9789741
+   "lon": 7.9789741,
+   "photo": {
+    "file": "photos/jungfraujoch-top-of-europe.jpg",
+    "author": "Ank Kumar",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jungfraujoch,_Swiss_Alps(_Ank_Kumar_,_Infosys_Limited_)_11.jpg"
+   }
   },
   {
    "id": "eiger-run-by-night",
@@ -2378,7 +2828,13 @@
    "note": "Public village; no ticket. Shops may close on Christmas Day.",
    "q": "Grindelwald",
    "lat": 46.6242733,
-   "lon": 8.0367462
+   "lon": 8.0367462,
+   "photo": {
+    "file": "photos/grindelwald-village-walk.jpg",
+    "author": "Albinfo",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Grindelwald_-_Dorfstrasse.jpg"
+   }
   },
   {
    "id": "grindelwald-sports-centre",
@@ -2435,7 +2891,13 @@
    "src": "https://www.swisshelicopter.ch/images/files/doks/Dokumente/Maennlichen/maennlichen_rundfluege.pdf",
    "q": "Männlichen, Grindelwald",
    "lat": 46.6181397,
-   "lon": 7.9380395
+   "lon": 7.9380395,
+   "photo": {
+    "file": "photos/helicopter-flight-from-mannlichen.jpg",
+    "author": "Chin tin tin",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gondelbahn_Grindelwald-M%C3%A4nnlichen_(GGM).jpg"
+   }
   },
   {
    "id": "grindelwald-glacier-canyon",
@@ -2453,7 +2915,13 @@
    "src": "https://www.interlaken.swiss/fileadmin/pdf/oeffnungszeiten-ausflugsziele-en.pdf",
    "q": "Gletscherschlucht, Grindelwald",
    "lat": 46.6110047,
-   "lon": 8.0502865
+   "lon": 8.0502865,
+   "photo": {
+    "file": "photos/grindelwald-glacier-canyon.jpg",
+    "author": "Herzi Pinki",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:GrindelwaldGletscherschlucht.jpg"
+   }
   },
   {
    "id": "schilthorn-and-piz-gloria-2-970-m",
@@ -2475,7 +2943,13 @@
    "note": "Continuous winter operation since 21 Nov 2026. Winter hours not readable; CHF 115 listed valid only to 12 Dec.",
    "q": "Schilthorn",
    "lat": 46.5572822,
-   "lon": 7.8351745
+   "lon": 7.8351745,
+   "photo": {
+    "file": "photos/schilthorn-and-piz-gloria-2-970-m.jpg",
+    "author": "Ximonic (Simo Räsänen)",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schilthorn_with_Bernese_Alps,_2012_August.jpg"
+   }
   },
   {
    "id": "birg-thrill-walk",
@@ -2514,7 +2988,13 @@
    "note": "Car-free village, reached by cable car or Grütschalp train; no ticket needed in the village.",
    "q": "Mürren",
    "lat": 46.5591404,
-   "lon": 7.8928785
+   "lon": 7.8928785,
+   "photo": {
+    "file": "photos/murren-village.jpg",
+    "author": "Cristo Vlahos",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCrren_view.jpg"
+   }
   },
   {
    "id": "cable-car-stechelberg-murren",
@@ -2535,7 +3015,13 @@
    "note": "Direct Stechelberg–Mürren car closed only 30 Nov–11 Dec; Gimmelwald route runs. CHF 23.60 listed valid to 12 Dec.",
    "q": "Schilthornbahn Stechelberg, Lauterbrunnen",
    "lat": 46.5554542,
-   "lon": 7.9014096
+   "lon": 7.9014096,
+   "photo": {
+    "file": "photos/cable-car-stechelberg-murren.jpg",
+    "author": "Jamesbell4",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schilthorn_to_Birg.JPG"
+   }
   },
   {
    "id": "allmendhubel-funicular-murren",
@@ -2556,7 +3042,13 @@
    "note": "Closed for maintenance until 11 Dec 2026, so running again by Christmas. Daily hours not readable.",
    "q": "Allmendhubelbahn, Mürren",
    "lat": 46.5622246,
-   "lon": 7.8909444
+   "lon": 7.8909444,
+   "photo": {
+    "file": "photos/allmendhubel-funicular-murren.jpg",
+    "author": "Rosser1954",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Allmendhubelbahn,_Murren,_Switzerland.jpg"
+   }
   },
   {
    "id": "wengen-by-train",
@@ -2577,7 +3069,13 @@
    "note": "Year-round Lauterbrunnen–Wengen railway; Wengen ski season from 5 Dec. Fare not shown on official page.",
    "q": "Lauterbrunnen station, Lauterbrunnen",
    "lat": 46.59898,
-   "lon": 7.90746
+   "lon": 7.90746,
+   "photo": {
+    "file": "photos/wengen-by-train.jpg",
+    "author": "Rosser1954",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lauterbrunnen_railway_station,.jpg"
+   }
   },
   {
    "id": "lauterbrunnen-grutschalp-murren",
@@ -2618,7 +3116,13 @@
    "note": "Free, viewable from the village any time; much less water and often icy in winter.",
    "q": "Staubbachfall, Lauterbrunnen",
    "lat": 46.589776,
-   "lon": 7.905429
+   "lon": 7.905429,
+   "photo": {
+    "file": "photos/staubbach-falls-and-lauterbrunnen.jpg",
+    "author": "JoachimKohler-HB",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Staubbachfall_in_Lauterbrunnen_BE.jpg"
+   }
   },
   {
    "id": "murren-sports-centre-pool-and-ice-rink",
@@ -2679,7 +3183,13 @@
    "note": "Season runs early April to November; closed in December.",
    "q": "Trümmelbachfälle, Lauterbrunnen",
    "lat": 46.5700065,
-   "lon": 7.9132073
+   "lon": 7.9132073,
+   "photo": {
+    "file": "photos/trummelbach-falls.jpg",
+    "author": "Zairon",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kanton_Bern_Tr%C3%BCmmelbachf%C3%A4lle_06.JPG"
+   }
   },
   {
    "id": "wengen-ice-rink",
@@ -2699,7 +3209,13 @@
    "src": "https://jungfrauregion.swiss/en/winter/see-and-do/activities/eisbahn/ice-rink-wengen/",
    "q": "Ice rink, Wengen",
    "lat": 46.60544,
-   "lon": 7.92172
+   "lon": 7.92172,
+   "photo": {
+    "file": "photos/wengen-ice-rink.jpg",
+    "author": "Roland Zumbühl",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wengen-Eisbahn.jpg"
+   }
   },
   {
    "id": "fox-run-sledge-run-wengernalp-to-wengen",
@@ -2758,7 +3274,13 @@
    "note": "Public street, free. Official pages don't mention Höheweg Christmas lights; Höhematte winter park dates for 2027 not out.",
    "q": "Höheweg, Interlaken",
    "lat": 46.6877292,
-   "lon": 7.8608534
+   "lon": 7.8608534,
+   "photo": {
+    "file": "photos/interlaken-hoheweg-lights-and-jungfrau-view.jpg",
+    "author": "Hans G. Oberlack",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B6heweg_73_-_37_Interlaken_2023_NE.jpg"
+   }
   },
   {
    "id": "magic-park-ice-rink-interlaken",
@@ -2820,7 +3342,13 @@
    "note": "Harder Kulm shut after 29 Nov; Schynige Platte, Rothorn after 25 Oct; no Lake Brienz winter boats.",
    "q": "Harder Kulm, Interlaken",
    "lat": 46.6996822,
-   "lon": 7.8561411
+   "lon": 7.8561411,
+   "photo": {
+    "file": "photos/harder-kulm-schynige-platte-brienz-rothorn-lake-boats.jpg",
+    "author": "Ank Kumar",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Harderbahn_(Interlaken_to_Harder_Kulm_Train)._(AnkKumar)_05.jpg"
+   }
   },
   {
    "id": "tandem-paragliding-interlaken",
@@ -2839,7 +3367,13 @@
    "book": "https://outdoor.ch/en/outdoor-activities/paragliding-big-blue-winter",
    "q": "Höhematte, Interlaken",
    "lat": 46.6860146,
-   "lon": 7.8573349
+   "lon": 7.8573349,
+   "photo": {
+    "file": "photos/tandem-paragliding-interlaken.jpg",
+    "author": "Bohao Zhao",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B6hematte_Interlaken_-_panoramio.jpg"
+   }
   },
   {
    "id": "helicopter-skydive-interlaken",
@@ -2860,7 +3394,13 @@
    "src": "https://www.skydiveinterlaken.ch/wp-content/uploads/2026/05/Helicopter-Skydive-Interlaken-2026_EN.pdf",
    "q": "Flugplatz Interlaken",
    "lat": 46.6766014,
-   "lon": 7.8790798
+   "lon": 7.8790798,
+   "photo": {
+    "file": "photos/helicopter-skydive-interlaken.jpg",
+    "author": "Michael Walz (Jaberocky at de.wikipedia)",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Interlaken_aer.jpg"
+   }
   },
   {
    "id": "funky-chocolate-club-workshop",
@@ -2903,7 +3443,13 @@
    "note": "Winter season 5 Dec–7 Mar, daily 09:00–17:00. Ice Walk currently closed, opens only if ice allows.",
    "q": "Oeschinensee, Kandersteg",
    "lat": 46.4984951,
-   "lon": 7.7268429
+   "lon": 7.7268429,
+   "photo": {
+    "file": "photos/oeschinensee.jpg",
+    "author": "Günter Seggebäing, Coesfeld",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20190725_Oeschinensee-Panorama,_Kandersteg_(06540-42_stitch).jpg"
+   }
   },
   {
    "id": "blausee-path-of-1000-lights",
@@ -2926,7 +3472,13 @@
    "note": "Open daily 16:00–20:00 from 25 Dec to 3 Jan. Walk price not published; park entry covers it.",
    "q": "Blausee, Kandergrund",
    "lat": 46.5324219,
-   "lon": 7.6648521
+   "lon": 7.6648521,
+   "photo": {
+    "file": "photos/blausee-path-of-1000-lights.jpg",
+    "author": "MartyRus",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Blausee_Lake_Boat_2015.jpg"
+   }
   },
   {
    "id": "schloss-thun",
@@ -2949,7 +3501,13 @@
    "note": "Open daily 13:00–16:00 from 25 Dec to 10 Jan; holiday hours may vary.",
    "q": "Schloss Thun, Thun",
    "lat": 46.7599181,
-   "lon": 7.6297152
+   "lon": 7.6297152,
+   "photo": {
+    "file": "photos/schloss-thun.jpg",
+    "author": "Daniel Reust",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thun_mit_Schloss.jpg"
+   }
   },
   {
    "id": "thun-old-town-and-covered-bridges",
@@ -2968,7 +3526,13 @@
    "note": "Public old town, free; no ticket needed.",
    "q": "Thun",
    "lat": 46.7582827,
-   "lon": 7.628086
+   "lon": 7.628086,
+   "photo": {
+    "file": "photos/thun-old-town-and-covered-bridges.jpg",
+    "author": "No machine-readable author provided. 3ntropy assumed (based on copyright claims).",
+    "licence": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Thun_from_lake.jpg"
+   }
   },
   {
    "id": "st-beatus-caves-lake-thun",
@@ -2991,7 +3555,13 @@
    "note": "Official site: open all year, daily. Winter Fri 10:00–17:00, Sat 10:00–18:30. No holiday exception listed.",
    "q": "Beatushöhlen",
    "lat": 46.6835508,
-   "lon": 7.7821872
+   "lon": 7.7821872,
+   "photo": {
+    "file": "photos/st-beatus-caves-lake-thun.jpg",
+    "author": "Fafner",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beatushoehlen01.jpg"
+   }
   },
   {
    "id": "niederhorn-beatenberg",
@@ -3015,7 +3585,13 @@
    "note": "Winter season 19 Dec–7 Mar; gondola shut until 18 Dec. Sledge hire CHF 18. · Official price now: CHF 65 day ticket Beatenbucht–Niederhorn",
    "q": "Niederhorn, Beatenberg",
    "lat": 46.7106159,
-   "lon": 7.7762802
+   "lon": 7.7762802,
+   "photo": {
+    "file": "photos/niederhorn-beatenberg.jpg",
+    "author": "Caumasee at de.wikipedia",
+    "licence": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Niederhorn_aus_Nordost.jpg"
+   }
   },
   {
    "id": "lake-thun-winter-boat",
@@ -3076,7 +3652,13 @@
    "src": "https://www.sunnbuel.ch/tarife-fahrplan/",
    "q": "Sunnbüel, Kandersteg",
    "lat": 46.4579861,
-   "lon": 7.6501495
+   "lon": 7.6501495,
+   "photo": {
+    "file": "photos/sunnbuel-cable-car-kandersteg.jpg",
+    "author": "Martin Abegglen from Bern, Switzerland",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Seilbahn_Kandersteg-Sunnb%C3%BCel_(1344619257).jpg"
+   }
   },
   {
    "id": "kandersteg-ice-rink",
@@ -3114,7 +3696,13 @@
    "note": "Public old town, free, any day.",
    "q": "Zytglogge, Bern",
    "lat": 46.9479474,
-   "lon": 7.4477951
+   "lon": 7.4477951,
+   "photo": {
+    "file": "photos/old-town-arcades-zytglogge-minster-federal-palace-terrace-bear-park.jpg",
+    "author": "Daniel Schwen",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CH_Bern_Kramgasse.jpg"
+   }
   },
   {
    "id": "sternenmarkt-kleine-schanze",
@@ -3135,7 +3723,13 @@
    "note": "Open 23 and 26 Dec 11:00–22:00; closed 25 Dec. Runs to 27 Dec.",
    "q": "Kleine Schanze, Bern",
    "lat": 46.9456126,
-   "lon": 7.4403833
+   "lon": 7.4403833,
+   "photo": {
+    "file": "photos/sternenmarkt-kleine-schanze.jpg",
+    "author": "Хрюша",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kleine_Schanze_Bern_01_10.jpg"
+   }
   },
   {
    "id": "waisenhausplatz-and-minster-christmas-markets",
@@ -3178,7 +3772,13 @@
    "note": "23 and 26 Dec 10:00–17:00; closed 24 and 25 Dec.",
    "q": "Zentrum Paul Klee, Bern",
    "lat": 46.9490228,
-   "lon": 7.4743876
+   "lon": 7.4743876,
+   "photo": {
+    "file": "photos/zentrum-paul-klee.jpg",
+    "author": "No machine-readable author provided. Baikonur assumed (based on copyright claims).",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zentrum_Paul_Klee_Architektur_1_Bern.jpg"
+   }
   },
   {
    "id": "einstein-museum-and-bern-historical-museum",
@@ -3201,7 +3801,13 @@
    "note": "Closed Christmas Day. Tue–Sun and holidays 10:00–17:00, so 23 and 26 Dec open.",
    "q": "Einstein Museum, Bern",
    "lat": 46.9476741,
-   "lon": 7.449971
+   "lon": 7.449971,
+   "photo": {
+    "file": "photos/einstein-museum-and-bern-historical-museum.jpg",
+    "author": "Krol:k",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bern_Historisches_Museum_DSC04967.jpg"
+   }
   },
   {
    "id": "bern-minster-tower",
@@ -3223,7 +3829,13 @@
    "note": "Winter tower: weekdays last climb 15:30, Sat 16:30. Christmas hours and price not published.",
    "q": "Berner Münster, Bern",
    "lat": 46.9472379,
-   "lon": 7.4515787
+   "lon": 7.4515787,
+   "photo": {
+    "file": "photos/bern-minster-tower.jpg",
+    "author": "H.Helmlechner",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster_Bern_01.jpg"
+   }
   },
   {
    "id": "gurten-funicular",
@@ -3245,7 +3857,13 @@
    "note": "Every 15 min from 07:00; Sundays/holidays last up 20:00. No closure listed for 25–26 Dec. · Official price now: CHF 13 return from 13 Dec 2026",
    "q": "Gurtenbahn, Bern",
    "lat": 46.9195986,
-   "lon": 7.4397763
+   "lon": 7.4397763,
+   "photo": {
+    "file": "photos/gurten-funicular.jpg",
+    "author": "Mike Lehmann",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gurtenbahn.jpg"
+   }
   },
   {
    "id": "bernaqua-thermal-pools-bern-westside",
@@ -3288,7 +3906,13 @@
    "book": "https://www.mfk.ch/en/visit/information/opening-hours-and-admission-fees",
    "q": "Museum für Kommunikation, Bern",
    "lat": 46.9418266,
-   "lon": 7.4502465
+   "lon": 7.4502465,
+   "photo": {
+    "file": "photos/museum-of-communication.jpg",
+    "author": "Krol:k",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_f%C3%BCr_Kommunikation_DSC04993.jpg"
+   }
   },
   {
    "id": "kunstmuseum-bern",
@@ -3310,7 +3934,13 @@
    "src": "https://www.kunstmuseumbern.ch/en/info",
    "q": "Kunstmuseum Bern, Bern",
    "lat": 46.9512091,
-   "lon": 7.4430955
+   "lon": 7.4430955,
+   "photo": {
+    "file": "photos/kunstmuseum-bern.jpg",
+    "author": "Photo: Andreas Praefcke",
+    "licence": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bern_Kunstmuseum_1.jpg"
+   }
   },
   {
    "id": "swiss-alpine-museum",
@@ -3328,7 +3958,13 @@
    "src": "https://www.museums.ch/de/museumsbesuch/museen/museen/alps-alpines-museum-der-schweiz-1929.html",
    "q": "Alpines Museum der Schweiz, Bern",
    "lat": 46.944057,
-   "lon": 7.4481778
+   "lon": 7.4481778,
+   "photo": {
+    "file": "photos/swiss-alpine-museum.jpg",
+    "author": "Uto",
+    "licence": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:ALPS_-_Alpines_Museum_der_Schweiz.jpg"
+   }
   },
   {
    "id": "zytglogge-clock-tower-tour",
@@ -3346,7 +3982,13 @@
    "book": "https://bern.com/en/zytglogge",
    "q": "Zytglogge, Bern",
    "lat": 46.9479474,
-   "lon": 7.4477951
+   "lon": 7.4477951,
+   "photo": {
+    "file": "photos/zytglogge-clock-tower-tour.jpg",
+    "author": "Keete 37",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zytglogge_turm_(Bern).JPG"
+   }
   },
   {
    "id": "gruyeres-castle-and-town",
@@ -3369,7 +4011,13 @@
    "note": "Open every day including Christmas, 10:00–17:00; last entry 45 min before close.",
    "q": "Château de Gruyères, Gruyères",
    "lat": 46.5847976,
-   "lon": 7.0840542
+   "lon": 7.0840542,
+   "photo": {
+    "file": "photos/gruyeres-castle-and-town.jpg",
+    "author": "Giles Laurent",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:12_Chateau_de_Gruy%C3%A8res_Photo_by_Giles_Laurent.jpg"
+   }
   },
   {
    "id": "la-maison-du-gruyere-show-dairy",
@@ -3414,7 +4062,13 @@
    "note": "Closed 25 Dec; 26 Dec open 10:00–17:00. Booking ahead strongly advised, queues possible.",
    "q": "Maison Cailler, Broc",
    "lat": 46.6072547,
-   "lon": 7.109204
+   "lon": 7.109204,
+   "photo": {
+    "file": "photos/maison-cailler-chocolate-factory-broc.jpg",
+    "author": "Fridolin freudenfett",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Broc_Chocolaterie_Maison_Cailler-007.jpg"
+   }
   },
   {
    "id": "glacier-3000-and-peak-walk",
@@ -3436,7 +4090,13 @@
    "note": "Winter season 7 Nov–30 Apr; cable car 09:00–16:30, weather permitting. No Christmas closure listed.",
    "q": "Glacier 3000",
    "lat": 46.337787,
-   "lon": 7.229866
+   "lon": 7.229866,
+   "photo": {
+    "file": "photos/glacier-3000-and-peak-walk.jpg",
+    "author": "János Korom Dr. >17 Million views from Wien, Austria",
+    "licence": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Glacier_3000_410DSC_0086_(48637684277).jpg"
+   }
   },
   {
    "id": "leukerbad-therme-and-gemmi",
@@ -3458,7 +4118,13 @@
    "note": "Therme daily 08:00–20:00. Gemmi winter dates not yet published; lift currently closed. · Official price now: Therme CHF 39 day ticket",
    "q": "Leukerbad Therme, Leukerbad",
    "lat": 46.3779998,
-   "lon": 7.625502
+   "lon": 7.625502,
+   "photo": {
+    "file": "photos/leukerbad-therme-and-gemmi.jpg",
+    "author": "Whgler",
+    "licence": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Therme_Leukerbad_2024a.jpg"
+   }
   },
   {
    "id": "gornergrat-zermatt",
@@ -3480,7 +4146,13 @@
    "note": "From 23 Dec every 24 min from 08:24; no Christmas closure. Sold by Zermatt Tourism, from CHF 102.",
    "q": "Gornergratbahn, Zermatt",
    "lat": 46.0239843,
-   "lon": 7.7485722
+   "lon": 7.7485722,
+   "photo": {
+    "file": "photos/gornergrat-zermatt.jpg",
+    "author": "Vasile Cotovanu",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gornergratbahn_Zermatt.jpg"
+   }
   },
   {
    "id": "basel-old-town-and-the-rhine",
@@ -3499,7 +4171,13 @@
    "note": "Public old town and Rhine promenade, free.",
    "q": "Basler Münster, Basel",
    "lat": 47.5564238,
-   "lon": 7.5922413
+   "lon": 7.5922413,
+   "photo": {
+    "file": "photos/basel-old-town-and-the-rhine.jpg",
+    "author": "Michielverbeek",
+    "licence": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Basel,_de_Basler_M%C3%BCnster_vanaf_de_Mittlere_Br%C3%BCcke_KGS1597_IMG_1453_2022-05-14_20.11.jpg"
+   }
   },
   {
    "id": "friend-pickup-basel-bad",
@@ -3543,7 +4221,13 @@
    "q": "Emmentaler Schaukäserei, Affoltern im Emmental",
    "note": "Hours for 24–26 Dec not checked yet.",
    "lat": 47.0636294,
-   "lon": 7.7314929
+   "lon": 7.7314929,
+   "photo": {
+    "file": "photos/emmental-show-dairy-affoltern.jpg",
+    "author": "Хрюша",
+    "licence": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schaukaeserei_Affoltern_02_09.jpg"
+   }
   },
   {
    "id": "grocery-shop-huttwil",
