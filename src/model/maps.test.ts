@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { Activity, DayInfo, Stop, TripDetails } from './types';
+import type { Activity, DayInfo, Stop, TripDetails, Version } from './types';
 import { actMapsUrl, dayPoints, FARM_Q, parseMapsLink, PLACE_LL, placeUrl, routeLinks, waypoint } from './maps';
 import { fromVersion } from './plan';
 import trip from '../data/trip.json';
@@ -58,6 +58,10 @@ describe('waypoint and actMapsUrl', () => {
     expect(waypoint({ ...own, link: 'https://www.google.com/maps/place/X/@46.1,7.2,15z' })).toBe('46.1,7.2');
     expect(actMapsUrl(own)).toBe('https://maps.app.goo.gl/AbC123');
   });
+  it('keeps the single-place search by name for a built-in activity that has coordinates', () => {
+    expect(actMapsUrl(acts.builtin)).toBe(placeUrl('Löwendenkmal, Luzern'));
+    expect(actMapsUrl(acts.coords)).toBe(placeUrl('Somewhere'));
+  });
   it('falls back to a search link for an own activity with a non-http link', () => {
     const own: Activity = { ...base, own: true, name: 'Fondue', link: 'javascript:alert(1)' };
     const url = actMapsUrl(own);
@@ -78,17 +82,22 @@ describe('dayPoints', () => {
   });
   it('runs from the day start through driven stops to the day end', () => {
     expect(dayPoints(day, [st('a'), st('b'), st('c', true)], lookup, noDetails))
-      .toEqual([PLACE_LL[FARM_Q], 'A, Town', 'Grossmünster, Zürich', PLACE_LL[FARM_Q]]);
+      .toEqual(['47.08314,7.75149', 'A, Town', 'Grossmünster, Zürich', '47.08314,7.75149']);
   });
   it('keeps the first stop even when it is marked as walking', () => {
-    expect(dayPoints(day, [st('a', true)], lookup, noDetails)).toEqual([PLACE_LL[FARM_Q], 'A, Town', PLACE_LL[FARM_Q]]);
+    expect(dayPoints(day, [st('a', true)], lookup, noDetails)).toEqual(['47.08314,7.75149', 'A, Town', '47.08314,7.75149']);
+  });
+  it('keeps the airport as coordinates on day 1 and uses the typed farm address as the end', () => {
+    const d1: DayInfo = { ...day, n: 1, fromQ: 'EuroAirport Basel-Mulhouse-Freiburg', startsAtFarm: false };
+    const d = { ...noDetails, farmAddress: 'Farm road 1, 3463 Häusernmoos' };
+    expect(dayPoints(d1, [st('a')], lookup, d)).toEqual(['47.60324,7.52435', 'A, Town', 'Farm road 1, 3463 Häusernmoos']);
   });
   it('uses the farm address from Trip details once it is set', () => {
     const d = { ...noDetails, farmAddress: 'Farm road 1, 3463 Häusernmoos' };
     expect(dayPoints(day, [st('a')], lookup, d)).toEqual(['Farm road 1, 3463 Häusernmoos', 'A, Town', 'Farm road 1, 3463 Häusernmoos']);
   });
   it('drops a place repeated straight after itself, and unknown places', () => {
-    expect(dayPoints(day, [st('a'), st('a'), st('gone')], lookup, noDetails)).toEqual([PLACE_LL[FARM_Q], 'A, Town', PLACE_LL[FARM_Q]]);
+    expect(dayPoints(day, [st('a'), st('a'), st('gone')], lookup, noDetails)).toEqual(['47.08314,7.75149', 'A, Town', '47.08314,7.75149']);
   });
 });
 
@@ -119,7 +128,7 @@ describe('routeLinks', () => {
 
 describe('trip data routes', () => {
   const LL = /^-?\d+(\.\d+)?,-?\d+(\.\d+)?$/;
-  const t = trip as unknown as { days: DayInfo[]; acts: Record<string, Activity>; versions: import('./types').Version[] };
+  const t = trip as unknown as { days: DayInfo[]; acts: Record<string, Activity>; versions: Version[] };
   it('has coordinates for every day endpoint', () => {
     for (const d of t.days) {
       expect(PLACE_LL[d.fromQ], d.fromQ).toBeTruthy();

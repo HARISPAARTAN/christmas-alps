@@ -39,7 +39,7 @@ export function waypoint(a: Activity): string {
 }
 
 export const actMapsUrl = (a: Activity): string =>
-  a.own && a.link && /^https?:\/\//i.test(a.link) ? a.link : placeUrl(waypoint(a));
+  !a.own ? placeUrl(a.q) : a.link && /^https?:\/\//i.test(a.link) ? a.link : placeUrl(waypoint(a));
 
 export function endpoints(day: DayInfo, details: TripDetails): { from: string; to: string } {
   const farm = details.farmAddress.trim();
