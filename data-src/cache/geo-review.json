@@ -1,0 +1,1333 @@
+{
+ "problems": [],
+ "all": [
+  {
+   "id": "fondation-beyeler-riehen",
+   "name": "Fondation Beyeler, Riehen",
+   "area": "Basel",
+   "q": "Fondation Beyeler, Riehen",
+   "label": "Fondation Beyeler, Baselstrasse, Riehen, Basel-Stadt, 4125, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 6
+  },
+  {
+   "id": "kunstmuseum-basel",
+   "name": "Kunstmuseum Basel",
+   "area": "Basel",
+   "q": "Kunstmuseum Basel, Basel",
+   "label": "Kunstmuseum Basel | Hauptbau, 16, St. Alban-Graben, Vorstädte, Grossbasel, Basel, Basel-Stadt, 4051, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "basel-minster-tower",
+   "name": "Basel Minster tower",
+   "area": "Basel",
+   "q": "Basler Münster, Basel",
+   "label": "Basler Münster, 9, Münsterplatz, Altstadt Grossbasel, Grossbasel, Basel, Basel-Stadt, 4051, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "museum-tinguely",
+   "name": "Museum Tinguely",
+   "area": "Basel",
+   "q": "Museum Tinguely, Basel",
+   "label": "Museum Tinguely, 1, Paul Sacher-Anlage, Wettstein, Kleinbasel, Basel, Basel-Stadt, 4058, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 2
+  },
+  {
+   "id": "zoo-basel",
+   "name": "Zoo Basel",
+   "area": "Basel",
+   "q": "Zoo Basel, Basel",
+   "label": "Zoologischer Garten Basel, Blauensteinerstrasse, Gundeldingen, Grossbasel, Basel, Basel-Stadt, 4002, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 2
+  },
+  {
+   "id": "spielzeug-welten-museum",
+   "name": "Spielzeug Welten Museum",
+   "area": "Basel",
+   "q": "Spielzeug Welten Museum, Basel",
+   "label": "Spielzeug Welten, 1, Steinenvorstadt, Vorstädte, Grossbasel, Basel, Basel-Stadt, 4051, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "basel-christmas-markets-barfusserplatz-and-munsterplatz",
+   "name": "Basel Christmas markets, Barfüsserplatz and Münsterplatz",
+   "area": "Basel",
+   "q": "Barfüsserplatz, Basel",
+   "label": "Barfüsserplatz, Altstadt Grossbasel, Grossbasel, Basel, Basel-Stadt, 4001, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "basel-old-town-and-the-rhine",
+   "name": "Basel old town and the Rhine",
+   "area": "Basel",
+   "q": "Basler Münster, Basel",
+   "label": "Basler Münster, 9, Münsterplatz, Altstadt Grossbasel, Grossbasel, Basel, Basel-Stadt, 4051, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "friend-pickup-basel-bad",
+   "name": "Pick up your friend at Basel Bad",
+   "area": "Basel",
+   "q": "Basel Badischer Bahnhof",
+   "label": "Basel Badischer Bahnhof, Bad. Bahnhof-Passage, Hirzbrunnen, Kleinbasel, Basel, Basel-Stadt, 4058, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 2
+  },
+  {
+   "id": "emmental-show-dairy-affoltern",
+   "name": "Emmental Show Dairy, Affoltern",
+   "area": "Near the farm",
+   "q": "Emmentaler Schaukäserei, Affoltern im Emmental",
+   "label": "Emmentaler Schaukäserei, 6, Schaukäsereistrasse, Ausserhof, Tannli, Affoltern im Emmental, Verwaltungskreis Emmental, Verwaltungsregion Emmental-Oberaargau, Bern/Berne, 3416, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 5
+  },
+  {
+   "id": "grocery-shop-huttwil",
+   "name": "Big grocery shop for the stay",
+   "area": "Near the farm",
+   "q": "Coop Huttwil",
+   "label": "Coop, Bahnhofstrasse, Aeussere Schlüecht, Huttwil, Verwaltungskreis Oberaargau, Verwaltungsregion Emmental-Oberaargau, Bern/Berne, 4950, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 5
+  },
+  {
+   "id": "chapel-bridge-and-the-reuss-riverfront",
+   "name": "Chapel Bridge and the Reuss riverfront",
+   "area": "Lucerne",
+   "q": "Kapellbrücke, Luzern",
+   "label": "Kapellbrücke, Rathausquai, Altstadt, Luzern, 6002, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "old-town-squares-weinmarkt-kornmarkt-hirschenplatz",
+   "name": "Old town squares: Weinmarkt, Kornmarkt, Hirschenplatz",
+   "area": "Lucerne",
+   "q": "Kornmarkt, Luzern",
+   "label": "Kornmarkt, Altstadt, Luzern, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "lion-monument",
+   "name": "Lion Monument",
+   "area": "Lucerne",
+   "q": "Löwendenkmal, Luzern",
+   "label": "Löwendenkmal, Kreuzmattweg, Hochwacht, Altstadt, Luzern, 6004, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "jesuit-church",
+   "name": "Jesuit Church",
+   "area": "Lucerne",
+   "q": "Jesuitenkirche, Luzern",
+   "label": "Jesuitenkirche, Jesuitenplatz, Kleinstadt, Luzern, 6002, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "life-size-nativity-scene-kornmarkt",
+   "name": "Life-size nativity scene, Kornmarkt",
+   "area": "Lucerne",
+   "q": "Kornmarkt, Luzern",
+   "label": "Kornmarkt, Altstadt, Luzern, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "rudolfs-christmas-market-inseli-park",
+   "name": "RUDOLFS Christmas market, Inseli-Park",
+   "area": "Lucerne",
+   "q": "Inseli, Luzern",
+   "label": "Inseli, Tribschen, Luzern, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "eiszauber-ice-rink-europaplatz",
+   "name": "Eiszauber ice rink, Europaplatz",
+   "area": "Lucerne",
+   "q": "Europaplatz, Luzern",
+   "label": "Europaplatz, Altstadt, Luzern, 6002, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "christmas-on-ice-skating-show",
+   "name": "Christmas on Ice skating show",
+   "area": "Lucerne",
+   "q": "Europaplatz, Luzern",
+   "label": "Europaplatz, Altstadt, Luzern, 6002, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "lantern-trail-seebrucke-and-lake-promenade",
+   "name": "Lantern Trail, Seebrücke and lake promenade",
+   "area": "Lucerne",
+   "q": "Seebrücke, Luzern",
+   "label": "Seebrücke, Altstadt, Luzern, 6002, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "1-hour-lake-cruise-burgenstock-catamaran",
+   "name": "1-hour lake cruise (Bürgenstock catamaran)",
+   "area": "Lucerne",
+   "q": "Bahnhofquai, Luzern",
+   "label": "Landungssteg 1 (SGV) Bahnhofquai, 5, Bahnhofplatz, Altstadt, Luzern, 6003, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "short-lake-cruise-to-beckenried-and-back",
+   "name": "Short lake cruise to Beckenried and back",
+   "area": "Lucerne",
+   "q": "Bahnhofquai, Luzern",
+   "label": "Landungssteg 1 (SGV) Bahnhofquai, 5, Bahnhofplatz, Altstadt, Luzern, 6003, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "lucerne-christmas-train",
+   "name": "Lucerne Christmas Train",
+   "area": "Lucerne",
+   "q": "Bahnhofplatz, Luzern",
+   "label": "Bahnhofplatz, Altstadt, Luzern, 6002, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "swiss-museum-of-transport",
+   "name": "Swiss Museum of Transport",
+   "area": "Lucerne",
+   "q": "Verkehrshaus der Schweiz, Luzern",
+   "label": "Verkehrshaus der Schweiz, 5, Lidostrasse, Schlössli, Würzenbach, Luzern, 6006, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 2
+  },
+  {
+   "id": "musegg-wall-towers",
+   "name": "Musegg Wall towers",
+   "area": "Lucerne",
+   "q": "Museggmauer, Luzern",
+   "label": "Museggmauer, Museggrain, Musegg, Altstadt, Luzern, 6004, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "glacier-garden",
+   "name": "Glacier Garden",
+   "area": "Lucerne",
+   "q": "Gletschergarten, Luzern",
+   "label": "Gletschergarten Luzern, 4, Denkmalstrasse, Hochwacht, Altstadt, Luzern, 6006, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "bourbaki-panorama",
+   "name": "Bourbaki Panorama",
+   "area": "Lucerne",
+   "q": "Bourbaki Panorama, Luzern",
+   "label": "Bourbaki Panorama, 10, Löwenplatz, Hochwacht, Altstadt, Luzern, 6004, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "sammlung-rosengart",
+   "name": "Sammlung Rosengart",
+   "area": "Lucerne",
+   "q": "Sammlung Rosengart, Luzern",
+   "label": "Sammlung Rosengart, 10, Pilatusstrasse, Neustadt, Luzern, 6003, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "kunstmuseum-luzern",
+   "name": "Kunstmuseum Luzern",
+   "area": "Lucerne",
+   "q": "Kunstmuseum Luzern, Luzern",
+   "label": "Kunstmuseum Luzern, 1, Europaplatz, Altstadt, Luzern, 6003, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "swiss-chocolate-adventure",
+   "name": "Swiss Chocolate Adventure",
+   "area": "Lucerne",
+   "q": "Verkehrshaus der Schweiz, Luzern",
+   "label": "Verkehrshaus der Schweiz, 5, Lidostrasse, Schlössli, Würzenbach, Luzern, 6006, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 2
+  },
+  {
+   "id": "planetarium-and-filmtheater",
+   "name": "Planetarium and Filmtheater",
+   "area": "Lucerne",
+   "q": "Verkehrshaus der Schweiz, Luzern",
+   "label": "Verkehrshaus der Schweiz, 5, Lidostrasse, Schlössli, Würzenbach, Luzern, 6006, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 2
+  },
+  {
+   "id": "pilatus-by-gondola-and-dragon-ride",
+   "name": "Pilatus by gondola and Dragon Ride",
+   "area": "Lucerne mountains",
+   "q": "Pilatus-Bahnen, Kriens",
+   "label": "Pilatus-Bahnen, Schlossweg, Wichlere, Obernau, Kriens, Luzern, 6010, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 11
+  },
+  {
+   "id": "pilatus-parking-kriens",
+   "name": "Pilatus parking, Kriens",
+   "area": "Lucerne mountains",
+   "q": "Pilatus-Bahnen, Kriens",
+   "label": "Pilatus-Bahnen, Schlossweg, Wichlere, Obernau, Kriens, Luzern, 6010, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 11
+  },
+  {
+   "id": "rigi-by-cog-railway-from-vitznau",
+   "name": "Rigi by cog railway from Vitznau",
+   "area": "Lucerne mountains",
+   "q": "Rigi Bahn Vitznau, Vitznau",
+   "label": "Vitznau Rigi Bahn, Seestrasse, Vitznau, Luzern, 6354, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 7
+  },
+  {
+   "id": "rigi-kaltbad-by-cable-car-from-weggis",
+   "name": "Rigi Kaltbad by cable car from Weggis",
+   "area": "Lucerne mountains",
+   "q": "Luftseilbahn Weggis-Rigi Kaltbad, Weggis",
+   "label": "Luftseilbahn Weggis-Rigi Kaltbad, Zingelistrasse, Weggis, Luzern, 6353, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 8
+  },
+  {
+   "id": "rigi-parking-vitznau-p2",
+   "name": "Rigi parking, Vitznau P2",
+   "area": "Lucerne mountains",
+   "q": "Parkplatz P2, Vitznau",
+   "label": "Rigibahn P2, 11, Bahnhofstrasse, Vitznau, Luzern, 6354, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 7
+  },
+  {
+   "id": "titlis-engelberg",
+   "name": "Titlis, Engelberg",
+   "area": "Lucerne mountains",
+   "q": "Titlis Talstation, Engelberg",
+   "label": "Talstation Titlis-Bahn, Gerschnistrasse, Engelberg, Obwalden, 6390, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 18
+  },
+  {
+   "id": "trubsee-engelberg",
+   "name": "Trübsee, Engelberg",
+   "area": "Lucerne mountains",
+   "q": "Trübsee, Engelberg",
+   "label": "Trübsee, Pfaffenwand (Ritz-Trübsee), Engelberg, Nidwalden, 6390, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 21
+  },
+  {
+   "id": "brunni-engelberg",
+   "name": "Brunni, Engelberg",
+   "area": "Lucerne mountains",
+   "q": "Brunni, Engelberg",
+   "label": "Brunni, Engelberg, Obwalden, 6390, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 15
+  },
+  {
+   "id": "stoos-funicular-and-fronalpstock",
+   "name": "Stoos funicular and Fronalpstock",
+   "area": "Lucerne mountains",
+   "q": "Stoosbahn, Schwyz",
+   "label": "Stoos (Stoosbahn), Stoosplatz, Stoos, Morschach, Schwyz, 6433, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 20
+  },
+  {
+   "id": "pilatus-cog-railway-from-alpnachstad",
+   "name": "Pilatus cog railway from Alpnachstad",
+   "area": "Lucerne mountains",
+   "q": "Alpnachstad, Alpnach",
+   "label": "Alpnachstad, 6, Bahnhofplatz, Alpnachstad, Alpnach, Obwalden, 6053, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 10
+  },
+  {
+   "id": "stanserhorn",
+   "name": "Stanserhorn",
+   "area": "Lucerne mountains",
+   "q": "Stanserhorn-Bahn, Stans",
+   "label": "Stanserhorn Bahn, Rosenweg, Stans, Nidwalden, 6371, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 3
+  },
+  {
+   "id": "rhine-falls-paths-and-viewpoints",
+   "name": "Rhine Falls paths and viewpoints",
+   "area": "Rhine Falls & Zürich",
+   "q": "Rheinfall, Neuhausen am Rheinfall",
+   "label": "Rheinfall, Neuhausen am Rheinfall, Bezirk Schaffhausen, Schaffhausen, 8212, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 34
+  },
+  {
+   "id": "schloss-laufen-path-to-the-platforms",
+   "name": "Schloss Laufen path to the platforms",
+   "area": "Rhine Falls & Zürich",
+   "q": "Schloss Laufen am Rheinfall",
+   "label": "Schloss Laufen am Rheinfall, Rheinfall Rundweg, Nohl, Uhwiesen, Laufen-Uhwiesen, Bezirk Andelfingen, Zürich, 8248, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 34
+  },
+  {
+   "id": "rhine-falls-lit-at-night",
+   "name": "Rhine Falls lit at night",
+   "area": "Rhine Falls & Zürich",
+   "q": "Rheinfall, Neuhausen am Rheinfall",
+   "label": "Rheinfall, Neuhausen am Rheinfall, Bezirk Schaffhausen, Schaffhausen, 8212, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 34
+  },
+  {
+   "id": "rhine-falls-parking-schloss-laufen-side",
+   "name": "Rhine Falls parking, Schloss Laufen side",
+   "area": "Rhine Falls & Zürich",
+   "q": "Schloss Laufen, Uhwiesen",
+   "label": "Schloss Laufen, Untere Aussichtsplattform, Nohl, Uhwiesen, Laufen-Uhwiesen, Bezirk Andelfingen, Zürich, 8248, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 34
+  },
+  {
+   "id": "rhine-falls-boat-trips",
+   "name": "Rhine Falls boat trips",
+   "area": "Rhine Falls & Zürich",
+   "q": "Rheinfall, Neuhausen am Rheinfall",
+   "label": "Rheinfall, Neuhausen am Rheinfall, Bezirk Schaffhausen, Schaffhausen, 8212, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 34
+  },
+  {
+   "id": "munot-fortress-schaffhausen",
+   "name": "Munot fortress, Schaffhausen",
+   "area": "Rhine Falls & Zürich",
+   "q": "Munot, Schaffhausen",
+   "label": "Munot, Munotstieg, Emmersberg, Schaffhausen, Bezirk Schaffhausen, Schaffhausen, 8201, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 37
+  },
+  {
+   "id": "stein-am-rhein",
+   "name": "Stein am Rhein",
+   "area": "Rhine Falls & Zürich",
+   "q": "Stein am Rhein",
+   "label": "Stein am Rhein, Bezirk Stein, Schaffhausen, 8260, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 40
+  },
+  {
+   "id": "lindenhof-viewpoint-zurich",
+   "name": "Lindenhof viewpoint, Zürich",
+   "area": "Rhine Falls & Zürich",
+   "q": "Lindenhof, Zürich",
+   "label": "Lindenhof, Altstadt, Zürich, Bezirk Zürich, Zürich, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "munsterhof-christmas-market-zurich",
+   "name": "Münsterhof Christmas market, Zürich",
+   "area": "Rhine Falls & Zürich",
+   "q": "Münsterhof, Zürich",
+   "label": "Münsterhof, Lindenhof, Altstadt, Zürich, Bezirk Zürich, Zürich, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "grossmunster-karlsturm-tower",
+   "name": "Grossmünster Karlsturm tower",
+   "area": "Rhine Falls & Zürich",
+   "q": "Grossmünster, Zürich",
+   "label": "Grossmünster, Grossmünsterplatz, Rathaus, Altstadt, Zürich, Bezirk Zürich, Zürich, 8001, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "dorfli-christmas-market-niederdorf",
+   "name": "Dörfli Christmas market, Niederdorf",
+   "area": "Rhine Falls & Zürich",
+   "q": "Niederdorf, Zürich",
+   "label": "Niederdorf, Rathaus, Altstadt, Zürich, Bezirk Zürich, Zürich, 8001, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "polybahn-funicular-to-the-eth-terrace",
+   "name": "Polybahn funicular to the ETH terrace",
+   "area": "Rhine Falls & Zürich",
+   "q": "Polybahn, Zürich",
+   "label": "Polybahn, Polyterrasse, Hochschulen, Altstadt, Zürich, Bezirk Zürich, Zürich, 8092, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "bellevue-noel-market-and-advent-wreath-climb",
+   "name": "Bellevue Noël market and Advent wreath climb",
+   "area": "Rhine Falls & Zürich",
+   "q": "Bellevueplatz, Zürich",
+   "label": "Bellevueplatz, Hochschulen, Altstadt, Zürich, Bezirk Zürich, Zürich, 8024, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "singing-christmas-tree-werdmuhleplatz",
+   "name": "Singing Christmas Tree, Werdmühleplatz",
+   "area": "Rhine Falls & Zürich",
+   "q": "Werdmühleplatz, Zürich",
+   "label": "Werdmühleplatz, Lindenhof, Altstadt, Zürich, Bezirk Zürich, Zürich, 8001, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "polarzauber-winter-village-main-station",
+   "name": "Polarzauber winter village, main station",
+   "area": "Rhine Falls & Zürich",
+   "q": "Hauptbahnhof Zürich",
+   "label": "Zürich Hauptbahnhof, Passage Löwenstrasse, City, Altstadt, Zürich, Bezirk Zürich, Zürich, 8021, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "parking-urania-zurich",
+   "name": "Parking Urania, Zürich",
+   "area": "Rhine Falls & Zürich",
+   "q": "Parkhaus Urania, Zürich",
+   "label": "Parkhaus Urania, 3, Uraniastrasse, Lindenhof, Altstadt, Zürich, Bezirk Zürich, Zürich, 8001, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "lichterschwimmen-zurich",
+   "name": "Lichterschwimmen, Zürich",
+   "area": "Rhine Falls & Zürich",
+   "q": "Rathausbrücke, Zürich",
+   "label": "Rathausbrücke, Rathaus, Altstadt, Zürich, Bezirk Zürich, Zürich, 8001, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "lindt-home-of-chocolate-kilchberg",
+   "name": "Lindt Home of Chocolate, Kilchberg",
+   "area": "Rhine Falls & Zürich",
+   "q": "Lindt Home of Chocolate, Kilchberg",
+   "label": "Lindt Home of Chocolate, 1, Schokoladenplatz, Kilchberg (ZH), Bezirk Horgen, Zürich, 8802, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 6
+  },
+  {
+   "id": "swiss-national-museum-zurich",
+   "name": "Swiss National Museum, Zürich",
+   "area": "Rhine Falls & Zürich",
+   "q": "Landesmuseum Zürich",
+   "label": "Landesmuseum, 2, Museumstrasse, City, Altstadt, Zürich, Bezirk Zürich, Zürich, 8021, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "fifa-museum-zurich",
+   "name": "FIFA Museum, Zürich",
+   "area": "Rhine Falls & Zürich",
+   "q": "FIFA Museum, Zürich",
+   "label": "FIFA Museum, 27, Seestrasse, Enge, Kreis 2, Zürich, Bezirk Zürich, Zürich, 8002, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 2
+  },
+  {
+   "id": "kunsthaus-zurich",
+   "name": "Kunsthaus Zürich",
+   "area": "Rhine Falls & Zürich",
+   "q": "Kunsthaus Zürich",
+   "label": "Kunsthaus, 1, Heimplatz, Hochschulen, Altstadt, Zürich, Bezirk Zürich, Zürich, 8001, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "uetliberg",
+   "name": "Uetliberg",
+   "area": "Rhine Falls & Zürich",
+   "q": "Uetliberg, Zürich",
+   "label": "Uetliberg, Friesenberg, Kreis 3, Zürich, Bezirk Zürich, Zürich, 8063, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 5
+  },
+  {
+   "id": "zoo-zurich-and-masoala-rainforest",
+   "name": "Zoo Zürich and Masoala rainforest",
+   "area": "Rhine Falls & Zürich",
+   "q": "Zoo Zürich",
+   "label": "Zoo Zürich, Lindenzelgweg, Fluntern, Kreis 7, Zürich, Bezirk Zürich, Zürich, 8044, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 3
+  },
+  {
+   "id": "aiguille-du-midi-3-842-m",
+   "name": "Aiguille du Midi, 3,842 m",
+   "area": "Chamonix: your pass",
+   "q": "Aiguille du Midi, Chamonix",
+   "label": "Aiguille du Midi, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 6
+  },
+  {
+   "id": "step-into-the-void",
+   "name": "Step into the Void",
+   "area": "Chamonix: your pass",
+   "q": "Aiguille du Midi, Chamonix",
+   "label": "Aiguille du Midi, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 6
+  },
+  {
+   "id": "montenvers-train-mer-de-glace-and-ice-cave",
+   "name": "Montenvers train, Mer de Glace and ice cave",
+   "area": "Chamonix: your pass",
+   "q": "Montenvers, Chamonix",
+   "label": "Montenvers, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 2
+  },
+  {
+   "id": "le-brevent-2-525-m",
+   "name": "Le Brévent, 2,525 m",
+   "area": "Chamonix: your pass",
+   "q": "Le Brévent, Chamonix",
+   "label": "Le Brévent, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 4
+  },
+  {
+   "id": "la-flegere",
+   "name": "La Flégère",
+   "area": "Chamonix: your pass",
+   "q": "La Flégère, Chamonix",
+   "label": "La Flégère, Grand Balcon Sud, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 3
+  },
+  {
+   "id": "les-houches-prarion-and-bellevue",
+   "name": "Les Houches: Prarion and Bellevue",
+   "area": "Chamonix: your pass",
+   "q": "Prarion, Les Houches",
+   "label": "Prarion, Chemin du Gublin, Les Chavants, Les Crêts, Les Houches, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74310, France",
+   "km": 10
+  },
+  {
+   "id": "skyway-monte-bianco-courmayeur",
+   "name": "Skyway Monte Bianco, Courmayeur",
+   "area": "Chamonix: your pass",
+   "q": "Skyway Monte Bianco, Courmayeur",
+   "label": "checked by hand",
+   "km": 11
+  },
+  {
+   "id": "balme-le-tour-and-charamillon",
+   "name": "Balme, Le Tour and Charamillon",
+   "area": "Chamonix: your pass",
+   "q": "Balme, Le Tour, Chamonix",
+   "label": "Caisse des forfaits CMB Domaine de Balme, Chemin du Quieset, Le Tour, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 9
+  },
+  {
+   "id": "grands-montets-argentiere",
+   "name": "Grands Montets, Argentière",
+   "area": "Chamonix: your pass",
+   "q": "Grands Montets, Argentière",
+   "label": "Grands Montets, Petit Marmotton, Argentière, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 6
+  },
+  {
+   "id": "christmas-village-place-du-mont-blanc",
+   "name": "Christmas village, Place du Mont-Blanc",
+   "area": "Chamonix town",
+   "q": "Place du Mont-Blanc, Chamonix",
+   "label": "Place du Mont Blanc, Les Plans, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 0
+  },
+  {
+   "id": "christmas-eve-parade-with-pere-noel",
+   "name": "Christmas Eve parade with Père Noël",
+   "area": "Chamonix town",
+   "q": "Place du Mont-Blanc, Chamonix",
+   "label": "Place du Mont Blanc, Les Plans, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 0
+  },
+  {
+   "id": "outdoor-ice-rink",
+   "name": "Outdoor ice rink",
+   "area": "Chamonix town",
+   "q": "Place du Mont-Blanc, Chamonix",
+   "label": "Place du Mont Blanc, Les Plans, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 0
+  },
+  {
+   "id": "main-street-saint-michel-church-and-the-arve",
+   "name": "Main street, Saint-Michel church and the Arve",
+   "area": "Chamonix town",
+   "q": "Église Saint-Michel, Chamonix",
+   "label": "Église Saint-Michel, Place de l'Église, Les Plans, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 0
+  },
+  {
+   "id": "les-planards-alpine-coaster",
+   "name": "Les Planards alpine coaster",
+   "area": "Chamonix town",
+   "q": "Les Planards, Chamonix",
+   "label": "Les Planards, Le Buet, Vallorcine, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74660, France",
+   "km": 10
+  },
+  {
+   "id": "richard-bozon-indoor-rink",
+   "name": "Richard Bozon indoor rink",
+   "area": "Chamonix town",
+   "q": "Patinoire Chamonix",
+   "label": "Route de la Patinoire, Les Plans, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 0
+  },
+  {
+   "id": "dog-sledding-huskydalen",
+   "name": "Dog sledding, Huskydalen",
+   "area": "Chamonix town",
+   "q": "Huskydalen, Chamonix",
+   "label": "checked by hand",
+   "km": 1
+  },
+  {
+   "id": "dog-sledding-evolution-2-les-houches",
+   "name": "Dog sledding, Evolution 2, Les Houches",
+   "area": "Chamonix town",
+   "q": "Evolution 2, Les Houches",
+   "label": "checked by hand",
+   "km": 7
+  },
+  {
+   "id": "guided-snowshoe-half-day",
+   "name": "Guided snowshoe half-day",
+   "area": "Chamonix town",
+   "q": "Compagnie des Guides, Chamonix",
+   "label": "Maison de la Montagne - Compagnie des guides de Chamonix, 190, Place de l'Église, Les Plans, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 0
+  },
+  {
+   "id": "tandem-paragliding-from-planpraz",
+   "name": "Tandem paragliding from Planpraz",
+   "area": "Chamonix town",
+   "q": "Planpraz, Chamonix",
+   "label": "Planpraz, Randonnée à Planpraz depuis Chamonix, Les Moëttieux, Les Plans, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 1
+  },
+  {
+   "id": "helicopter-flight-around-mont-blanc",
+   "name": "Helicopter flight around Mont Blanc",
+   "area": "Chamonix town",
+   "q": "Héliport de Chamonix",
+   "label": "Croix De Lognan Heliport, Petit Marmotton, Argentière, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 7
+  },
+  {
+   "id": "tramway-du-mont-blanc-saint-gervais",
+   "name": "Tramway du Mont-Blanc, Saint-Gervais",
+   "area": "Chamonix town",
+   "q": "Tramway du Mont-Blanc, Le Fayet, Saint-Gervais",
+   "label": "Tramway du Mont-Blanc (Siding), Rue du Mont Lachat, Le Fayet d'en Haut, Saint-Gervais-les-Bains, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74170, France",
+   "km": 13
+  },
+  {
+   "id": "luge-4-saisons-megeve",
+   "name": "Luge 4 Saisons, Megève",
+   "area": "Chamonix town",
+   "q": "Luge 4 Saisons, Megève",
+   "label": "checked by hand",
+   "km": 21
+  },
+  {
+   "id": "qc-terme-chamonix-spa",
+   "name": "QC Terme Chamonix spa",
+   "area": "Chamonix town",
+   "q": "QC Terme Chamonix",
+   "label": "QC Terme Chamonix, 480, Promenade du Fori, Les Plans, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 1
+  },
+  {
+   "id": "annecy-old-town-and-noel-des-alpes",
+   "name": "Annecy old town and Noël des Alpes",
+   "area": "Chamonix town",
+   "q": "Vieille ville, Annecy",
+   "label": "checked by hand",
+   "km": 58
+  },
+  {
+   "id": "musee-du-mont-blanc",
+   "name": "Musée du Mont-Blanc",
+   "area": "Chamonix town",
+   "q": "Musée du Mont-Blanc, Chamonix",
+   "label": "Musée de l'Hôtel du Montenvers, Chemin du Montenvers, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 4
+  },
+  {
+   "id": "ski-or-snowboard-taster-lesson",
+   "name": "Ski or snowboard taster lesson",
+   "area": "Chamonix town",
+   "q": "Ecole de ski, Chamonix",
+   "label": "École Nationale de Ski et d'Alpinisme (ENSA), 35, Route du Bouchet, Les Plans, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 0
+  },
+  {
+   "id": "ski-or-snowboard-rental",
+   "name": "Ski or snowboard rental",
+   "area": "Chamonix town",
+   "q": "Rue du Docteur Paccard, Chamonix",
+   "label": "Rue du Docteur Paccard, Les Plans, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 0
+  },
+  {
+   "id": "ice-climbing-for-the-first-time",
+   "name": "Ice climbing for the first time",
+   "area": "Chamonix town",
+   "q": "Compagnie des Guides, Chamonix",
+   "label": "Maison de la Montagne - Compagnie des guides de Chamonix, 190, Place de l'Église, Les Plans, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 0
+  },
+  {
+   "id": "snow-tubing-les-chosalets",
+   "name": "Snow tubing, Les Chosalets",
+   "area": "Chamonix town",
+   "q": "Les Chosalets, Chamonix",
+   "label": "Les Chosalets, Argentière, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France",
+   "km": 7
+  },
+  {
+   "id": "chateau-de-chillon",
+   "name": "Château de Chillon",
+   "area": "Lake Geneva",
+   "q": "Château de Chillon, Veytaux",
+   "label": "Château de Chillon, Quai Alfred Chatelanat, Veytaux, District de la Riviera-Pays-d'Enhaut, Vaud, 1820, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "montreux-christmas-market-last-day",
+   "name": "Montreux Christmas market (last day)",
+   "area": "Lake Geneva",
+   "q": "Place du Marché, Montreux",
+   "label": "Place du Marché, Pallens, Chernex, Montreux, District de la Riviera-Pays-d'Enhaut, Vaud, 1822, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "montreux-lakeside-promenade",
+   "name": "Montreux lakeside promenade",
+   "area": "Lake Geneva",
+   "q": "Quai de la Rouvenaz, Montreux",
+   "label": "Quai de la Rouvenaz, Vernex, Pallens, Chernex, Montreux, District de la Riviera-Pays-d'Enhaut, Vaud, 1822, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "rochers-de-naye-and-santa-s-house",
+   "name": "Rochers de Naye and Santa’s House",
+   "area": "Lake Geneva",
+   "q": "Rochers de Naye, Montreux",
+   "label": "Rochers de Naye, Sentier de Chamossalaz, Les Avants, Montreux, District de la Riviera-Pays-d'Enhaut, Vaud, 1833, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 5
+  },
+  {
+   "id": "bains-de-lavey-thermal-baths",
+   "name": "Bains de Lavey thermal baths",
+   "area": "Lake Geneva",
+   "q": "Bains de Lavey, Lavey-les-Bains",
+   "label": "checked by hand",
+   "km": 25
+  },
+  {
+   "id": "geneva-jet-d-eau",
+   "name": "Geneva Jet d’Eau",
+   "area": "Lake Geneva",
+   "q": "Jet d'Eau, Genève",
+   "label": "checked by hand",
+   "km": 63
+  },
+  {
+   "id": "winter-hiking-and-sledging-pass-1-day",
+   "name": "Winter Hiking & Sledging Pass, 1 day",
+   "area": "Grindelwald",
+   "q": "Bahnhof Grindelwald",
+   "label": "Grindelwald, Dorfstrasse, Swiss Alp Resort, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 2
+  },
+  {
+   "id": "grindelwald-first-and-the-cliff-walk",
+   "name": "Grindelwald First and the Cliff Walk",
+   "area": "Grindelwald",
+   "q": "Grindelwald First, Grindelwald",
+   "label": "Grindelwald-First, Grindelwaldstrasse, Burglauenen, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 2
+  },
+  {
+   "id": "sledge-run-first-to-bort-5-3-km",
+   "name": "Sledge run First to Bort, 5.3 km",
+   "area": "Grindelwald",
+   "q": "Grindelwald First",
+   "label": "Grindelwald-First, Grindelwaldstrasse, Burglauenen, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 2
+  },
+  {
+   "id": "bachalpsee-winter-trail",
+   "name": "Bachalpsee winter trail",
+   "area": "Grindelwald",
+   "q": "Bachalpsee, Grindelwald",
+   "label": "Bachalpsee, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 5
+  },
+  {
+   "id": "mannlichen-and-the-royal-walk",
+   "name": "Männlichen and the Royal Walk",
+   "area": "Grindelwald",
+   "q": "Männlichen, Grindelwald",
+   "label": "Männlichen, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 6
+  },
+  {
+   "id": "walk-mannlichen-to-kleine-scheidegg",
+   "name": "Walk Männlichen to Kleine Scheidegg",
+   "area": "Grindelwald",
+   "q": "Männlichen, Grindelwald",
+   "label": "Männlichen, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 6
+  },
+  {
+   "id": "first-flyer-zip-line-or-first-glider",
+   "name": "First Flyer zip line or First Glider",
+   "area": "Grindelwald",
+   "q": "First Flyer, Grindelwald",
+   "label": "First Flieger, 53, Uf Luegen, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 5
+  },
+  {
+   "id": "big-pintenfritz-sledge-run-from-the-faulhorn",
+   "name": "Big Pintenfritz sledge run from the Faulhorn",
+   "area": "Grindelwald",
+   "q": "Faulhorn",
+   "label": "Faulhorn, Iseltwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3807, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 6
+  },
+  {
+   "id": "jungfraujoch-top-of-europe",
+   "name": "Jungfraujoch, Top of Europe",
+   "area": "Grindelwald",
+   "q": "Jungfraujoch",
+   "label": "Jungfraujoch, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3801, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 9
+  },
+  {
+   "id": "eiger-run-by-night",
+   "name": "Eiger Run by Night",
+   "area": "Grindelwald",
+   "q": "Eiger Express, Grindelwald",
+   "label": "Eiger Express, Eigertrail, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 3
+  },
+  {
+   "id": "grindelwald-terminal-parking",
+   "name": "Grindelwald Terminal parking",
+   "area": "Grindelwald",
+   "q": "Grindelwald Terminal parking, Grindelwald",
+   "label": "Grindelwald Terminal, Grundstrasse, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "grindelwald-village-walk",
+   "name": "Grindelwald village walk",
+   "area": "Grindelwald",
+   "q": "Grindelwald",
+   "label": "Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 2
+  },
+  {
+   "id": "grindelwald-sports-centre",
+   "name": "Grindelwald Sports Centre",
+   "area": "Grindelwald",
+   "q": "Sportzentrum Grindelwald, Grindelwald",
+   "label": "Sportzentrum, 110, Dorfstrasse, Swiss Alp Resort, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 2
+  },
+  {
+   "id": "bodmi-arena-sledging",
+   "name": "Bodmi Arena sledging",
+   "area": "Grindelwald",
+   "q": "Bodmi, Grindelwald",
+   "label": "Bodmi, Schlaufe Busstop Bodmi, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 2
+  },
+  {
+   "id": "helicopter-flight-from-mannlichen",
+   "name": "Helicopter flight from Männlichen",
+   "area": "Grindelwald",
+   "q": "Männlichen, Grindelwald",
+   "label": "Männlichen, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 6
+  },
+  {
+   "id": "grindelwald-glacier-canyon",
+   "name": "Grindelwald Glacier Canyon",
+   "area": "Grindelwald",
+   "q": "Gletscherschlucht, Grindelwald",
+   "label": "Gletscherschlucht, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 3
+  },
+  {
+   "id": "schilthorn-and-piz-gloria-2-970-m",
+   "name": "Schilthorn and Piz Gloria, 2,970 m",
+   "area": "Lauterbrunnen & Mürren",
+   "q": "Schilthorn",
+   "label": "Schilthorn, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 5
+  },
+  {
+   "id": "birg-thrill-walk",
+   "name": "Birg Thrill Walk",
+   "area": "Lauterbrunnen & Mürren",
+   "q": "Thrill Walk Birg, Mürren",
+   "label": "SOS Notfalldienst Mürren-Schilthorn, Thrill Walk, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3825, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 3
+  },
+  {
+   "id": "murren-village",
+   "name": "Mürren village",
+   "area": "Lauterbrunnen & Mürren",
+   "q": "Mürren",
+   "label": "Mürren, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3825, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "cable-car-stechelberg-murren",
+   "name": "Cable car Stechelberg–Mürren",
+   "area": "Lauterbrunnen & Mürren",
+   "q": "Schilthornbahn Stechelberg, Lauterbrunnen",
+   "label": "Schilthornbahn, 222, Lengwald, Stechelberg, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3824, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "allmendhubel-funicular-murren",
+   "name": "Allmendhubel funicular, Mürren",
+   "area": "Lauterbrunnen & Mürren",
+   "q": "Allmendhubelbahn, Mürren",
+   "label": "Allmendhubelbahn, (Höhenweg), Am Eggli, Mirrenberg, Mürren, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3825, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "wengen-by-train",
+   "name": "Wengen by train",
+   "area": "Lauterbrunnen & Mürren",
+   "q": "Wengen railway station, Wengen",
+   "label": "Wengen, 1275, Trogihaltenweg, Auf der Burg, Wengen, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3823, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 5
+  },
+  {
+   "id": "lauterbrunnen-grutschalp-murren",
+   "name": "Lauterbrunnen–Grütschalp–Mürren",
+   "area": "Lauterbrunnen & Mürren",
+   "q": "Grütschalp",
+   "label": "Grütschalp, 898a, Grütsch, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3825, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 4
+  },
+  {
+   "id": "staubbach-falls-and-lauterbrunnen",
+   "name": "Staubbach Falls and Lauterbrunnen",
+   "area": "Lauterbrunnen & Mürren",
+   "q": "Staubbachfall, Lauterbrunnen",
+   "label": "Staubbachfall, Wengen, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3822, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 3
+  },
+  {
+   "id": "murren-sports-centre-pool-and-ice-rink",
+   "name": "Mürren sports centre pool and ice rink",
+   "area": "Lauterbrunnen & Mürren",
+   "q": "Sportzentrum Mürren, Mürren",
+   "label": "Sportzentrum Mürren, 1074b, Höhenmatte, Lengwald, Mürren, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3825, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "stechelberg-parking",
+   "name": "Stechelberg parking",
+   "area": "Lauterbrunnen & Mürren",
+   "q": "Parking Stechelberg, Lauterbrunnen",
+   "label": "Auto-Parkplatz Stechelberg, 222, Lengwald, Stechelberg, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3824, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "trummelbach-falls",
+   "name": "Trümmelbach Falls",
+   "area": "Lauterbrunnen & Mürren",
+   "q": "Trümmelbachfälle, Lauterbrunnen",
+   "label": "Trümmelbachfälle, 222, Gydisdorf, Trümmelbach, Mürren, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3824, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "wengen-ice-rink",
+   "name": "Wengen ice rink",
+   "area": "Lauterbrunnen & Mürren",
+   "q": "Wengen",
+   "label": "Wengen, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3823, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 5
+  },
+  {
+   "id": "fox-run-sledge-run-wengernalp-to-wengen",
+   "name": "Fox Run sledge run, Wengernalp to Wengen",
+   "area": "Lauterbrunnen & Mürren",
+   "q": "Wengernalp",
+   "label": "Wengernalp, Mendelssohnweg, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3824, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 3
+  },
+  {
+   "id": "iseltwald-jetty",
+   "name": "Iseltwald jetty",
+   "area": "Interlaken & Lake Brienz",
+   "q": "Iseltwald",
+   "label": "Iseltwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3807, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 8
+  },
+  {
+   "id": "interlaken-hoheweg-lights-and-jungfrau-view",
+   "name": "Interlaken Höheweg lights and Jungfrau view",
+   "area": "Interlaken & Lake Brienz",
+   "q": "Höheweg, Interlaken",
+   "label": "Höheweg, Interlaken, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3800, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "magic-park-ice-rink-interlaken",
+   "name": "Magic Park ice rink, Interlaken",
+   "area": "Interlaken & Lake Brienz",
+   "q": "Höheweg, Interlaken",
+   "label": "Höheweg, Interlaken, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3800, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "jetboat-on-lake-brienz",
+   "name": "Jetboat on Lake Brienz",
+   "area": "Interlaken & Lake Brienz",
+   "q": "Interlaken Ost",
+   "label": "Interlaken Ost, 5, Untere Bönigstrasse, Interlaken, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3800, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "harder-kulm-schynige-platte-brienz-rothorn-lake-boats",
+   "name": "Harder Kulm, Schynige Platte, Brienz Rothorn, lake boats",
+   "area": "Interlaken & Lake Brienz",
+   "q": "Harder Kulm, Interlaken",
+   "label": "Harder Kulm, Interlaken, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3800, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "tandem-paragliding-interlaken",
+   "name": "Tandem paragliding, Interlaken",
+   "area": "Interlaken & Lake Brienz",
+   "q": "Höhematte, Interlaken",
+   "label": "Höhematte, Interlaken, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3800, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "helicopter-skydive-interlaken",
+   "name": "Helicopter skydive, Interlaken",
+   "area": "Interlaken & Lake Brienz",
+   "q": "Flugplatz Interlaken",
+   "label": "Flugplatz Interlaken, Aenderbergstrasse, Matten bei Interlaken, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3800, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 2
+  },
+  {
+   "id": "funky-chocolate-club-workshop",
+   "name": "Funky Chocolate Club workshop",
+   "area": "Interlaken & Lake Brienz",
+   "q": "Funky Chocolate Club, Interlaken",
+   "label": "Funky Chocolate Club, 10, Postgasse, Interlaken, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3800, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "oeschinensee",
+   "name": "Oeschinensee",
+   "area": "Thun & Kandersteg",
+   "q": "Oeschinensee, Kandersteg",
+   "label": "Oeschinensee, Kandersteg, Verwaltungskreis Frutigen-Niedersimmental, Verwaltungsregion Oberland, Bern/Berne, 3718, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 13
+  },
+  {
+   "id": "blausee-path-of-1000-lights",
+   "name": "Blausee Path of 1000 Lights",
+   "area": "Thun & Kandersteg",
+   "q": "Blausee, Kandergrund",
+   "label": "Blausee, Blausee-Mitholz, Kandergrund, Verwaltungskreis Frutigen-Niedersimmental, Verwaltungsregion Oberland, Bern/Berne, 3717, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 8
+  },
+  {
+   "id": "schloss-thun",
+   "name": "Schloss Thun",
+   "area": "Thun & Kandersteg",
+   "q": "Schloss Thun, Thun",
+   "label": "Schloss Thun, Schlossberg, Thun, Verwaltungskreis Thun, Verwaltungsregion Oberland, Bern/Berne, 3601, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 17
+  },
+  {
+   "id": "thun-old-town-and-covered-bridges",
+   "name": "Thun old town and covered bridges",
+   "area": "Thun & Kandersteg",
+   "q": "Thun",
+   "label": "Thun, Verwaltungskreis Thun, Verwaltungsregion Oberland, Bern/Berne, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 17
+  },
+  {
+   "id": "st-beatus-caves-lake-thun",
+   "name": "St. Beatus Caves, Lake Thun",
+   "area": "Thun & Kandersteg",
+   "q": "Beatushöhlen",
+   "label": "Beatushöhlen, Staatsstrasse, Schwendi, Sundlauenen, Beatenberg, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3803, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 12
+  },
+  {
+   "id": "niederhorn-beatenberg",
+   "name": "Niederhorn, Beatenberg",
+   "area": "Thun & Kandersteg",
+   "q": "Niederhorn, Beatenberg",
+   "label": "Niederhorn, Beatenberg, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3803, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 14
+  },
+  {
+   "id": "lake-thun-winter-boat",
+   "name": "Lake Thun winter boat",
+   "area": "Thun & Kandersteg",
+   "q": "Schiffstation Thun",
+   "label": "Schiffstation, 9, Othmar-Schoeck-Weg, Thun, Verwaltungskreis Thun, Verwaltungsregion Oberland, Bern/Berne, 3601, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 17
+  },
+  {
+   "id": "lotschberg-car-train-kandersteg",
+   "name": "Lötschberg car train, Kandersteg",
+   "area": "Thun & Kandersteg",
+   "q": "Autoverlad Lötschberg, Kandersteg",
+   "label": "Autoverlad Lötschberg - Kandersteg, Umfahrungsstrasse, Filfalle, Hinder de Büele, Kandersteg, Verwaltungskreis Frutigen-Niedersimmental, Verwaltungsregion Oberland, Bern/Berne, 3718, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 13
+  },
+  {
+   "id": "sunnbuel-cable-car-kandersteg",
+   "name": "Sunnbüel cable car, Kandersteg",
+   "area": "Thun & Kandersteg",
+   "q": "Sunnbüel, Kandersteg",
+   "label": "Sunnbüel, Waldhaus, Kandersteg, Verwaltungskreis Frutigen-Niedersimmental, Verwaltungsregion Oberland, Bern/Berne, 3718, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 17
+  },
+  {
+   "id": "kandersteg-ice-rink",
+   "name": "Kandersteg ice rink",
+   "area": "Thun & Kandersteg",
+   "q": "Kandersteg",
+   "label": "Kandersteg, Verwaltungskreis Frutigen-Niedersimmental, Verwaltungsregion Oberland, Bern/Berne, 3718, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 12
+  },
+  {
+   "id": "old-town-arcades-zytglogge-minster-federal-palace-terrace-bear-park",
+   "name": "Old town arcades, Zytglogge, Minster, Federal Palace terrace, bear park",
+   "area": "Bern",
+   "q": "Zytglogge, Bern",
+   "label": "Zytglogge, 3, Bim Zytglogge, Altstadt, Grünes Quartier, Stadtteil I, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3011, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "sternenmarkt-kleine-schanze",
+   "name": "Sternenmarkt, Kleine Schanze",
+   "area": "Bern",
+   "q": "Kleine Schanze, Bern",
+   "label": "Kleine Schanze, Rotes Quartier, Stadtteil I, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "waisenhausplatz-and-minster-christmas-markets",
+   "name": "Waisenhausplatz and Minster Christmas markets",
+   "area": "Bern",
+   "q": "Waisenhausplatz, Bern",
+   "label": "Waisenhausplatz, Rotes Quartier, Stadtteil I, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3000, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "zentrum-paul-klee",
+   "name": "Zentrum Paul Klee",
+   "area": "Bern",
+   "q": "Zentrum Paul Klee, Bern",
+   "label": "Zentrum Paul Klee, 3, Monument im Fruchtland, Schosshalde, Schloss Wittigkofen, Stadtteil IV, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3006, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 2
+  },
+  {
+   "id": "einstein-museum-and-bern-historical-museum",
+   "name": "Einstein Museum and Bern Historical Museum",
+   "area": "Bern",
+   "q": "Einstein Museum, Bern",
+   "label": "Einsteinhaus, 49, Kramgasse, Altstadt, Grünes Quartier, Stadtteil I, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3011, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "bern-minster-tower",
+   "name": "Bern Minster tower",
+   "area": "Bern",
+   "q": "Berner Münster, Bern",
+   "label": "Münster, 1, Münsterplatz, Altstadt, Grünes Quartier, Stadtteil I, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3000, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "gurten-funicular",
+   "name": "Gurten funicular",
+   "area": "Bern",
+   "q": "Gurtenbahn, Bern",
+   "label": "Gurtenbahn, Grünenbodenweg, Wabern, Köniz, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3095, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 3
+  },
+  {
+   "id": "bernaqua-thermal-pools-bern-westside",
+   "name": "Bernaqua thermal pools, Bern Westside",
+   "area": "Bern",
+   "q": "Bernaqua, Bern",
+   "label": "Bernaqua, A1, Niederbottigen, Bethlehem, Riedern, Stadtteil VI, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3019, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 6
+  },
+  {
+   "id": "museum-of-communication",
+   "name": "Museum of Communication",
+   "area": "Bern",
+   "q": "Museum für Kommunikation, Bern",
+   "label": "Museum für Kommunikation, 16, Helvetiastrasse, Dalmazi, Kirchenfeld, Stadtteil IV, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3005, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "kunstmuseum-bern",
+   "name": "Kunstmuseum Bern",
+   "area": "Bern",
+   "q": "Kunstmuseum Bern, Bern",
+   "label": "Kunstmuseum Bern, 12, Hodlerstrasse, Rotes Quartier, Stadtteil I, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3011, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 1
+  },
+  {
+   "id": "swiss-alpine-museum",
+   "name": "Swiss Alpine Museum",
+   "area": "Bern",
+   "q": "Alpines Museum der Schweiz, Bern",
+   "label": "Alpines Museum der Schweiz, 4, Helvetiaplatz, Dalmazi, Kirchenfeld, Stadtteil IV, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3005, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "zytglogge-clock-tower-tour",
+   "name": "Zytglogge clock tower tour",
+   "area": "Bern",
+   "q": "Zytglogge, Bern",
+   "label": "Zytglogge, 3, Bim Zytglogge, Altstadt, Grünes Quartier, Stadtteil I, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3011, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 0
+  },
+  {
+   "id": "murten-old-town",
+   "name": "Murten old town",
+   "area": "Further out",
+   "q": "Murten",
+   "label": "Murten, Seebezirk / District du Lac, Fribourg/Freiburg, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 39
+  },
+  {
+   "id": "gruyeres-castle-and-town",
+   "name": "Gruyères castle and town",
+   "area": "Further out",
+   "q": "Château de Gruyères, Gruyères",
+   "label": "Château de Gruyères, Rue du Château, Le Bourgo, Epagny, Gruyères, District de la Gruyère, Fribourg/Freiburg, 1663, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 2
+  },
+  {
+   "id": "la-maison-du-gruyere-show-dairy",
+   "name": "La Maison du Gruyère show dairy",
+   "area": "Further out",
+   "q": "La Maison du Gruyère, Pringy",
+   "label": "La Maison du Gruyère, 3, Place de la Gare, Le Bourgo, Pringy, Gruyères, District de la Gruyère, Fribourg/Freiburg, 1663, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 3
+  },
+  {
+   "id": "maison-cailler-chocolate-factory-broc",
+   "name": "Maison Cailler chocolate factory, Broc",
+   "area": "Further out",
+   "q": "Maison Cailler, Broc",
+   "label": "Maison Cailler, 7, Rue Jules-Bellet, Broc, District de la Gruyère, Fribourg/Freiburg, 1636, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 3
+  },
+  {
+   "id": "glacier-3000-and-peak-walk",
+   "name": "Glacier 3000 and Peak Walk",
+   "area": "Further out",
+   "q": "Glacier 3000",
+   "label": "Glacier 3000, Gsteig, Verwaltungskreis Obersimmental-Saanen, Verwaltungsregion Oberland, Bern/Berne, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 29
+  },
+  {
+   "id": "leukerbad-therme-and-gemmi",
+   "name": "Leukerbad Therme and Gemmi",
+   "area": "Further out",
+   "q": "Leukerbad Therme, Leukerbad",
+   "label": "Leukerbad Therme, 32, Thermenstrasse, Leukerbad, Leuk, Oberwallis, Valais/Wallis, 3954, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 45
+  },
+  {
+   "id": "gornergrat-zermatt",
+   "name": "Gornergrat, Zermatt",
+   "area": "Further out",
+   "q": "Gornergratbahn, Zermatt",
+   "label": "Bahnhof Zermatt Gornergratbahn, Bahnhofstrasse, Zermatt, Visp, Oberwallis, Valais/Wallis, 3920, Schweiz / Suisse / Svizzera / Svizra",
+   "km": 79
+  }
+ ]
+}

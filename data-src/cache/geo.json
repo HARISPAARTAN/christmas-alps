@@ -1,0 +1,737 @@
+{
+ "Fondation Beyeler, Riehen": {
+  "lat": 47.5880473,
+  "lon": 7.6509933,
+  "label": "Fondation Beyeler, Baselstrasse, Riehen, Basel-Stadt, 4125, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Kunstmuseum Basel, Basel": {
+  "lat": 47.5539294,
+  "lon": 7.5944513,
+  "label": "Kunstmuseum Basel | Hauptbau, 16, St. Alban-Graben, Vorstädte, Grossbasel, Basel, Basel-Stadt, 4051, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Basler Münster, Basel": {
+  "lat": 47.5564238,
+  "lon": 7.5922413,
+  "label": "Basler Münster, 9, Münsterplatz, Altstadt Grossbasel, Grossbasel, Basel, Basel-Stadt, 4051, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Museum Tinguely, Basel": {
+  "lat": 47.5592236,
+  "lon": 7.6123033,
+  "label": "Museum Tinguely, 1, Paul Sacher-Anlage, Wettstein, Kleinbasel, Basel, Basel-Stadt, 4058, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Zoo Basel, Basel": {
+  "lat": 47.5468958,
+  "lon": 7.5779233,
+  "label": "Zoologischer Garten Basel, Blauensteinerstrasse, Gundeldingen, Grossbasel, Basel, Basel-Stadt, 4002, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Spielzeug Welten Museum, Basel": {
+  "lat": 47.5539932,
+  "lon": 7.5890926,
+  "label": "Spielzeug Welten, 1, Steinenvorstadt, Vorstädte, Grossbasel, Basel, Basel-Stadt, 4051, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Kapellbrücke, Luzern": {
+  "lat": 47.0518334,
+  "lon": 8.307713,
+  "label": "Kapellbrücke, Rathausquai, Altstadt, Luzern, 6002, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Kornmarkt, Luzern": {
+  "lat": 47.0521148,
+  "lon": 8.305876,
+  "label": "Kornmarkt, Altstadt, Luzern, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Löwendenkmal, Luzern": {
+  "lat": 47.0584443,
+  "lon": 8.310868,
+  "label": "Löwendenkmal, Kreuzmattweg, Hochwacht, Altstadt, Luzern, 6004, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Jesuitenkirche, Luzern": {
+  "lat": 47.0504383,
+  "lon": 8.3051486,
+  "label": "Jesuitenkirche, Jesuitenplatz, Kleinstadt, Luzern, 6002, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Inseli, Luzern": {
+  "lat": 47.0495985,
+  "lon": 8.3143273,
+  "label": "Inseli, Tribschen, Luzern, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Seebrücke, Luzern": {
+  "lat": 47.0528038,
+  "lon": 8.3088621,
+  "label": "Seebrücke, Altstadt, Luzern, 6002, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Verkehrshaus der Schweiz, Luzern": {
+  "lat": 47.0527531,
+  "lon": 8.3366363,
+  "label": "Verkehrshaus der Schweiz, 5, Lidostrasse, Schlössli, Würzenbach, Luzern, 6006, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Museggmauer, Luzern": {
+  "lat": 47.0551355,
+  "lon": 8.3071926,
+  "label": "Museggmauer, Museggrain, Musegg, Altstadt, Luzern, 6004, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Gletschergarten, Luzern": {
+  "lat": 47.0589209,
+  "lon": 8.3104124,
+  "label": "Gletschergarten Luzern, 4, Denkmalstrasse, Hochwacht, Altstadt, Luzern, 6006, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Bourbaki Panorama, Luzern": {
+  "lat": 47.0569576,
+  "lon": 8.3112262,
+  "label": "Bourbaki Panorama, 10, Löwenplatz, Hochwacht, Altstadt, Luzern, 6004, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Sammlung Rosengart, Luzern": {
+  "lat": 47.0496846,
+  "lon": 8.3073171,
+  "label": "Sammlung Rosengart, 10, Pilatusstrasse, Neustadt, Luzern, 6003, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Kunstmuseum Luzern, Luzern": {
+  "lat": 47.0504373,
+  "lon": 8.3116665,
+  "label": "Kunstmuseum Luzern, 1, Europaplatz, Altstadt, Luzern, 6003, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Rigi Bahn Vitznau, Vitznau": {
+  "lat": 47.0097675,
+  "lon": 8.4832379,
+  "label": "Vitznau Rigi Bahn, Seestrasse, Vitznau, Luzern, 6354, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Luftseilbahn Weggis-Rigi Kaltbad, Weggis": {
+  "lat": 47.0387216,
+  "lon": 8.4528637,
+  "label": "Luftseilbahn Weggis-Rigi Kaltbad, Zingelistrasse, Weggis, Luzern, 6353, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Parkplatz P2, Vitznau": {
+  "lat": 47.009208,
+  "lon": 8.4832772,
+  "label": "Rigibahn P2, 11, Bahnhofstrasse, Vitznau, Luzern, 6354, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Titlis Talstation, Engelberg": {
+  "lat": 46.8162014,
+  "lon": 8.3958613,
+  "label": "Talstation Titlis-Bahn, Gerschnistrasse, Engelberg, Obwalden, 6390, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Trübsee, Engelberg": {
+  "lat": 46.7936429,
+  "lon": 8.3989959,
+  "label": "Trübsee, Pfaffenwand (Ritz-Trübsee), Engelberg, Nidwalden, 6390, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Stoosbahn, Schwyz": {
+  "lat": 46.9782216,
+  "lon": 8.6677865,
+  "label": "Stoos (Stoosbahn), Stoosplatz, Stoos, Morschach, Schwyz, 6433, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Stanserhorn-Bahn, Stans": {
+  "lat": 46.9586136,
+  "lon": 8.3633985,
+  "label": "Stanserhorn Bahn, Rosenweg, Stans, Nidwalden, 6371, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Rheinfall, Neuhausen am Rheinfall": {
+  "lat": 47.6783615,
+  "lon": 8.6148706,
+  "label": "Rheinfall, Neuhausen am Rheinfall, Bezirk Schaffhausen, Schaffhausen, 8212, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Schloss Laufen am Rheinfall": {
+  "lat": 47.6764894,
+  "lon": 8.6140358,
+  "label": "Schloss Laufen am Rheinfall, Rheinfall Rundweg, Nohl, Uhwiesen, Laufen-Uhwiesen, Bezirk Andelfingen, Zürich, 8248, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Munot, Schaffhausen": {
+  "lat": 47.6968942,
+  "lon": 8.6398926,
+  "label": "Munot, Munotstieg, Emmersberg, Schaffhausen, Bezirk Schaffhausen, Schaffhausen, 8201, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Lindenhof, Zürich": {
+  "lat": 47.3729161,
+  "lon": 8.5401756,
+  "label": "Lindenhof, Altstadt, Zürich, Bezirk Zürich, Zürich, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Münsterhof, Zürich": {
+  "lat": 47.3701212,
+  "lon": 8.5408844,
+  "label": "Münsterhof, Lindenhof, Altstadt, Zürich, Bezirk Zürich, Zürich, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Grossmünster, Zürich": {
+  "lat": 47.3701214,
+  "lon": 8.5439115,
+  "label": "Grossmünster, Grossmünsterplatz, Rathaus, Altstadt, Zürich, Bezirk Zürich, Zürich, 8001, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Niederdorf, Zürich": {
+  "lat": 47.3732977,
+  "lon": 8.5438091,
+  "label": "Niederdorf, Rathaus, Altstadt, Zürich, Bezirk Zürich, Zürich, 8001, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Polybahn, Zürich": {
+  "lat": 47.3767482,
+  "lon": 8.5460479,
+  "label": "Polybahn, Polyterrasse, Hochschulen, Altstadt, Zürich, Bezirk Zürich, Zürich, 8092, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Bellevueplatz, Zürich": {
+  "lat": 47.3669084,
+  "lon": 8.5452016,
+  "label": "Bellevueplatz, Hochschulen, Altstadt, Zürich, Bezirk Zürich, Zürich, 8024, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Werdmühleplatz, Zürich": {
+  "lat": 47.3748206,
+  "lon": 8.53974,
+  "label": "Werdmühleplatz, Lindenhof, Altstadt, Zürich, Bezirk Zürich, Zürich, 8001, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Hauptbahnhof Zürich": {
+  "lat": 47.3781008,
+  "lon": 8.5393635,
+  "label": "Zürich Hauptbahnhof, Passage Löwenstrasse, City, Altstadt, Zürich, Bezirk Zürich, Zürich, 8021, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Parkhaus Urania, Zürich": {
+  "lat": 47.3740506,
+  "lon": 8.5410752,
+  "label": "Parkhaus Urania, 3, Uraniastrasse, Lindenhof, Altstadt, Zürich, Bezirk Zürich, Zürich, 8001, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Rathausbrücke, Zürich": {
+  "lat": 47.3717005,
+  "lon": 8.5422725,
+  "label": "Rathausbrücke, Rathaus, Altstadt, Zürich, Bezirk Zürich, Zürich, 8001, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Lindt Home of Chocolate, Kilchberg": {
+  "lat": 47.3184665,
+  "lon": 8.5509004,
+  "label": "Lindt Home of Chocolate, 1, Schokoladenplatz, Kilchberg (ZH), Bezirk Horgen, Zürich, 8802, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "FIFA Museum, Zürich": {
+  "lat": 47.3635785,
+  "lon": 8.5315195,
+  "label": "FIFA Museum, 27, Seestrasse, Enge, Kreis 2, Zürich, Bezirk Zürich, Zürich, 8002, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Kunsthaus Zürich": {
+  "lat": 47.3702241,
+  "lon": 8.5479797,
+  "label": "Kunsthaus, 1, Heimplatz, Hochschulen, Altstadt, Zürich, Bezirk Zürich, Zürich, 8001, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Uetliberg, Zürich": {
+  "lat": 47.3518692,
+  "lon": 8.4874187,
+  "label": "Uetliberg, Friesenberg, Kreis 3, Zürich, Bezirk Zürich, Zürich, 8063, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Zoo Zürich": {
+  "lat": 47.3869141,
+  "lon": 8.5775992,
+  "label": "Zoo Zürich, Lindenzelgweg, Fluntern, Kreis 7, Zürich, Bezirk Zürich, Zürich, 8044, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Barfüsserplatz, Basel": {
+  "lat": 47.5545636,
+  "lon": 7.5888633,
+  "label": "Barfüsserplatz, Altstadt Grossbasel, Grossbasel, Basel, Basel-Stadt, 4001, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Aiguille du Midi, Chamonix": {
+  "lat": 45.8786426,
+  "lon": 6.8873514,
+  "label": "Aiguille du Midi, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France"
+ },
+ "Balme, Le Tour, Chamonix": {
+  "lat": 46.0038351,
+  "lon": 6.9471083,
+  "label": "Caisse des forfaits CMB Domaine de Balme, Chemin du Quieset, Le Tour, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France"
+ },
+ "Grands Montets, Argentière": {
+  "lat": 45.9686915,
+  "lon": 6.9436408,
+  "label": "Grands Montets, Petit Marmotton, Argentière, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France"
+ },
+ "Place du Mont-Blanc, Chamonix": {
+  "lat": 45.9250657,
+  "lon": 6.8719882,
+  "label": "Place du Mont Blanc, Les Plans, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France"
+ },
+ "Église Saint-Michel, Chamonix": {
+  "lat": 45.9239181,
+  "lon": 6.8680267,
+  "label": "Église Saint-Michel, Place de l'Église, Les Plans, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France"
+ },
+ "Les Planards, Chamonix": {
+  "lat": 46.0072663,
+  "lon": 6.9251496,
+  "label": "Les Planards, Le Buet, Vallorcine, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74660, France"
+ },
+ "Compagnie des Guides, Chamonix": {
+  "lat": 45.9241538,
+  "lon": 6.8684619,
+  "label": "Maison de la Montagne - Compagnie des guides de Chamonix, 190, Place de l'Église, Les Plans, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France"
+ },
+ "Planpraz, Chamonix": {
+  "lat": 45.9299485,
+  "lon": 6.8578946,
+  "label": "Planpraz, Randonnée à Planpraz depuis Chamonix, Les Moëttieux, Les Plans, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France"
+ },
+ "Héliport de Chamonix": {
+  "lat": 45.9677384,
+  "lon": 6.9402335,
+  "label": "Croix De Lognan Heliport, Petit Marmotton, Argentière, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France"
+ },
+ "Tramway du Mont-Blanc, Le Fayet, Saint-Gervais": {
+  "lat": 45.8976414,
+  "lon": 6.7113269,
+  "label": "Tramway du Mont-Blanc (Siding), Rue du Mont Lachat, Le Fayet d'en Haut, Saint-Gervais-les-Bains, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74170, France"
+ },
+ "QC Terme Chamonix": {
+  "lat": 45.9293963,
+  "lon": 6.8749651,
+  "label": "QC Terme Chamonix, 480, Promenade du Fori, Les Plans, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France"
+ },
+ "Vieille ville, Annecy": {
+  "lat": 45.8983252,
+  "lon": 6.1245546,
+  "label": "Marché de la vieille ville, Rue Sainte-Claire, Les Balmettes, Annecy, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74000, France"
+ },
+ "Musée du Mont-Blanc, Chamonix": {
+  "lat": 45.9334406,
+  "lon": 6.917165,
+  "label": "Musée de l'Hôtel du Montenvers, Chemin du Montenvers, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France"
+ },
+ "Ecole de ski, Chamonix": {
+  "lat": 45.925558,
+  "lon": 6.8730891,
+  "label": "École Nationale de Ski et d'Alpinisme (ENSA), 35, Route du Bouchet, Les Plans, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France"
+ },
+ "Les Chosalets, Chamonix": {
+  "lat": 45.9758056,
+  "lon": 6.9230555,
+  "label": "Les Chosalets, Argentière, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France"
+ },
+ "Château de Chillon, Veytaux": {
+  "lat": 46.4142394,
+  "lon": 6.9276018,
+  "label": "Château de Chillon, Quai Alfred Chatelanat, Veytaux, District de la Riviera-Pays-d'Enhaut, Vaud, 1820, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Rochers de Naye, Montreux": {
+  "lat": 46.4318411,
+  "lon": 6.9788166,
+  "label": "Rochers de Naye, Sentier de Chamossalaz, Les Avants, Montreux, District de la Riviera-Pays-d'Enhaut, Vaud, 1833, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Bains de Lavey, Lavey-les-Bains": {
+  "lat": 46.1990438,
+  "lon": 7.0244916,
+  "label": "Géothermie Lavey-les-Bains, Lavey-les-Bains, Lavey-Morcles, District d'Aigle, Vaud, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Jet d'Eau, Genève": {
+  "lat": 46.2073807,
+  "lon": 6.1558891,
+  "label": "Jet d'eau, Jetée du Jet-d'eau, Rive, Genève, 1207, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Grindelwald First, Grindelwald": {
+  "lat": 46.635832,
+  "lon": 7.9888793,
+  "label": "Grindelwald-First, Grindelwaldstrasse, Burglauenen, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Bachalpsee, Grindelwald": {
+  "lat": 46.6695806,
+  "lon": 8.0209533,
+  "label": "Bachalpsee, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Männlichen, Grindelwald": {
+  "lat": 46.6181397,
+  "lon": 7.9380395,
+  "label": "Männlichen, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "First Flyer, Grindelwald": {
+  "lat": 46.6588174,
+  "lon": 8.0598462,
+  "label": "First Flieger, 53, Uf Luegen, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Grindelwald Terminal parking, Grindelwald": {
+  "lat": 46.6239726,
+  "lon": 8.0208773,
+  "label": "Grindelwald Terminal, Grundstrasse, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Sportzentrum Grindelwald, Grindelwald": {
+  "lat": 46.6230013,
+  "lon": 8.0355223,
+  "label": "Sportzentrum, 110, Dorfstrasse, Swiss Alp Resort, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Gletscherschlucht, Grindelwald": {
+  "lat": 46.6110047,
+  "lon": 8.0502865,
+  "label": "Gletscherschlucht, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Thrill Walk Birg, Mürren": {
+  "lat": 46.5617572,
+  "lon": 7.8577611,
+  "label": "SOS Notfalldienst Mürren-Schilthorn, Thrill Walk, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3825, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Schilthornbahn Stechelberg, Lauterbrunnen": {
+  "lat": 46.5554542,
+  "lon": 7.9014096,
+  "label": "Schilthornbahn, 222, Lengwald, Stechelberg, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3824, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Wengen railway station, Wengen": {
+  "lat": 46.6050081,
+  "lon": 7.920865,
+  "label": "Wengen, 1275, Trogihaltenweg, Auf der Burg, Wengen, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3823, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Staubbachfall, Lauterbrunnen": {
+  "lat": 46.589776,
+  "lon": 7.905429,
+  "label": "Staubbachfall, Wengen, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3822, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Sportzentrum Mürren, Mürren": {
+  "lat": 46.562483,
+  "lon": 7.8953243,
+  "label": "Sportzentrum Mürren, 1074b, Höhenmatte, Lengwald, Mürren, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3825, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Parking Stechelberg, Lauterbrunnen": {
+  "lat": 46.5562837,
+  "lon": 7.9015368,
+  "label": "Auto-Parkplatz Stechelberg, 222, Lengwald, Stechelberg, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3824, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Trümmelbachfälle, Lauterbrunnen": {
+  "lat": 46.5700065,
+  "lon": 7.9132073,
+  "label": "Trümmelbachfälle, 222, Gydisdorf, Trümmelbach, Mürren, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3824, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Höheweg, Interlaken": {
+  "lat": 46.6877292,
+  "lon": 7.8608534,
+  "label": "Höheweg, Interlaken, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3800, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Harder Kulm, Interlaken": {
+  "lat": 46.6996822,
+  "lon": 7.8561411,
+  "label": "Harder Kulm, Interlaken, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3800, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Funky Chocolate Club, Interlaken": {
+  "lat": 46.6860023,
+  "lon": 7.8548648,
+  "label": "Funky Chocolate Club, 10, Postgasse, Interlaken, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3800, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Oeschinensee, Kandersteg": {
+  "lat": 46.4984951,
+  "lon": 7.7268429,
+  "label": "Oeschinensee, Kandersteg, Verwaltungskreis Frutigen-Niedersimmental, Verwaltungsregion Oberland, Bern/Berne, 3718, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Blausee, Kandergrund": {
+  "lat": 46.5324219,
+  "lon": 7.6648521,
+  "label": "Blausee, Blausee-Mitholz, Kandergrund, Verwaltungskreis Frutigen-Niedersimmental, Verwaltungsregion Oberland, Bern/Berne, 3717, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Schloss Thun, Thun": {
+  "lat": 46.7599181,
+  "lon": 7.6297152,
+  "label": "Schloss Thun, Schlossberg, Thun, Verwaltungskreis Thun, Verwaltungsregion Oberland, Bern/Berne, 3601, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Niederhorn, Beatenberg": {
+  "lat": 46.7106159,
+  "lon": 7.7762802,
+  "label": "Niederhorn, Beatenberg, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3803, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Autoverlad Lötschberg, Kandersteg": {
+  "lat": 46.4939226,
+  "lon": 7.6701354,
+  "label": "Autoverlad Lötschberg - Kandersteg, Umfahrungsstrasse, Filfalle, Hinder de Büele, Kandersteg, Verwaltungskreis Frutigen-Niedersimmental, Verwaltungsregion Oberland, Bern/Berne, 3718, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Waisenhausplatz, Bern": {
+  "lat": 46.9494372,
+  "lon": 7.4444073,
+  "label": "Waisenhausplatz, Rotes Quartier, Stadtteil I, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3000, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Zentrum Paul Klee, Bern": {
+  "lat": 46.9490228,
+  "lon": 7.4743876,
+  "label": "Zentrum Paul Klee, 3, Monument im Fruchtland, Schosshalde, Schloss Wittigkofen, Stadtteil IV, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3006, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Einstein Museum, Bern": {
+  "lat": 46.9476741,
+  "lon": 7.449971,
+  "label": "Einsteinhaus, 49, Kramgasse, Altstadt, Grünes Quartier, Stadtteil I, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3011, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Berner Münster, Bern": {
+  "lat": 46.9472379,
+  "lon": 7.4515787,
+  "label": "Münster, 1, Münsterplatz, Altstadt, Grünes Quartier, Stadtteil I, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3000, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Gurtenbahn, Bern": {
+  "lat": 46.9195986,
+  "lon": 7.4397763,
+  "label": "Gurtenbahn, Grünenbodenweg, Wabern, Köniz, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3095, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Bernaqua, Bern": {
+  "lat": 46.9453906,
+  "lon": 7.373017,
+  "label": "Bernaqua, A1, Niederbottigen, Bethlehem, Riedern, Stadtteil VI, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3019, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Museum für Kommunikation, Bern": {
+  "lat": 46.9418266,
+  "lon": 7.4502465,
+  "label": "Museum für Kommunikation, 16, Helvetiastrasse, Dalmazi, Kirchenfeld, Stadtteil IV, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3005, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Kunstmuseum Bern, Bern": {
+  "lat": 46.9512091,
+  "lon": 7.4430955,
+  "label": "Kunstmuseum Bern, 12, Hodlerstrasse, Rotes Quartier, Stadtteil I, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3011, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Zytglogge, Bern": {
+  "lat": 46.9479474,
+  "lon": 7.4477951,
+  "label": "Zytglogge, 3, Bim Zytglogge, Altstadt, Grünes Quartier, Stadtteil I, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3011, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Château de Gruyères, Gruyères": {
+  "lat": 46.5847976,
+  "lon": 7.0840542,
+  "label": "Château de Gruyères, Rue du Château, Le Bourgo, Epagny, Gruyères, District de la Gruyère, Fribourg/Freiburg, 1663, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "La Maison du Gruyère, Pringy": {
+  "lat": 46.5822622,
+  "lon": 7.0728496,
+  "label": "La Maison du Gruyère, 3, Place de la Gare, Le Bourgo, Pringy, Gruyères, District de la Gruyère, Fribourg/Freiburg, 1663, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Maison Cailler, Broc": {
+  "lat": 46.6072547,
+  "lon": 7.109204,
+  "label": "Maison Cailler, 7, Rue Jules-Bellet, Broc, District de la Gruyère, Fribourg/Freiburg, 1636, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Leukerbad Therme, Leukerbad": {
+  "lat": 46.3779998,
+  "lon": 7.625502,
+  "label": "Leukerbad Therme, 32, Thermenstrasse, Leukerbad, Leuk, Oberwallis, Valais/Wallis, 3954, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Gornergratbahn, Zermatt": {
+  "lat": 46.0239843,
+  "lon": 7.7485722,
+  "label": "Bahnhof Zermatt Gornergratbahn, Bahnhofstrasse, Zermatt, Visp, Oberwallis, Valais/Wallis, 3920, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Basel Badischer Bahnhof": {
+  "lat": 47.5674616,
+  "lon": 7.6073096,
+  "label": "Basel Badischer Bahnhof, Bad. Bahnhof-Passage, Hirzbrunnen, Kleinbasel, Basel, Basel-Stadt, 4058, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Emmentaler Schaukäserei, Affoltern im Emmental": {
+  "lat": 47.0636294,
+  "lon": 7.7314929,
+  "label": "Emmentaler Schaukäserei, 6, Schaukäsereistrasse, Ausserhof, Tannli, Affoltern im Emmental, Verwaltungskreis Emmental, Verwaltungsregion Emmental-Oberaargau, Bern/Berne, 3416, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Coop Huttwil": {
+  "lat": 47.1141335,
+  "lon": 7.8423024,
+  "label": "Coop, Bahnhofstrasse, Aeussere Schlüecht, Huttwil, Verwaltungskreis Oberaargau, Verwaltungsregion Emmental-Oberaargau, Bern/Berne, 4950, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "EuroAirport Basel-Mulhouse-Freiburg": {
+  "lat": 47.6032369,
+  "lon": 7.5243481,
+  "label": "EuroAirport Bâle-Mulhouse-Fribourg, Rue de Mulhouse, Michelfelden, Langenhaeuser, Saint-Louis, Mulhouse, Haut-Rhin, Grand Est, France métropolitaine, 68300, France"
+ },
+ "Waltrigen, 3463 Häusernmoos im Emmental, Switzerland": {
+  "lat": 47.0831384,
+  "lon": 7.7514865,
+  "label": "Waltrigen, Dürrenroth, Verwaltungskreis Emmental, Verwaltungsregion Emmental-Oberaargau, Bern/Berne, 3465, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Europaplatz, Luzern": {
+  "lat": 47.0507123,
+  "lon": 8.3127768,
+  "label": "Europaplatz, Altstadt, Luzern, 6002, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Bahnhofquai, Luzern": {
+  "lat": 47.0513377,
+  "lon": 8.3101182,
+  "label": "Landungssteg 1 (SGV) Bahnhofquai, 5, Bahnhofplatz, Altstadt, Luzern, 6003, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Bahnhofplatz, Luzern": {
+  "lat": 47.0505003,
+  "lon": 8.3093045,
+  "label": "Bahnhofplatz, Altstadt, Luzern, 6002, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Pilatus-Bahnen, Kriens": {
+  "lat": 47.0305509,
+  "lon": 8.2773219,
+  "label": "Pilatus-Bahnen, Schlossweg, Wichlere, Obernau, Kriens, Luzern, 6010, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Brunni, Engelberg": {
+  "lat": 46.841887,
+  "lon": 8.4109862,
+  "label": "Brunni, Engelberg, Obwalden, 6390, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Alpnachstad, Alpnach": {
+  "lat": 46.9550597,
+  "lon": 8.277767,
+  "label": "Alpnachstad, 6, Bahnhofplatz, Alpnachstad, Alpnach, Obwalden, 6053, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Schloss Laufen, Uhwiesen": {
+  "lat": 47.6767991,
+  "lon": 8.6148474,
+  "label": "Schloss Laufen, Untere Aussichtsplattform, Nohl, Uhwiesen, Laufen-Uhwiesen, Bezirk Andelfingen, Zürich, 8248, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Stein am Rhein": {
+  "lat": 47.6597323,
+  "lon": 8.8596823,
+  "label": "Stein am Rhein, Bezirk Stein, Schaffhausen, 8260, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Landesmuseum Zürich": {
+  "lat": 47.3792397,
+  "lon": 8.5407019,
+  "label": "Landesmuseum, 2, Museumstrasse, City, Altstadt, Zürich, Bezirk Zürich, Zürich, 8021, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Murten": {
+  "lat": 46.9288643,
+  "lon": 7.1163909,
+  "label": "Murten, Seebezirk / District du Lac, Fribourg/Freiburg, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Montenvers, Chamonix": {
+  "lat": 45.9321814,
+  "lon": 6.9167218,
+  "label": "Montenvers, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France"
+ },
+ "Le Brévent, Chamonix": {
+  "lat": 45.9339121,
+  "lon": 6.8378343,
+  "label": "Le Brévent, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France"
+ },
+ "La Flégère, Chamonix": {
+  "lat": 45.9599953,
+  "lon": 6.8872948,
+  "label": "La Flégère, Grand Balcon Sud, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France"
+ },
+ "Prarion, Les Houches": {
+  "lat": 45.8904154,
+  "lon": 6.7673747,
+  "label": "Prarion, Chemin du Gublin, Les Chavants, Les Crêts, Les Houches, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74310, France"
+ },
+ "Patinoire Chamonix": {
+  "lat": 45.9264171,
+  "lon": 6.8733023,
+  "label": "Route de la Patinoire, Les Plans, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France"
+ },
+ "Rue du Docteur Paccard, Chamonix": {
+  "lat": 45.9235535,
+  "lon": 6.8697476,
+  "label": "Rue du Docteur Paccard, Les Plans, Chamonix-Mont-Blanc, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74400, France"
+ },
+ "Place du Marché, Montreux": {
+  "lat": 46.4318202,
+  "lon": 6.9101125,
+  "label": "Place du Marché, Pallens, Chernex, Montreux, District de la Riviera-Pays-d'Enhaut, Vaud, 1822, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Quai de la Rouvenaz, Montreux": {
+  "lat": 46.4326407,
+  "lon": 6.9093936,
+  "label": "Quai de la Rouvenaz, Vernex, Pallens, Chernex, Montreux, District de la Riviera-Pays-d'Enhaut, Vaud, 1822, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Bahnhof Grindelwald": {
+  "lat": 46.6245321,
+  "lon": 8.0325427,
+  "label": "Grindelwald, Dorfstrasse, Swiss Alp Resort, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Grindelwald First": {
+  "lat": 46.635832,
+  "lon": 7.9888793,
+  "label": "Grindelwald-First, Grindelwaldstrasse, Burglauenen, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Faulhorn": {
+  "lat": 46.6749329,
+  "lon": 7.9993238,
+  "label": "Faulhorn, Iseltwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3807, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Jungfraujoch": {
+  "lat": 46.5475788,
+  "lon": 7.9789741,
+  "label": "Jungfraujoch, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3801, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Eiger Express, Grindelwald": {
+  "lat": 46.5999022,
+  "lon": 7.9975406,
+  "label": "Eiger Express, Eigertrail, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Grindelwald": {
+  "lat": 46.6242733,
+  "lon": 8.0367462,
+  "label": "Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Bodmi, Grindelwald": {
+  "lat": 46.6291035,
+  "lon": 8.0414239,
+  "label": "Bodmi, Schlaufe Busstop Bodmi, Grindelwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3818, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Schilthorn": {
+  "lat": 46.5572822,
+  "lon": 7.8351745,
+  "label": "Schilthorn, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Mürren": {
+  "lat": 46.5591404,
+  "lon": 7.8928785,
+  "label": "Mürren, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3825, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Allmendhubelbahn, Mürren": {
+  "lat": 46.5622246,
+  "lon": 7.8909444,
+  "label": "Allmendhubelbahn, (Höhenweg), Am Eggli, Mirrenberg, Mürren, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3825, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Grütschalp": {
+  "lat": 46.5965617,
+  "lon": 7.890707,
+  "label": "Grütschalp, 898a, Grütsch, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3825, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Wengen": {
+  "lat": 46.6054411,
+  "lon": 7.9217237,
+  "label": "Wengen, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3823, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Wengernalp": {
+  "lat": 46.5756768,
+  "lon": 7.939032,
+  "label": "Wengernalp, Mendelssohnweg, Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3824, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Iseltwald": {
+  "lat": 46.7104598,
+  "lon": 7.9634571,
+  "label": "Iseltwald, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3807, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Interlaken Ost": {
+  "lat": 46.6904478,
+  "lon": 7.8689965,
+  "label": "Interlaken Ost, 5, Untere Bönigstrasse, Interlaken, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3800, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Höhematte, Interlaken": {
+  "lat": 46.6860146,
+  "lon": 7.8573349,
+  "label": "Höhematte, Interlaken, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3800, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Flugplatz Interlaken": {
+  "lat": 46.6766014,
+  "lon": 7.8790798,
+  "label": "Flugplatz Interlaken, Aenderbergstrasse, Matten bei Interlaken, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3800, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Thun": {
+  "lat": 46.7582827,
+  "lon": 7.628086,
+  "label": "Thun, Verwaltungskreis Thun, Verwaltungsregion Oberland, Bern/Berne, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Beatushöhlen": {
+  "lat": 46.6835508,
+  "lon": 7.7821872,
+  "label": "Beatushöhlen, Staatsstrasse, Schwendi, Sundlauenen, Beatenberg, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3803, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Schiffstation Thun": {
+  "lat": 46.7546195,
+  "lon": 7.6307752,
+  "label": "Schiffstation, 9, Othmar-Schoeck-Weg, Thun, Verwaltungskreis Thun, Verwaltungsregion Oberland, Bern/Berne, 3601, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Sunnbüel, Kandersteg": {
+  "lat": 46.4579861,
+  "lon": 7.6501495,
+  "label": "Sunnbüel, Waldhaus, Kandersteg, Verwaltungskreis Frutigen-Niedersimmental, Verwaltungsregion Oberland, Bern/Berne, 3718, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Kandersteg": {
+  "lat": 46.4975866,
+  "lon": 7.6756638,
+  "label": "Kandersteg, Verwaltungskreis Frutigen-Niedersimmental, Verwaltungsregion Oberland, Bern/Berne, 3718, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Kleine Schanze, Bern": {
+  "lat": 46.9456126,
+  "lon": 7.4403833,
+  "label": "Kleine Schanze, Rotes Quartier, Stadtteil I, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Alpines Museum der Schweiz, Bern": {
+  "lat": 46.944057,
+  "lon": 7.4481778,
+  "label": "Alpines Museum der Schweiz, 4, Helvetiaplatz, Dalmazi, Kirchenfeld, Stadtteil IV, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3005, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Glacier 3000": {
+  "lat": 46.337787,
+  "lon": 7.229866,
+  "label": "Glacier 3000, Gsteig, Verwaltungskreis Obersimmental-Saanen, Verwaltungsregion Oberland, Bern/Berne, Schweiz / Suisse / Svizzera / Svizra"
+ }
+}
