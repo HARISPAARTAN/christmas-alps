@@ -7,6 +7,7 @@ export function ToastHost() {
       {t && (
         <div class="toast">
           <span>{t.text}</span>
+          {t.undo && <button class="toast-btn" onClick={() => { const u = t.undo!; toast.value = null; u(); }}>Undo</button>}
           {t.day != null && <button class="toast-btn" onClick={() => openDay(t.day!)}>Open Day {t.day}</button>}
         </div>
       )}

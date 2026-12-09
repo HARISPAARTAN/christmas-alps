@@ -84,7 +84,7 @@ export function DayScreen({ n }: { n: number }) {
         )}
         <div class="card">
           <label for={`note-${n}`} class="h3">Day notes</label>
-          <textarea id={`note-${n}`} class="field" value={notes[n]} placeholder="Parking, who drives, anything to remember…"
+          <textarea id={`note-${n}`} class="field" value={notes[n] ?? ''} placeholder="Parking, who drives, anything to remember…"
             onInput={(e) => setNote(n, e.currentTarget.value)} />
         </div>
         <div class="card gap4">

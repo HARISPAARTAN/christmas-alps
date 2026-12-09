@@ -7,6 +7,7 @@ export type Sheet = { kind: 'addto'; actId: string } | { kind: 'versions'; n: nu
 export interface Toast {
   text: string;
   day?: number;
+  undo?: () => void;
 }
 
 export const tab = signal<Tab>('plan');
@@ -110,9 +111,9 @@ export function closeSheet(): void {
 }
 
 let timer: ReturnType<typeof setTimeout> | undefined;
-export function showToast(text: string, day?: number, ms = 4000): void {
+export function showToast(text: string, day?: number, ms = 4000, undo?: () => void): void {
   clearTimeout(timer);
-  toast.value = { text, day };
+  toast.value = { text, day, undo };
   timer = setTimeout(() => {
     toast.value = null;
   }, ms);

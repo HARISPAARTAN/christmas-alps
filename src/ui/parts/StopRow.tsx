@@ -20,17 +20,17 @@ export function StopRow({ n, v, i, count }: { n: number; v: StopView; i: number;
             <div class="ed-row">
               <span class="muted">Start</span>
               <div class="stepper">
-                <button class="step" aria-label="15 minutes earlier" onClick={() => changeStop(n, v.uid, 'earlier')}>−15</button>
+                <button class="step" aria-label={`15 minutes earlier: ${v.name}`} onClick={() => changeStop(n, v.uid, 'earlier')}>−15</button>
                 <b>{v.time}</b>
-                <button class="step" aria-label="15 minutes later" onClick={() => changeStop(n, v.uid, 'later')}>+15</button>
+                <button class="step" aria-label={`15 minutes later: ${v.name}`} onClick={() => changeStop(n, v.uid, 'later')}>+15</button>
               </div>
             </div>
             <div class="ed-row">
               <span class="muted">Time there</span>
               <div class="stepper">
-                <button class="step" aria-label="15 minutes shorter" disabled={v.dur <= 15} onClick={() => changeStop(n, v.uid, 'shorter')}>−15</button>
+                <button class="step" aria-label={`15 minutes shorter: ${v.name}`} disabled={v.dur <= 15} onClick={() => changeStop(n, v.uid, 'shorter')}>−15</button>
                 <b>{v.durText}</b>
-                <button class="step" aria-label="15 minutes longer" disabled={v.dur >= 720} onClick={() => changeStop(n, v.uid, 'longer')}>+15</button>
+                <button class="step" aria-label={`15 minutes longer: ${v.name}`} disabled={v.dur >= 720} onClick={() => changeStop(n, v.uid, 'longer')}>+15</button>
               </div>
             </div>
             {i > 0 && (
@@ -40,10 +40,10 @@ export function StopRow({ n, v, i, count }: { n: number; v: StopView; i: number;
               </button>
             )}
             <div class="ed-grid">
-              <button class="step" disabled={i === 0} onClick={() => moveStopAt(n, i, -1)}>Move up</button>
-              <button class="step" disabled={i === count - 1} onClick={() => moveStopAt(n, i, 1)}>Down</button>
+              <button class="step" aria-label={`Move ${v.name} up`} disabled={i === 0} onClick={() => moveStopAt(n, i, -1)}>Move up</button>
+              <button class="step" aria-label={`Move ${v.name} down`} disabled={i === count - 1} onClick={() => moveStopAt(n, i, 1)}>Down</button>
               <button class="step" disabled={!v.known} onClick={() => push({ s: 'act', id: v.act })}>Details</button>
-              <button class="step danger" onClick={() => {
+              <button class="step danger" aria-label={`Remove ${v.name}`} onClick={() => {
                 removeStopUid(n, v.uid);
                 expanded.value = null;
                 showToast(`Removed ${v.name}`);

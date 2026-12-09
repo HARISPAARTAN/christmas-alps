@@ -3,7 +3,7 @@ import { fmt, suggestStart } from '../../model/time';
 import { versionsFor } from '../../model/plan';
 import { buildKml, kmlDays } from '../../model/kml';
 import { lookup, state } from '../../store/store';
-import { addToDay, applyVersion } from '../../store/actions';
+import { addToDay, applyVersion, restorePlan } from '../../store/actions';
 import { closeSheet, sheet, showToast } from '../uistate';
 import { versionMeta } from '../text';
 import { saveFile } from '../files';
@@ -35,9 +35,16 @@ function VersionSheet({ n }: { n: number }) {
       <p class="muted">This replaces the day’s stops and times. Notes stay.</p>
       {versionsFor(n, trip.versions, state.value.plans).map((v) => (
         <button key={v.id} class="sheet-opt" onClick={() => {
+          const prev = state.value.plans[n];
           applyVersion(n, v);
           closeSheet();
-          showToast(`Day ${n} now uses ${v.label}: ${v.title}`);
+          const text = `Day ${n} now uses ${v.label}: ${v.title}`;
+          if (prev.stops.length) {
+            showToast(text, undefined, 8000, () => {
+              restorePlan(n, prev);
+              showToast(`Day ${n} is back as it was`);
+            });
+          } else showToast(text);
         }}>
           <span class="b">{v.label} · {v.title}</span>
           <span class="small">{versionMeta(v)}</span>

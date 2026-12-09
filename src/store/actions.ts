@@ -10,6 +10,10 @@ export function applyVersion(n: number, v: Version): void {
   update((s) => setPlan(s, n, fromVersion(v)));
 }
 
+export function restorePlan(n: number, plan: DayPlan): void {
+  update((s) => setPlan(s, n, plan));
+}
+
 export function changeStop(n: number, uid: string, edit: StopEdit): void {
   update((s) => setPlan(s, n, editStop(s.plans[n], uid, edit)));
 }
