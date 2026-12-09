@@ -22,6 +22,27 @@ describe('photo helpers', () => {
     for (const l of ['CC0', 'Public domain', 'CC BY 2.0', 'CC BY-SA 4.0', 'CC BY-SA 3.0 de']) expect(licenceOk(l), l).toBe(true);
     for (const l of ['', 'GFDL', 'CC BY-NC 2.0', 'All rights reserved']) expect(licenceOk(l), l).toBe(false);
   });
+  it('decodes entities once and tidies spacing', () => {
+    expect(stripHtml('a&nbsp;&nbsp;b')).toBe('a b');
+    expect(stripHtml('a&#160;b')).toBe('a b');
+    expect(stripHtml('it&#x27;s')).toBe("it's");
+    expect(stripHtml('&lt;b&gt;')).toBe('<b>');
+    expect(stripHtml('&amp;quot;')).toBe('&quot;');
+    expect(stripHtml('<b>Ann</b>, Bo')).toBe('Ann, Bo');
+    expect(stripHtml('M&uuml;ller &amp; Fran&ccedil;ois')).toBe('Müller & François');
+    expect(stripHtml('( x <i>y</i> )')).toBe('(x y)');
+  });
+  it('rejects fake authors', () => {
+    for (const a of ['Own work', 'own work.', 'Unknown', 'ANONYMOUS', 'Author unknown.', '<b> </b>', 'x'.repeat(101)]) {
+      expect(toCandidate(page({}, { artist: a })), a).toBeNull();
+    }
+    expect(toCandidate(page({}, { artist: 'Own work by Ann' }))).not.toBeNull();
+  });
+  it('judges licences', () => {
+    expect(licenceOk('CC BY-NC-SA 4.0')).toBe(false);
+    expect(licenceOk('CC BY-ND 2.0')).toBe(false);
+    expect(licenceOk('CC BY-SA 2.5 CH')).toBe(true);
+  });
   it('turns a Maps search text into a Commons search', () => {
     expect(searchText('Kapellbrücke, Luzern')).toBe('Kapellbrücke Luzern');
   });
