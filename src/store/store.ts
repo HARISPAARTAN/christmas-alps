@@ -23,10 +23,12 @@ export const storageProblem = signal<string | null>(null);
 export const lookup: Lookup = (id) => baseAct(id) ?? state.value.custom.find((a) => a.id === id);
 
 let saving: Promise<void> = Promise.resolve();
-// Saves are blocked when the stored plan could not be loaded or kept aside, so it is never overwritten.
+// Saves are blocked until the stored plan is loaded (or kept aside), so it is never overwritten.
 let saveBlocked = false;
 // Only a message that came from a failed save is cleared by a later good save.
 let problemFromSave = false;
+// The message from loading stays until the next boot; a good save puts it back.
+let loadProblem: string | null = null;
 
 export function update(fn: (s: AppState) => AppState): AppState {
   const next = fn(state.value);
@@ -35,8 +37,8 @@ export function update(fn: (s: AppState) => AppState): AppState {
   saving = saving.then(() => saveRaw(next)).then(
     () => {
       if (problemFromSave) {
-        storageProblem.value = null;
         problemFromSave = false;
+        storageProblem.value = loadProblem;
       }
     },
     () => {
@@ -50,8 +52,9 @@ export function update(fn: (s: AppState) => AppState): AppState {
 export const flushed = (): Promise<void> => saving;
 
 export async function boot(): Promise<void> {
-  saveBlocked = false;
+  saveBlocked = true;
   problemFromSave = false;
+  loadProblem = null;
   let raw: unknown;
   let loaded = false;
   for (let attempt = 0; attempt < 2 && !loaded; attempt++) {
@@ -63,18 +66,29 @@ export async function boot(): Promise<void> {
     }
   }
   if (!loaded) {
-    saveBlocked = true;
-    storageProblem.value = 'The saved plan couldn’t be loaded. Changes may not be kept.';
-  } else if (raw != null) {
-    const s = migrate(raw, initialState());
-    if (s) state.value = s;
-    else {
+    loadProblem = 'The saved plan couldn’t be loaded. Changes may not be kept.';
+    storageProblem.value = loadProblem;
+  } else if (raw == null) {
+    saveBlocked = false;
+  } else {
+    let s: AppState | null = null;
+    try {
+      s = migrate(raw, initialState());
+    } catch {
+      s = null;
+    }
+    if (s) {
+      state.value = s;
+      saveBlocked = false;
+    } else {
       try {
         await saveAside(raw);
+        saveBlocked = false;
       } catch {
-        saveBlocked = true;
+        // stay blocked
       }
-      storageProblem.value = 'The saved plan couldn’t be read, so the app started fresh.';
+      loadProblem = 'The saved plan couldn’t be read, so the app started fresh.';
+      storageProblem.value = loadProblem;
     }
   }
   void askPersist();

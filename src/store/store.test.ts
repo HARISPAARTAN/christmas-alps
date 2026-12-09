@@ -9,10 +9,23 @@ const mem = vi.hoisted(() => ({
   loadThrows: 0,
   loadCalls: 0,
   saveAsideFails: false,
+  loadDelay: 0,
+  migrateThrows: false,
 }));
+vi.mock('../model/backup', async (orig) => {
+  const real = await orig<typeof import('../model/backup')>();
+  return {
+    ...real,
+    migrate: (...a: Parameters<typeof real.migrate>) => {
+      if (mem.migrateThrows) throw new Error('boom');
+      return real.migrate(...a);
+    },
+  };
+});
 vi.mock('./db', () => ({
   loadRaw: async () => {
     mem.loadCalls++;
+    if (mem.loadDelay) await new Promise((r) => setTimeout(r, mem.loadDelay));
     if (mem.loadThrows > 0) {
       mem.loadThrows--;
       throw new Error('locked');
@@ -47,6 +60,8 @@ beforeEach(async () => {
   mem.loadThrows = 0;
   mem.loadCalls = 0;
   mem.saveAsideFails = false;
+  mem.loadDelay = 0;
+  mem.migrateThrows = false;
   await boot();
   state.value = initialState();
   storageProblem.value = null;
@@ -170,11 +185,58 @@ describe('store', () => {
   it('retries a failed load once and then loads normally', async () => {
     mem.stored = { ...initialState(), eur: 1.1 };
     mem.loadThrows = 1;
+    mem.loadCalls = 0;
     await boot();
+    expect(mem.loadCalls).toBe(2);
     expect(state.value.eur).toBe(1.1);
     expect(storageProblem.value).toBeNull();
     setDetails({ farmAddress: 'x' });
     await flushed();
     expect(mem.saved).toHaveLength(1);
+  });
+  it('shows the load warning again after a failed save is followed by a good one', async () => {
+    mem.stored = 'garbage';
+    await boot();
+    mem.fail = true;
+    setDetails({ farmAddress: 'x' });
+    await flushed();
+    expect(storageProblem.value).toMatch(/couldn’t be saved/);
+    mem.fail = false;
+    setDetails({ farmAddress: 'y' });
+    await flushed();
+    expect(storageProblem.value).toMatch(/started fresh/);
+  });
+  it('does not save while boot is still loading', async () => {
+    mem.stored = { ...initialState(), eur: 1.1 };
+    mem.loadDelay = 30;
+    const booting = boot();
+    setDetails({ farmAddress: 'x' });
+    await flushed();
+    expect(mem.saved).toHaveLength(0);
+    await booting;
+    mem.loadDelay = 0;
+    setDetails({ farmAddress: 'y' });
+    await flushed();
+    expect(mem.saved).toHaveLength(1);
+  });
+  it('treats a throw from migrate like an unreadable value', async () => {
+    mem.stored = { ...initialState() };
+    mem.migrateThrows = true;
+    await boot();
+    expect(mem.aside).toEqual([mem.stored]);
+    expect(storageProblem.value).toMatch(/started fresh/);
+    setDetails({ farmAddress: 'x' });
+    await flushed();
+    expect(mem.saved).toHaveLength(1);
+  });
+  it('blocks saves when migrate throws and the value could not be kept aside', async () => {
+    mem.stored = { ...initialState() };
+    mem.migrateThrows = true;
+    mem.saveAsideFails = true;
+    await boot();
+    setDetails({ farmAddress: 'x' });
+    await flushed();
+    expect(mem.saved).toHaveLength(0);
+    expect(storageProblem.value).toMatch(/started fresh/);
   });
 });
