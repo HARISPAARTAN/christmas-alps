@@ -464,6 +464,8 @@
   "cur": "CHF",
   "dur": 90,
   "q": "Gurtenbahn, Bern",
+  "lat": 46.92807,
+  "lon": 7.44701,
   "last": "20:00",
   "lastLabel": "Last trip up"
  },
@@ -1279,13 +1281,13 @@
  },
  "stoos-funicular-and-fronalpstock": {
   "type": "mountain",
-  "amt": 11.6,
+  "amt": 24,
   "cur": "CHF",
   "dur": 210,
   "q": "Stoosbahn, Schwyz",
-  "est": true,
-  "open": "08:30",
-  "close": "16:30"
+  "lat": 46.99186,
+  "lon": 8.67285,
+  "open": "07:10"
  },
  "sunnbuel-cable-car-kandersteg": {
   "type": "mountain",

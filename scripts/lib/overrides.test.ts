@@ -15,9 +15,10 @@ describe('data-src/overrides.json', () => {
   it('removes the 14 activities that were only on the old route', () => {
     expect(new Set(ov.remove).size).toBe(14);
   });
-  it('adds six complete activities', () => {
+  it('adds seven complete activities', () => {
     expect(ov.add.map((a) => a.id)).toEqual(['friend-pickup-basel-bad', 'emmental-show-dairy-affoltern', 'grocery-shop-huttwil',
-      'sulwald-cable-car-and-sledge-run', 'sigriswil-panorama-bridge', 'basel-christmas-village-theaterplatz']);
+      'sulwald-cable-car-and-sledge-run', 'sigriswil-panorama-bridge', 'basel-christmas-village-theaterplatz',
+      'brunnen-lakefront']);
     for (const a of ov.add) {
       expect(ACT_TYPES).toContain(a.type);
       for (const t of [a.open, a.close, a.last]) if (t != null) expect(() => parseClock(t)).not.toThrow();

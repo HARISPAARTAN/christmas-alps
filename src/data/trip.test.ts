@@ -11,9 +11,9 @@ describe('src/data/trip.json', () => {
   it('passes every data check', () => {
     expect(checkTrip(trip)).toEqual([]);
   });
-  it('has 169 activities and 26 versions', () => {
-    expect(trip.acts).toHaveLength(169);
-    expect(trip.versions).toHaveLength(26);
+  it('has 170 activities and 27 versions', () => {
+    expect(trip.acts).toHaveLength(170);
+    expect(trip.versions).toHaveLength(27);
   });
   const BUDGET = ['a4', 'b4', 'c4'];
   const total = (day: number, id: string): number => {
@@ -44,9 +44,19 @@ describe('src/data/trip.json', () => {
     expect(total(5, 'b3')).toBe(24.8);
     expect(trip.acts.find((a) => a.id === 'cable-car-stechelberg-murren')!.pass).toBeUndefined();
   });
-  it('has a free Bern version for Day 1 that reaches the farm in time', () => {
+  it('has a nature version for Day 2 with no old towns, castles or museums', () => {
+    const v = trip.versions.find((x) => x.day === 2 && x.id === 'v4')!;
+    expect(total(2, 'v4')).toBe(24);
+    expect(v.stops.map(([a]) => trip.acts.find((x) => x.id === a)!.type).filter((t) => ['town', 'castle', 'museum'].includes(t))).toEqual([]);
+  });
+  it('sends drivers to the valley stations of the Stoos and Gurten funiculars, not the car-free tops', () => {
+    const at = (id: string) => trip.acts.filter((a) => a.id === id).map((a) => [a.lat, a.lon])[0];
+    expect(at('stoos-funicular-and-fronalpstock')).toEqual([46.99186, 8.67285]);
+    expect(at('gurten-funicular')).toEqual([46.92807, 7.44701]);
+  });
+  it('has a Bern version for Day 1 that reaches the farm in time', () => {
     const v = trip.versions.find((x) => x.day === 1 && x.id === 'v4')!;
-    expect(total(1, 'v4')).toBe(0);
+    expect(total(1, 'v4')).toBe(13);
     expect(v.back).toBeLessThanOrEqual(21 * 60 + 30);
   });
   it('has no words from the old plan', () => {

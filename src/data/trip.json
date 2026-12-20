@@ -944,24 +944,22 @@
    "id": "stoos-funicular-and-fronalpstock",
    "area": "luzm",
    "type": "mountain",
-   "name": "Stoos funicular and Fronalpstock",
-   "desc": "The world’s steepest funicular to a car-free village, view over Lake Lucerne.",
-   "price": "from CHF 11.60",
-   "amt": 11.6,
+   "name": "Stoos: the world’s steepest funicular",
+   "desc": "Up a slope of 110% to a car-free mountain village with winter walks and big views.",
+   "price": "CHF 24 return",
+   "amt": 24,
    "cur": "CHF",
-   "est": true,
    "dur": 210,
    "durText": "3–4 h",
-   "hours": "Funicular from 5 Dec; Fronalpstock not published",
-   "open": 510,
-   "close": 990,
+   "hours": "07:10 until late evening, at :10 and :40",
+   "open": 430,
    "status": "open",
    "book": "https://www.stoos.ch/en/pages/online-shop",
    "src": "https://www.stoos.ch/en/pages/chairlifts-stoos-fronalpstock",
-   "note": "Funicular revision ends 4 Dec; Fronalpstock chairlifts daily from 12 Dec, 08:30–16:30 (section 2 to 16:15).",
+   "note": "CHF 24 return until 30 Apr 2027; winter walks on top are free. Parking CHF 14 a day. The chairlifts on to Fronalpstock (08:30–16:30) cost extra.",
    "q": "Stoosbahn, Schwyz",
-   "lat": 46.9782216,
-   "lon": 8.6677865,
+   "lat": 46.99186,
+   "lon": 8.67285,
    "photo": {
     "file": "photos/stoos-funicular-and-fronalpstock.jpg",
     "author": "Pakeha",
@@ -3842,21 +3840,21 @@
    "type": "mountain",
    "name": "Gurten funicular",
    "desc": "Bern’s home hill, view over the city and the Alps at sunset.",
-   "price": "CHF 12.60 return",
+   "price": "CHF 13 return",
    "amt": 13,
    "cur": "CHF",
    "dur": 90,
    "durText": "1 h 30",
-   "hours": "Holiday hours not checked",
+   "hours": "Every 15 min from 07:00; last up 23:30, Sundays and holidays 20:00",
    "last": 1200,
    "lastLabel": "Last trip up",
    "status": "open",
    "book": "https://shop.gurtenbahn.ch/en",
    "src": "https://www.gurtenpark.ch/en/gurten-funicular/tickets-timetable",
-   "note": "Every 15 min from 07:00; Sundays/holidays last up 20:00. No closure listed for 25–26 Dec. · Official price now: CHF 13 return from 13 Dec 2026",
+   "note": "Low cloud can hide the Alps: check the Gurten webcam before you go up. CHF 13 return.",
    "q": "Gurtenbahn, Bern",
-   "lat": 46.9195986,
-   "lon": 7.4397763,
+   "lat": 46.92807,
+   "lon": 7.44701,
    "photo": {
     "file": "photos/gurten-funicular.jpg",
     "author": "Mike Lehmann",
@@ -4311,6 +4309,26 @@
    "q": "Theaterplatz, Basel",
    "lat": 47.5534834,
    "lon": 7.5904542
+  },
+  {
+   "id": "brunnen-lakefront",
+   "area": "luzm",
+   "type": "water",
+   "name": "Brunnen lakefront",
+   "desc": "Lakeside walk where Lake Lucerne bends between steep mountains like a fjord.",
+   "price": "Free",
+   "amt": 0,
+   "cur": "CHF",
+   "dur": 45,
+   "durText": "30–60 min",
+   "hours": "Any time",
+   "daylight": true,
+   "status": "open",
+   "src": "https://www.myswitzerland.com/en/destinations/brunnen/",
+   "note": "Free public promenade; a few paid parking spaces by the lake.",
+   "q": "Brunnen, Ingenbohl",
+   "lat": 46.99443,
+   "lon": 8.6016
   }
  ],
  "days": [
@@ -4550,10 +4568,10 @@
    "id": "v4",
    "day": 1,
    "label": "Version 4",
-   "title": "Bern by dusk and its Christmas markets",
-   "desc": "Your friend at 13:00, then Bern’s old town, sunset and the Christmas markets. Buy groceries in Basel before 13:00, or on the 23rd.",
+   "title": "Sunset on Bern’s Gurten hill, then the Christmas markets",
+   "desc": "Your friend at 13:00, then the funicular up Bern’s own hill for sunset over the Alps, and the Christmas markets. Buy groceries in Basel before 13:00, or on the 23rd.",
    "leave": 660,
-   "back": 1175,
+   "back": 1205,
    "stops": [
     [
      "friend-pickup-basel-bad",
@@ -4562,21 +4580,21 @@
      0
     ],
     [
-     "old-town-arcades-zytglogge-minster-federal-palace-terrace-bear-park",
+     "gurten-funicular",
      885,
-     120,
+     130,
      0
     ],
     [
      "waisenhausplatz-and-minster-christmas-markets",
-     1005,
+     1040,
      60,
-     1
+     0
     ],
     [
      "sternenmarkt-kleine-schanze",
-     1065,
-     45,
+     1100,
+     40,
      1
     ]
    ]
@@ -4732,6 +4750,47 @@
     [
      "polarzauber-winter-village-main-station",
      1095,
+     45,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "v4",
+   "day": 2,
+   "label": "Version 4",
+   "title": "Budget: the world’s steepest funicular, Lake Lucerne and free skating",
+   "desc": "A car-free mountain village, a lake shaped like a fjord, then an ice show, skating and lanterns by the water in Lucerne.",
+   "leave": 480,
+   "back": 1170,
+   "stops": [
+    [
+     "stoos-funicular-and-fronalpstock",
+     595,
+     215,
+     0
+    ],
+    [
+     "brunnen-lakefront",
+     850,
+     55,
+     0
+    ],
+    [
+     "eiszauber-ice-rink-europaplatz",
+     960,
+     60,
+     0
+    ],
+    [
+     "christmas-on-ice-skating-show",
+     1020,
+     30,
+     1
+    ],
+    [
+     "lantern-trail-seebrucke-and-lake-promenade",
+     1050,
      45,
      1
     ]

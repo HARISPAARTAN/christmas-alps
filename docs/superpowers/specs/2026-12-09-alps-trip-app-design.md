@@ -111,7 +111,7 @@ A day also gets a warning when:
 - on Day 5, Leave is later than 10:00: "Check-out is at 10:00".
 
 ### 4.3 Ready-made versions
-- **How many:** 26. Day 1 has 4 new ones: 3 shown in the mock, plus Bern (added 20 Dec). Days 2–4 have 3 each from your trip page, and Day 4 also has a budget version (added 20 Dec). Day 5 has 12: for each of Day 4’s first 3 versions, 3 matching options from your page plus a budget one that repeats none of its stops. Day 4’s budget version uses the options that go with Version 1.
+- **How many:** 27. Day 1 has 4 new ones: 3 shown in the mock, plus Bern (added 20 Dec). Days 2–4 have 3 each from your trip page, and Days 2 and 4 also have a budget version each (added 20 Dec). Day 5 has 12: for each of Day 4’s first 3 versions, 3 matching options from your page plus a budget one that repeats none of its stops. Day 4’s budget version uses the options that go with Version 1.
 - **On Day 5,** the app shows the 4 that match the version Day 4 uses. If Day 4 has no version, it shows the 4 options that go with Day 4 Version 1.
 - **Copying a version in** copies its stops and times. After any change, the day shows as "Version n, edited".
 
@@ -166,7 +166,7 @@ A day also gets a warning when:
 The data is built once, on the computer, by scripts. The app itself never calls these services.
 
 1. **Extract** the activities, areas, days and versions from your trip page's HTML. Each activity keeps: name, description, price, student price, time needed, hours, status on your date, booking link, source link and note.
-2. **Apply the trip changes** in one file: the farm as base, the new Day 1, Basel and Emmental additions, Bruchsal-route stops removed, and days renumbered. That left 166 activities at first (169 since 20 Dec, with the Sulwald sledge run, the Sigriswil bridge and Basel’s Christmas village): the 177 on your trip page, minus 14 removed, plus 3 new ones (the friend pickup, the Emmental Show Dairy and the grocery shop). The Basel Christmas market moves into the Basel area.
+2. **Apply the trip changes** in one file: the farm as base, the new Day 1, Basel and Emmental additions, Bruchsal-route stops removed, and days renumbered. That left 166 activities at first (170 since 20 Dec, with the Sulwald sledge run, the Sigriswil bridge, Basel’s Christmas village and the Brunnen lakefront): the 177 on your trip page, minus 14 removed, plus 3 new ones (the friend pickup, the Emmental Show Dairy and the grocery shop). The Basel Christmas market moves into the Basel area.
 3. **Coordinates** from OpenStreetMap (Nominatim): one request a second, a generic app name, results cached.
 4. **Drive times** from OpenStreetMap routing (OSRM), used to work out Leave and Back (section 4.4).
 5. **Photos** from Wikimedia Commons: one per activity where a good one exists, about 800 px wide, about 40 KB each, with author and licence saved. Places without a photo get the coloured tile and icon from the mock.
