@@ -18,9 +18,9 @@ test('the budget versions can be picked for Days 1, 4 and 5', async ({ page }) =
   await openDay(page, 5);
   await expect(page.getByText('Day 4 Version 4 has no options of its own, so these are the 4 options that go with Day 4 Version 1.')).toBeVisible();
   await page.getByRole('button').filter({ hasText: 'Budget: Grindelwald' }).click();
-  await expect(page.locator('.stop-card')).toHaveCount(4);
+  await expect(page.locator('.stop-card')).toHaveCount(3);
   await expect(page.getByRole('link', { name: 'Open route in Google Maps' })).toHaveAttribute('href', /46\.71764%2C7\.70839/);
   await page.goBack();
   await expect(page.getByRole('button').filter({ hasText: 'Day 4 ·' })).toContainText('CHF 26 per person');
-  await expect(page.getByRole('button').filter({ hasText: 'Day 5 ·' })).toContainText('CHF 8 per person');
+  await expect(page.getByRole('button').filter({ hasText: 'Day 5 ·' })).toContainText('CHF 30 per person');
 });

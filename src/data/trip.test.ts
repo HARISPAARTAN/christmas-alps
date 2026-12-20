@@ -20,18 +20,18 @@ describe('src/data/trip.json', () => {
     const v = trip.versions.find((x) => x.day === day && x.id === id)!;
     return dayCosts(fromVersion(v, () => 'u').stops, (a) => trip.acts.find((x) => x.id === a), 0.95).total;
   };
-  it('has a budget version after Chamonix for every Day 4 choice, under CHF 30 each', () => {
+  it('has a budget version after Chamonix for every Day 4 choice, CHF 30 at most', () => {
     expect(total(4, 'v4')).toBe(25.5);
-    expect([total(5, 'a4'), total(5, 'b4'), total(5, 'c4')]).toEqual([8, 22.5, 8]);
+    expect([total(5, 'a4'), total(5, 'b4'), total(5, 'c4')]).toEqual([30, 22.5, 8]);
     for (const tpl of ['v1', 'v2', 'v3', 'v4']) {
       const opts = versionsFor(5, trip.versions, { 4: { ...emptyPlan(), tpl } });
       expect(opts).toHaveLength(4);
       expect(opts.filter((v) => BUDGET.includes(v.id))).toHaveLength(1);
     }
   });
-  it('keeps Bern out of the budget Day 5, because Day 1 goes there', () => {
+  it('keeps the budget Day 5 in the mountains: no Bern or Basel sights', () => {
     const area = (id: string) => trip.acts.find((a) => a.id === id)!.area;
-    for (const v of trip.versions.filter((x) => x.day === 5 && BUDGET.includes(x.id))) expect(v.stops.map(([a]) => area(a))).not.toContain('bern');
+    for (const v of trip.versions.filter((x) => x.day === 5 && BUDGET.includes(x.id))) expect(v.stops.map(([a]) => area(a)).filter((a) => a === 'bern' || a === 'basel')).toEqual([]);
   });
   it('repeats no stop between a Day 4 version and its budget Day 5', () => {
     for (const d4 of trip.versions.filter((v) => v.day === 4)) {

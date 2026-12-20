@@ -4282,11 +4282,11 @@
    "cur": "CHF",
    "dur": 45,
    "durText": "30–60 min",
-   "hours": "Open all year",
+   "hours": "No closing times listed",
    "daylight": true,
    "status": "open",
-   "src": "https://www.travel-interlaken.ch/en/attractions/sigriswil-panorama-bridge/",
-   "note": "Day ticket CHF 8, checked 10 Dec 2026. The metal deck can be icy. The map pin is the car park at the Sigriswil end.",
+   "src": "https://www.brueckenweg.ch/panoramabruecke-sigriswil/tickets-und-preise",
+   "note": "Day ticket CHF 8. The operator lists no opening hours and no winter closure. The metal deck can be icy. The map pin is the free car park right at the bridge.",
    "q": "Panoramabrücke Sigriswil",
    "lat": 46.71764,
    "lon": 7.70839
@@ -5070,35 +5070,29 @@
    "id": "a4",
    "day": 5,
    "label": "Option 4",
-   "title": "Budget: Grindelwald, the panorama bridge and Basel’s lights",
-   "desc": "A morning under the Eiger, a bridge high above a gorge, then sunset and Christmas lights in Basel.",
-   "leave": 415,
-   "back": 1140,
+   "title": "Budget: Grindelwald, the waterfall caves and the bridge at sunset",
+   "desc": "A morning under the Eiger, caves with waterfalls in a cliff above Lake Thun, then sunset from a bridge high above a gorge.",
+   "leave": 445,
+   "back": 1135,
    "after": "v1",
    "stops": [
     [
      "grindelwald-village-walk",
-     540,
-     180,
+     570,
+     165,
      0
     ],
     [
-     "sigriswil-panorama-bridge",
+     "st-beatus-caves-lake-thun",
      780,
-     45,
-     0
-    ],
-    [
-     "basel-old-town-and-the-rhine",
-     945,
      90,
      0
     ],
     [
-     "basel-christmas-village-theaterplatz",
-     1035,
-     75,
-     1
+     "sigriswil-panorama-bridge",
+     900,
+     100,
+     0
     ]
    ]
   },
@@ -5202,35 +5196,29 @@
    "id": "b4",
    "day": 5,
    "label": "Option 4",
-   "title": "Budget: sledging, the panorama bridge and Basel’s lights",
-   "desc": "A sledge run facing the Eiger, a bridge high above a gorge, then sunset and Christmas lights in Basel.",
-   "leave": 435,
-   "back": 1140,
+   "title": "Budget: sledging, Lauterbrunnen and the bridge at sunset",
+   "desc": "A sledge run facing the Eiger, the waterfall valley, then sunset from a bridge high above a gorge.",
+   "leave": 450,
+   "back": 1135,
    "after": "v2",
    "stops": [
     [
      "sulwald-cable-car-and-sledge-run",
-     555,
-     165,
+     570,
+     180,
+     0
+    ],
+    [
+     "staubbach-falls-and-lauterbrunnen",
+     770,
+     60,
      0
     ],
     [
      "sigriswil-panorama-bridge",
-     780,
-     45,
+     900,
+     100,
      0
-    ],
-    [
-     "basel-old-town-and-the-rhine",
-     945,
-     90,
-     0
-    ],
-    [
-     "basel-christmas-village-theaterplatz",
-     1035,
-     75,
-     1
     ]
    ]
   },
@@ -5340,35 +5328,29 @@
    "id": "c4",
    "day": 5,
    "label": "Option 4",
-   "title": "Budget: Grindelwald, the panorama bridge and Basel’s lights",
-   "desc": "A morning under the Eiger, a bridge high above a gorge, then sunset and Christmas lights in Basel.",
-   "leave": 415,
-   "back": 1140,
+   "title": "Budget: Grindelwald, Lauterbrunnen and the bridge at sunset",
+   "desc": "A morning under the Eiger, the waterfall valley, then sunset from a bridge high above a gorge.",
+   "leave": 445,
+   "back": 1135,
    "after": "v3",
    "stops": [
     [
      "grindelwald-village-walk",
-     540,
-     180,
+     570,
+     135,
      0
     ],
     [
-     "sigriswil-panorama-bridge",
-     780,
-     45,
-     0
-    ],
-    [
-     "basel-old-town-and-the-rhine",
-     945,
+     "staubbach-falls-and-lauterbrunnen",
+     735,
      90,
      0
     ],
     [
-     "basel-christmas-village-theaterplatz",
-     1035,
-     75,
-     1
+     "sigriswil-panorama-bridge",
+     900,
+     100,
+     0
     ]
    ]
   }
