@@ -44,8 +44,8 @@ test('Day 5 offers the options that go with the Day 4 version', async ({ page })
   await openDay(page, 4);
   await useVersion(page, 'Version 2');
   await openDay(page, 5);
-  await expect(page.getByText('These 3 options go with Day 4 Version 2.')).toBeVisible();
-  await expect(page.getByRole('button').filter({ hasText: 'Use this' })).toHaveCount(3);
+  await expect(page.getByText('These 4 options go with Day 4 Version 2.')).toBeVisible();
+  await expect(page.getByRole('button').filter({ hasText: 'Use this' })).toHaveCount(4);
   await expect(page.getByRole('button').filter({ hasText: 'Option 1' })).toBeVisible();
 });
 

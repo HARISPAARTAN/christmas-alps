@@ -12,6 +12,11 @@ export interface Day1Version {
   stops: [string, string, number, 0 | 1][];
 }
 
+export interface ExtraVersion extends Day1Version {
+  day: number;
+  after?: string;
+}
+
 export type TextFix = Partial<Record<'name' | 'desc' | 'price' | 'hours' | 'note', string>>;
 
 export interface Overrides {
@@ -26,6 +31,7 @@ export interface Overrides {
   text: Record<string, TextFix>;
   days: OvDay[];
   day1Versions: Day1Version[];
+  extraVersions?: ExtraVersion[];
   known: Record<string, string[]>;
   checks: CheckSeed[];
   checkedOn: string;

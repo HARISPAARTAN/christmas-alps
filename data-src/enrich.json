@@ -186,11 +186,10 @@
  },
  "cable-car-stechelberg-murren": {
   "type": "mountain",
-  "amt": 64,
+  "amt": 24.8,
   "cur": "CHF",
   "dur": 90,
-  "q": "Schilthornbahn Stechelberg, Lauterbrunnen",
-  "pass": "jp"
+  "q": "Schilthornbahn Stechelberg, Lauterbrunnen"
  },
  "chapel-bridge-and-the-reuss-riverfront": {
   "type": "town",

@@ -3,7 +3,7 @@ import { parseClock } from '../../src/model/time';
 import { versionBack, versionLeave, winterDrive } from '../../src/model/plan';
 import { pairKey, type GeoCache, type LatLon } from './geo';
 import { mergeActivities } from './merge';
-import type { Overrides } from './overrides';
+import type { Day1Version, Overrides } from './overrides';
 import type { RawPanel } from './raw';
 import type { Sources } from './sources';
 import { panelStops, type VersionMap } from './versions';
@@ -23,7 +23,7 @@ export const withPhoto = (acts: Activity[], credits: PhotoCredits): Activity[] =
   acts.map((a) => (credits[a.id] ? { ...a, photo: credits[a.id] } : a));
 
 export interface VersionInput {
-  ov: Pick<Overrides, 'days' | 'franceAreas' | 'day1Versions' | 'known'>;
+  ov: Pick<Overrides, 'days' | 'franceAreas' | 'day1Versions' | 'extraVersions' | 'known'>;
   panels: RawPanel[];
   vm: VersionMap;
   acts: Map<string, Activity>;
@@ -68,8 +68,9 @@ export function buildVersions(x: VersionInput): Version[] {
     return { id, day, label, title, desc, leave, back, ...(fixed.after ? { after: fixed.after } : {}), stops, ...(known ? { known } : {}) };
   };
 
-  const out: Version[] = x.ov.day1Versions.map((v) =>
-    make(1, v.id, v.label, v.title, v.desc, v.stops.map(([a, t, d, w]): VersionStop => [a, parseClock(t), d, w]), { leave: 660 }));
+  const ownStops = (v: Day1Version): VersionStop[] => v.stops.map(([a, t, d, w]) => [a, parseClock(t), d, w]);
+  const out: Version[] = x.ov.day1Versions.map((v) => make(1, v.id, v.label, v.title, v.desc, ownStops(v), { leave: 660 }));
+  for (const v of x.ov.extraVersions ?? []) out.push(make(v.day, v.id, v.label, v.title, v.desc, ownStops(v), { after: v.after }));
   for (const p of x.panels) {
     const e = x.vm[p.id];
     if (!e) throw new Error(`${p.id}: missing from data-src/version-map.json`);

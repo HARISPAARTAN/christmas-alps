@@ -1,7 +1,9 @@
 import type { DaySummary } from '../../model/day';
 import { fmt } from '../../model/time';
 import { money } from '../../model/costs';
-import { dayInfo } from '../../data';
+import { versionsFor } from '../../model/plan';
+import { dayInfo, trip } from '../../data';
+import { state } from '../../store/store';
 import { push } from '../uistate';
 import { plural } from '../text';
 import { Icon, P } from '../icons';
@@ -15,7 +17,7 @@ export function DayCard({ s }: { s: DaySummary }) {
       <span class="txt">
         <span class="kicker">Day {s.n} · {s.version}</span>
         <span class="title">{d.title}</span>
-        <span class="small">{has ? s.versionTitle : '3 ready-made versions to start from'}</span>
+        <span class="small">{has ? s.versionTitle : `${versionsFor(s.n, trip.versions, state.value.plans).length} ready-made versions to start from`}</span>
         <span class="small">
           {has ? `${plural(s.stops.length, 'stop')} · ${fmt(s.leave)}–${fmt(s.back)} · CHF ${money(s.total)} per person` : 'Not planned yet'}
         </span>

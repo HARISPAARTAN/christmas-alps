@@ -54,8 +54,8 @@ The screens match the approved mock. The bottom bar has four tabs.
 
 ### Day (opens from a day card)
 - **Header:** day, date, version name, and chips for Leave, Back and Sunset.
-- **Route:** buttons to open the route in Google Maps (split into parts when it's long). A Versions button opens a sheet with the 3 ready-made versions.
-- **Empty day:** the 3 ready-made versions as cards; tap one to copy it in.
+- **Route:** buttons to open the route in Google Maps (split into parts when it's long). A Versions button opens a sheet with the day’s ready-made versions.
+- **Empty day:** the day’s ready-made versions as cards; tap one to copy it in.
 - **Timeline:** "Leave [start]", then the stops, then "Arrive [end]". Each stop shows its time, name, how long you're there, its cost, and its warnings. Tap a stop to open its editor:
   - Start −15 / +15 min and Time there −15 / +15 min;
   - Walking or Driving from the previous stop;
@@ -111,8 +111,8 @@ A day also gets a warning when:
 - on Day 5, Leave is later than 10:00: "Check-out is at 10:00".
 
 ### 4.3 Ready-made versions
-- **How many:** 21. Day 1 has 3 new ones (shown in the mock). Days 2–4 have 3 each from your trip page. Day 5 has 9: for each Day 4 version, there are 3 matching Day 5 options.
-- **On Day 5,** the app shows the 3 that match the version Day 4 uses. If Day 4 has no version, it shows the 3 options that go with Day 4 Version 1.
+- **How many:** 26. Day 1 has 4 new ones: 3 shown in the mock, plus Bern (added 20 Dec). Days 2–4 have 3 each from your trip page, and Day 4 also has a budget version (added 20 Dec). Day 5 has 12: for each of Day 4’s first 3 versions, 3 matching options from your page plus a budget one that repeats none of its stops. Day 4’s budget version uses the options that go with Version 1.
+- **On Day 5,** the app shows the 4 that match the version Day 4 uses. If Day 4 has no version, it shows the 4 options that go with Day 4 Version 1.
 - **Copying a version in** copies its stops and times. After any change, the day shows as "Version n, edited".
 
 ### 4.4 Leave and Back
@@ -166,7 +166,7 @@ A day also gets a warning when:
 The data is built once, on the computer, by scripts. The app itself never calls these services.
 
 1. **Extract** the activities, areas, days and versions from your trip page's HTML. Each activity keeps: name, description, price, student price, time needed, hours, status on your date, booking link, source link and note.
-2. **Apply the trip changes** in one file: the farm as base, the new Day 1, Basel and Emmental additions, Bruchsal-route stops removed, and days renumbered. That leaves 166 activities: the 177 on your trip page, minus 14 removed, plus 3 new ones (the friend pickup, the Emmental Show Dairy and the grocery shop). The Basel Christmas market moves into the Basel area.
+2. **Apply the trip changes** in one file: the farm as base, the new Day 1, Basel and Emmental additions, Bruchsal-route stops removed, and days renumbered. That left 166 activities at first (169 since 20 Dec, with the Sulwald sledge run, the Sigriswil bridge and Basel’s Christmas village): the 177 on your trip page, minus 14 removed, plus 3 new ones (the friend pickup, the Emmental Show Dairy and the grocery shop). The Basel Christmas market moves into the Basel area.
 3. **Coordinates** from OpenStreetMap (Nominatim): one request a second, a generic app name, results cached.
 4. **Drive times** from OpenStreetMap routing (OSRM), used to work out Leave and Back (section 4.4).
 5. **Photos** from Wikimedia Commons: one per activity where a good one exists, about 800 px wide, about 40 KB each, with author and licence saved. Places without a photo get the coloured tile and icon from the mock.

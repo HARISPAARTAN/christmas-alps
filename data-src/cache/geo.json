@@ -733,5 +733,10 @@
   "lat": 46.337787,
   "lon": 7.229866,
   "label": "Glacier 3000, Gsteig, Verwaltungskreis Obersimmental-Saanen, Verwaltungsregion Oberland, Bern/Berne, Schweiz / Suisse / Svizzera / Svizra"
+ },
+ "Theaterplatz, Basel": {
+  "lat": 47.5534834,
+  "lon": 7.5904542,
+  "label": "Theaterplatz, Vorstädte, Grossbasel, Basel, Basel-Stadt, 4010, Schweiz / Suisse / Svizzera / Svizra"
  }
 }

@@ -55,6 +55,17 @@ describe('buildVersions', () => {
     expect(d2).toMatchObject({ label: 'Version 1', title: 'T2', desc: 'D2', known: ['Opens at 10:00'], stops: [['m', 600, 240, 0]] });
     expect(d5.after).toBe('v1');
   });
+  it('adds our own extra versions, with Leave and Back worked out from the drives', () => {
+    const x = input();
+    x.ov.extraVersions = [
+      { day: 4, id: 'v4', label: 'Version 4', title: 'T4', desc: 'D4', stops: [['g', '09:30', 180, 0], ['g', '17:35', 60, 0]] },
+      { day: 5, id: 'a4', label: 'Option 4', after: 'v1', title: 'T5b', desc: 'D5b', stops: [['g', '09:00', 180, 0]] },
+    ];
+    const out = buildVersions(x);
+    expect(out.map((v) => `${v.day}/${v.id}`)).toEqual(['1/v1', '2/v1', '4/v4', '5/a1', '5/a4']);
+    expect(out[2]).toEqual({ id: 'v4', day: 4, label: 'Version 4', title: 'T4', desc: 'D4', leave: 455, back: 1225, stops: [['g', 570, 180, 0], ['g', 1055, 60, 0]] });
+    expect(out[4]).toMatchObject({ after: 'v1', leave: 425, back: 830 });
+  });
   it('stops on a place without coordinates or a page version without a map entry', () => {
     const a = input();
     a.vm['d1-p-v1'].stops = [['nowhere', 0]];

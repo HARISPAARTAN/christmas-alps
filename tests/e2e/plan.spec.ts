@@ -9,7 +9,7 @@ test('shows the trip header and five unplanned days', async ({ page }) => {
   for (const n of [1, 2, 3, 4, 5]) {
     await expect(page.getByRole('button').filter({ hasText: `Day ${n} · Not planned yet` })).toBeVisible();
   }
-  await expect(page.getByRole('button').filter({ hasText: 'Farm → the Alps → Basel' })).toContainText('3 ready-made versions to start from');
+  await expect(page.getByRole('button').filter({ hasText: 'Farm → the Alps → Basel' })).toContainText('4 ready-made versions to start from');
 });
 
 test('a day card opens its day', async ({ page }) => {

@@ -15,8 +15,9 @@ describe('data-src/overrides.json', () => {
   it('removes the 14 activities that were only on the old route', () => {
     expect(new Set(ov.remove).size).toBe(14);
   });
-  it('adds three complete activities', () => {
-    expect(ov.add.map((a) => a.id)).toEqual(['friend-pickup-basel-bad', 'emmental-show-dairy-affoltern', 'grocery-shop-huttwil']);
+  it('adds six complete activities', () => {
+    expect(ov.add.map((a) => a.id)).toEqual(['friend-pickup-basel-bad', 'emmental-show-dairy-affoltern', 'grocery-shop-huttwil',
+      'sulwald-cable-car-and-sledge-run', 'sigriswil-panorama-bridge', 'basel-christmas-village-theaterplatz']);
     for (const a of ov.add) {
       expect(ACT_TYPES).toContain(a.type);
       for (const t of [a.open, a.close, a.last]) if (t != null) expect(() => parseClock(t)).not.toThrow();
@@ -26,9 +27,9 @@ describe('data-src/overrides.json', () => {
     expect(ov.days.map((d) => d.n)).toEqual([1, 2, 3, 4, 5]);
     for (const d of ov.days) expect(() => parseClock(d.sunset)).not.toThrow();
   });
-  it('has three Day 1 versions with readable times', () => {
-    expect(ov.day1Versions.map((v) => v.id)).toEqual(['v1', 'v2', 'v3']);
-    for (const v of ov.day1Versions) for (const [, t] of v.stops) expect(() => parseClock(t)).not.toThrow();
+  it('has readable times in our own versions', () => {
+    expect(ov.day1Versions.map((v) => v.id)).toEqual(['v1', 'v2', 'v3', 'v4']);
+    for (const v of [...ov.day1Versions, ...(ov.extraVersions ?? [])]) for (const [, t] of v.stops) expect(() => parseClock(t)).not.toThrow();
   });
   it('has 17 checklist items with unique ids', () => {
     expect(new Set(ov.checks.map((c) => c.id)).size).toBe(17);

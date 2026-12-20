@@ -3000,19 +3000,18 @@
    "id": "cable-car-stechelberg-murren",
    "area": "lbr",
    "type": "mountain",
-   "name": "Cable car Stechelberg–Mürren",
-   "desc": "Via Gimmelwald, without going to the summit.",
-   "price": "CHF 23.60 return",
-   "amt": 64,
+   "name": "Mürren by cable car from Stechelberg",
+   "desc": "Up to car-free Mürren on its cliff ledge facing the Eiger, without going to the Schilthorn summit.",
+   "price": "CHF 24.80 return",
+   "amt": 24.8,
    "cur": "CHF",
    "dur": 90,
    "durText": "1–2 h",
    "hours": "About every 15–30 min",
    "status": "open",
-   "pass": "jp",
    "book": "https://schilthorn.ch/en/Tickets",
    "src": "https://schilthorn.ch/en/Infos/Live",
-   "note": "Direct Stechelberg–Mürren car closed only 30 Nov–11 Dec; Gimmelwald route runs. CHF 23.60 listed valid to 12 Dec.",
+   "note": "CHF 24.80 return, valid to 11 Dec 2027. No closure listed for late December.",
    "q": "Schilthornbahn Stechelberg, Lauterbrunnen",
    "lat": 46.5554542,
    "lon": 7.9014096,
@@ -3715,12 +3714,12 @@
    "cur": "CHF",
    "dur": 60,
    "durText": "1 h",
-   "hours": "11:00–22:00 on 23 and 26 Dec, shut 25 Dec",
+   "hours": "Mon–Sat 11:00–22:00 to 27 Dec, shut 25 Dec",
    "open": 660,
    "close": 1320,
    "status": "open",
    "book": "https://bern.com/en/christmas/highlights",
-   "note": "Open 23 and 26 Dec 11:00–22:00; closed 25 Dec. Runs to 27 Dec.",
+   "note": "Open 22, 23 and 26 Dec 11:00–22:00; closed 25 Dec. Card only, no cash.",
    "q": "Kleine Schanze, Bern",
    "lat": 46.9456126,
    "lon": 7.4403833,
@@ -3742,12 +3741,12 @@
    "cur": "CHF",
    "dur": 60,
    "durText": "1 h",
-   "hours": "Open 23 Dec; not open 25–26 Dec",
+   "hours": "To 24 Dec: Waisenhausplatz 10:00–20:00, Münsterplatz 11:00–18:30; not open 25–26 Dec",
    "open": 660,
    "close": 1110,
    "status": "open",
    "book": "https://bern.com/en/christmas/highlights",
-   "note": "Only 23 Dec: Waisenhausplatz 10:00–20:00, Münsterplatz 11:00–18:30. Both end 24 Dec; not open 25–26.",
+   "note": "Both run Monday to Saturday at these hours and end on 24 Dec.",
    "q": "Waisenhausplatz, Bern",
    "lat": 46.9494372,
    "lon": 7.4444073
@@ -4165,7 +4164,7 @@
    "cur": "CHF",
    "dur": 60,
    "durText": "1 h",
-   "hours": "Any time; Christmas markets ended 23 Dec",
+   "hours": "Any time; festive lights from 15:00 until 3 Jan",
    "status": "open",
    "book": "https://www.basel.com/en/places-of-interest/old-town",
    "note": "Public old town and Rhine promenade, free.",
@@ -4248,6 +4247,70 @@
    "q": "Coop Huttwil",
    "lat": 47.1141335,
    "lon": 7.8423024
+  },
+  {
+   "id": "sulwald-cable-car-and-sledge-run",
+   "area": "lbr",
+   "type": "fun",
+   "name": "Sulwald sledge run above Lauterbrunnen",
+   "desc": "Little cable car from Isenfluh up to Sulwald, then a 4 km sledge run back down, facing the Eiger, Mönch and Jungfrau.",
+   "price": "CHF 14.50: one ride up (6+ people) and a sledge",
+   "amt": 14.5,
+   "cur": "CHF",
+   "dur": 150,
+   "durText": "2–3 h",
+   "hours": "07:00–18:15, every 15 min",
+   "open": 420,
+   "close": 1095,
+   "daylight": true,
+   "status": "unconfirmed",
+   "book": "https://isenfluh.ch/schlitteln-2/",
+   "src": "https://www.isenfluh.ch/deutsch/preise/",
+   "note": "Needs snow: call +41 33 855 22 49 that morning. Park in Isenfluh (about CHF 2 an hour) and walk a few minutes to the station. Hire sledges (CHF 7) at the bottom station; there are none at the top. Groups of 6 or more pay CHF 7.50 up, others CHF 10. No snow? Ride up for the view, or take the cable car from Stechelberg to Mürren.",
+   "q": "Luftseilbahn Isenfluh-Sulwald, Isenfluh",
+   "lat": 46.61764,
+   "lon": 7.89556
+  },
+  {
+   "id": "sigriswil-panorama-bridge",
+   "area": "thun",
+   "type": "mountain",
+   "name": "Sigriswil Panorama Bridge",
+   "desc": "A 340 m footbridge high above a gorge, with Lake Thun and the Bernese Alps in view.",
+   "price": "CHF 8",
+   "amt": 8,
+   "cur": "CHF",
+   "dur": 45,
+   "durText": "30–60 min",
+   "hours": "Open all year",
+   "daylight": true,
+   "status": "open",
+   "src": "https://www.travel-interlaken.ch/en/attractions/sigriswil-panorama-bridge/",
+   "note": "Day ticket CHF 8, checked 10 Dec 2026. The metal deck can be icy. The map pin is the car park at the Sigriswil end.",
+   "q": "Panoramabrücke Sigriswil",
+   "lat": 46.71764,
+   "lon": 7.70839
+  },
+  {
+   "id": "basel-christmas-village-theaterplatz",
+   "area": "basel",
+   "type": "market",
+   "name": "Basel Christmas village, Theaterplatz",
+   "desc": "New market village with food and Glühwein that stays open after Christmas, under the city’s lights.",
+   "price": "Free",
+   "amt": 0,
+   "cur": "CHF",
+   "dur": 60,
+   "durText": "1 h",
+   "hours": "26 Dec 11:00–21:00, shut 25 Dec",
+   "open": 660,
+   "close": 1260,
+   "status": "open",
+   "src": "https://christmaswanders.com/market/basel-christmas-market/",
+   "note": "Runs to 3 Jan 2027, says a Christmas market guide; not checked on the city’s own page.",
+   "q": "Theaterplatz, Basel",
+   "lat": 47.5534834,
+   "lon": 7.5904542
   }
  ],
  "days": [
@@ -4480,6 +4543,41 @@
      870,
      40,
      0
+    ]
+   ]
+  },
+  {
+   "id": "v4",
+   "day": 1,
+   "label": "Version 4",
+   "title": "Bern by dusk and its Christmas markets",
+   "desc": "Your friend at 13:00, then Bern’s old town, sunset and the Christmas markets. Buy groceries in Basel before 13:00, or on the 23rd.",
+   "leave": 660,
+   "back": 1175,
+   "stops": [
+    [
+     "friend-pickup-basel-bad",
+     780,
+     15,
+     0
+    ],
+    [
+     "old-town-arcades-zytglogge-minster-federal-palace-terrace-bear-park",
+     885,
+     120,
+     0
+    ],
+    [
+     "waisenhausplatz-and-minster-christmas-markets",
+     1005,
+     60,
+     1
+    ],
+    [
+     "sternenmarkt-kleine-schanze",
+     1065,
+     45,
+     1
     ]
    ]
   },
@@ -4862,6 +4960,47 @@
    ]
   },
   {
+   "id": "v4",
+   "day": 4,
+   "label": "Version 4",
+   "title": "Budget: sledging, Lauterbrunnen, Interlaken and lanterns",
+   "desc": "A sledge run facing the Eiger, the waterfall valley, the lake jetty, Interlaken at dusk and the Blausee lantern path.",
+   "leave": 450,
+   "back": 1220,
+   "stops": [
+    [
+     "sulwald-cable-car-and-sledge-run",
+     570,
+     180,
+     0
+    ],
+    [
+     "staubbach-falls-and-lauterbrunnen",
+     765,
+     60,
+     0
+    ],
+    [
+     "iseltwald-jetty",
+     850,
+     50,
+     0
+    ],
+    [
+     "interlaken-hoheweg-lights-and-jungfrau-view",
+     915,
+     90,
+     0
+    ],
+    [
+     "blausee-path-of-1000-lights",
+     1055,
+     60,
+     0
+    ]
+   ]
+  },
+  {
    "id": "a1",
    "day": 5,
    "label": "Option 1",
@@ -4924,6 +5063,42 @@
      675,
      285,
      0
+    ]
+   ]
+  },
+  {
+   "id": "a4",
+   "day": 5,
+   "label": "Option 4",
+   "title": "Budget: Grindelwald, the panorama bridge and Basel’s lights",
+   "desc": "A morning under the Eiger, a bridge high above a gorge, then sunset and Christmas lights in Basel.",
+   "leave": 415,
+   "back": 1140,
+   "after": "v1",
+   "stops": [
+    [
+     "grindelwald-village-walk",
+     540,
+     180,
+     0
+    ],
+    [
+     "sigriswil-panorama-bridge",
+     780,
+     45,
+     0
+    ],
+    [
+     "basel-old-town-and-the-rhine",
+     945,
+     90,
+     0
+    ],
+    [
+     "basel-christmas-village-theaterplatz",
+     1035,
+     75,
+     1
     ]
    ]
   },
@@ -4999,12 +5174,12 @@
    "label": "Option 3",
    "title": "Mürren and Staubbach, then Thun castle",
    "desc": "A car-free cliff village and the waterfall, then Thun’s castle and old town.",
-   "leave": 385,
+   "leave": 395,
    "back": 1065,
    "after": "v2",
    "stops": [
     [
-     "murren-village",
+     "cable-car-stechelberg-murren",
      520,
      140,
      0
@@ -5020,6 +5195,42 @@
      780,
      180,
      0
+    ]
+   ]
+  },
+  {
+   "id": "b4",
+   "day": 5,
+   "label": "Option 4",
+   "title": "Budget: sledging, the panorama bridge and Basel’s lights",
+   "desc": "A sledge run facing the Eiger, a bridge high above a gorge, then sunset and Christmas lights in Basel.",
+   "leave": 435,
+   "back": 1140,
+   "after": "v2",
+   "stops": [
+    [
+     "sulwald-cable-car-and-sledge-run",
+     555,
+     165,
+     0
+    ],
+    [
+     "sigriswil-panorama-bridge",
+     780,
+     45,
+     0
+    ],
+    [
+     "basel-old-town-and-the-rhine",
+     945,
+     90,
+     0
+    ],
+    [
+     "basel-christmas-village-theaterplatz",
+     1035,
+     75,
+     1
     ]
    ]
   },
@@ -5122,6 +5333,42 @@
      930,
      90,
      0
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "day": 5,
+   "label": "Option 4",
+   "title": "Budget: Grindelwald, the panorama bridge and Basel’s lights",
+   "desc": "A morning under the Eiger, a bridge high above a gorge, then sunset and Christmas lights in Basel.",
+   "leave": 415,
+   "back": 1140,
+   "after": "v3",
+   "stops": [
+    [
+     "grindelwald-village-walk",
+     540,
+     180,
+     0
+    ],
+    [
+     "sigriswil-panorama-bridge",
+     780,
+     45,
+     0
+    ],
+    [
+     "basel-old-town-and-the-rhine",
+     945,
+     90,
+     0
+    ],
+    [
+     "basel-christmas-village-theaterplatz",
+     1035,
+     75,
+     1
     ]
    ]
   }
