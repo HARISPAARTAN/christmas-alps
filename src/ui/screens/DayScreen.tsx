@@ -13,10 +13,10 @@ import { StopRow } from '../parts/StopRow';
 function versionNote(n: number): string {
   if (n !== 5) return 'Copied in with all their times. You can change everything afterwards.';
   const d4 = findVersion(trip.versions, 4, state.value.plans[4].tpl);
-  const k = versionsFor(5, trip.versions, state.value.plans).length;
-  return d4
-    ? `These ${k} options go with Day 4 ${d4.label}.`
-    : `Day 4 has no version yet, so these are the ${k} options that go with Day 4 Version 1.`;
+  const opts = versionsFor(5, trip.versions, state.value.plans);
+  if (d4 && opts.some((v) => v.after === d4.id)) return `These ${opts.length} options go with Day 4 ${d4.label}.`;
+  const why = d4 ? `Day 4 ${d4.label} has no options of its own` : 'Day 4 has no version yet';
+  return `${why}, so these are the ${opts.length} options that go with Day 4 Version 1.`;
 }
 
 export function DayScreen({ n }: { n: number }) {

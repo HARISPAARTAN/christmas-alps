@@ -4964,7 +4964,7 @@
    "day": 4,
    "label": "Version 4",
    "title": "Budget: sledging, Lauterbrunnen, Interlaken and lanterns",
-   "desc": "A sledge run facing the Eiger, the waterfall valley, the lake jetty, Interlaken at dusk and the Blausee lantern path.",
+   "desc": "A sledge run facing the Eiger, the waterfall valley, the lake jetty, Interlaken until sunset and the Blausee lantern path.",
    "leave": 450,
    "back": 1220,
    "stops": [
@@ -4976,14 +4976,14 @@
     ],
     [
      "staubbach-falls-and-lauterbrunnen",
-     765,
-     60,
+     770,
+     45,
      0
     ],
     [
      "iseltwald-jetty",
      850,
-     50,
+     45,
      0
     ],
     [

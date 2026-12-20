@@ -15,6 +15,7 @@ describe('src/data/trip.json', () => {
     expect(trip.acts).toHaveLength(169);
     expect(trip.versions).toHaveLength(26);
   });
+  const BUDGET = ['a4', 'b4', 'c4'];
   const total = (day: number, id: string): number => {
     const v = trip.versions.find((x) => x.day === day && x.id === id)!;
     return dayCosts(fromVersion(v, () => 'u').stops, (a) => trip.acts.find((x) => x.id === a), 0.95).total;
@@ -25,18 +26,23 @@ describe('src/data/trip.json', () => {
     for (const tpl of ['v1', 'v2', 'v3', 'v4']) {
       const opts = versionsFor(5, trip.versions, { 4: { ...emptyPlan(), tpl } });
       expect(opts).toHaveLength(4);
-      expect(opts.filter((v) => v.title.startsWith('Budget:'))).toHaveLength(1);
+      expect(opts.filter((v) => BUDGET.includes(v.id))).toHaveLength(1);
     }
+  });
+  it('keeps Bern out of the budget Day 5, because Day 1 goes there', () => {
+    const area = (id: string) => trip.acts.find((a) => a.id === id)!.area;
+    for (const v of trip.versions.filter((x) => x.day === 5 && BUDGET.includes(x.id))) expect(v.stops.map(([a]) => area(a))).not.toContain('bern');
   });
   it('repeats no stop between a Day 4 version and its budget Day 5', () => {
     for (const d4 of trip.versions.filter((v) => v.day === 4)) {
-      const d5 = versionsFor(5, trip.versions, { 4: { ...emptyPlan(), tpl: d4.id } }).find((v) => v.title.startsWith('Budget:'))!;
+      const d5 = versionsFor(5, trip.versions, { 4: { ...emptyPlan(), tpl: d4.id } }).find((v) => BUDGET.includes(v.id))!;
       const seen = new Set(d4.stops.map(([a]) => a));
       expect(d5.stops.map(([a]) => a).filter((a) => seen.has(a))).toEqual([]);
     }
   });
   it('charges the Stechelberg cable car when a version goes to Mürren only', () => {
     expect(total(5, 'b3')).toBe(24.8);
+    expect(trip.acts.find((a) => a.id === 'cable-car-stechelberg-murren')!.pass).toBeUndefined();
   });
   it('has a free Bern version for Day 1 that reaches the farm in time', () => {
     const v = trip.versions.find((x) => x.day === 1 && x.id === 'v4')!;
