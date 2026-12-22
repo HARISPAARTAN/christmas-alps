@@ -29,7 +29,7 @@ describe('data-src/overrides.json', () => {
     for (const d of ov.days) expect(() => parseClock(d.sunset)).not.toThrow();
   });
   it('has readable times in our own versions', () => {
-    expect(ov.day1Versions.map((v) => v.id)).toEqual(['v1', 'v2', 'v3', 'v4']);
+    expect(ov.day1Versions.map((v) => v.id)).toEqual(['v1', 'v2', 'v3', 'v4', 'v5', 'v6', 'v7']);
     for (const v of [...ov.day1Versions, ...(ov.extraVersions ?? [])]) for (const [, t] of v.stops) expect(() => parseClock(t)).not.toThrow();
   });
   it('has 17 checklist items with unique ids', () => {

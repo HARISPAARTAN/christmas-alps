@@ -4600,6 +4600,87 @@
    ]
   },
   {
+   "id": "v5",
+   "day": 1,
+   "label": "Version 5",
+   "title": "No pickup: Bern old town, Gurten sunset, markets",
+   "desc": "If your friend isn’t coming and the Gurten webcam is clear. Bern’s old town, sunset from the hill, then the Christmas market. Buy groceries on the way or on the 23rd.",
+   "leave": 660,
+   "back": 1170,
+   "stops": [
+    [
+     "old-town-arcades-zytglogge-minster-federal-palace-terrace-bear-park",
+     765,
+     120,
+     0
+    ],
+    [
+     "gurten-funicular",
+     910,
+     120,
+     0
+    ],
+    [
+     "waisenhausplatz-and-minster-christmas-markets",
+     1055,
+     50,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "v6",
+   "day": 1,
+   "label": "Version 6",
+   "title": "No pickup: chocolate factory, then Gruyères castle",
+   "desc": "If your friend isn’t coming. Straight to the Cailler chocolate factory, then the castle town of Gruyères until dusk, and groceries near the farm.",
+   "leave": 660,
+   "back": 1130,
+   "stops": [
+    [
+     "maison-cailler-chocolate-factory-broc",
+     810,
+     75,
+     0
+    ],
+    [
+     "gruyeres-castle-and-town",
+     905,
+     95,
+     0
+    ],
+    [
+     "grocery-shop-huttwil",
+     1075,
+     35,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "v7",
+   "day": 1,
+   "label": "Version 7",
+   "title": "No pickup: Stoos funicular in daylight",
+   "desc": "If your friend isn’t coming and the Stoos webcam is clear. Leave Basel by 10:30, ride the world’s steepest funicular, and be back down an hour before sunset. Foggy or late? Do Stoos on Day 2, Version 4.",
+   "leave": 630,
+   "back": 1110,
+   "stops": [
+    [
+     "stoos-funicular-and-fronalpstock",
+     765,
+     175,
+     0
+    ],
+    [
+     "grocery-shop-huttwil",
+     1050,
+     40,
+     0
+    ]
+   ]
+  },
+  {
    "id": "v1",
    "day": 2,
    "label": "Version 1",

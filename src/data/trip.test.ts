@@ -11,9 +11,9 @@ describe('src/data/trip.json', () => {
   it('passes every data check', () => {
     expect(checkTrip(trip)).toEqual([]);
   });
-  it('has 170 activities and 27 versions', () => {
+  it('has 170 activities and 30 versions', () => {
     expect(trip.acts).toHaveLength(170);
-    expect(trip.versions).toHaveLength(27);
+    expect(trip.versions).toHaveLength(30);
   });
   const BUDGET = ['a4', 'b4', 'c4'];
   const total = (day: number, id: string): number => {
