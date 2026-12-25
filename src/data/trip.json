@@ -5141,6 +5141,35 @@
    ]
   },
   {
+   "id": "v5",
+   "day": 4,
+   "label": "Version 5",
+   "title": "Easy day: Lauterbrunnen, Interlaken and ice skating",
+   "desc": "Nearly free and no rush. The waterfall village, a flat valley walk with a packed lunch, the Jungfrau view in Interlaken, then skating as the lights come on. Skate hire is CHF 9 on top of the CHF 11 entry.",
+   "leave": 575,
+   "back": 1120,
+   "stops": [
+    [
+     "staubbach-falls-and-lauterbrunnen",
+     690,
+     165,
+     0
+    ],
+    [
+     "interlaken-hoheweg-lights-and-jungfrau-view",
+     885,
+     45,
+     0
+    ],
+    [
+     "magic-park-ice-rink-interlaken",
+     930,
+     90,
+     1
+    ]
+   ]
+  },
+  {
    "id": "a1",
    "day": 5,
    "label": "Option 1",
