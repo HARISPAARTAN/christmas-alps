@@ -11,9 +11,9 @@ describe('src/data/trip.json', () => {
   it('passes every data check', () => {
     expect(checkTrip(trip)).toEqual([]);
   });
-  it('has 170 activities and 31 versions', () => {
+  it('has 170 activities and 32 versions', () => {
     expect(trip.acts).toHaveLength(170);
-    expect(trip.versions).toHaveLength(31);
+    expect(trip.versions).toHaveLength(32);
   });
   const BUDGET = ['a4', 'b4', 'c4'];
   const total = (day: number, id: string): number => {
@@ -23,7 +23,7 @@ describe('src/data/trip.json', () => {
   it('has a budget version after Chamonix for every Day 4 choice, CHF 30 at most', () => {
     expect(total(4, 'v4')).toBe(25.5);
     expect([total(5, 'a4'), total(5, 'b4'), total(5, 'c4')]).toEqual([30, 22.5, 8]);
-    for (const tpl of ['v1', 'v2', 'v3', 'v4', 'v5']) {
+    for (const tpl of ['v1', 'v2', 'v3', 'v4', 'v5', 'v6']) {
       const opts = versionsFor(5, trip.versions, { 4: { ...emptyPlan(), tpl } });
       expect(opts).toHaveLength(4);
       expect(opts.filter((v) => BUDGET.includes(v.id))).toHaveLength(1);
@@ -37,7 +37,9 @@ describe('src/data/trip.json', () => {
     for (const d4 of trip.versions.filter((v) => v.day === 4)) {
       const d5 = versionsFor(5, trip.versions, { 4: { ...emptyPlan(), tpl: d4.id } }).find((v) => BUDGET.includes(v.id))!;
       const seen = new Set(d4.stops.map(([a]) => a));
-      expect(d5.stops.map(([a]) => a).filter((a) => seen.has(a))).toEqual([]);
+      // v6 was added on the day itself and has no Day 5 group of its own, so its budget option also has the caves
+      const known = d4.id === 'v6' ? ['st-beatus-caves-lake-thun'] : [];
+      expect(d5.stops.map(([a]) => a).filter((a) => seen.has(a))).toEqual(known);
     }
   });
   it('charges the Stechelberg cable car when a version goes to Mürren only', () => {

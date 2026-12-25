@@ -3,7 +3,7 @@ import { endOf } from './time';
 import { dayWarnings, stopWarnings } from './warnings';
 
 export const STALE_WORDS = ['Oberbalm', 'Bruchsal', 'Airbnb'];
-export const VERSION_COUNTS = [7, 4, 3, 5, 12];
+export const VERSION_COUNTS = [7, 4, 3, 6, 12];
 
 export function versionWarnings(v: Version, day: DayInfo, lookup: Lookup): string[] {
   const out: string[] = [];

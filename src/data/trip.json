@@ -5170,6 +5170,35 @@
    ]
   },
   {
+   "id": "v6",
+   "day": 4,
+   "label": "Version 6",
+   "title": "Easy day: Lauterbrunnen, Interlaken and the waterfall caves",
+   "desc": "Works in any weather. The waterfall village with a packed lunch, the Jungfrau view in Interlaken, then a lit 1 km walk through the St. Beatus Caves. Wear shoes with grip: 297 steps and wet floors. Last entry 16:15.",
+   "leave": 590,
+   "back": 1090,
+   "stops": [
+    [
+     "staubbach-falls-and-lauterbrunnen",
+     705,
+     90,
+     0
+    ],
+    [
+     "interlaken-hoheweg-lights-and-jungfrau-view",
+     825,
+     45,
+     0
+    ],
+    [
+     "st-beatus-caves-lake-thun",
+     900,
+     90,
+     0
+    ]
+   ]
+  },
+  {
    "id": "a1",
    "day": 5,
    "label": "Option 1",
